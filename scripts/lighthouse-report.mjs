@@ -309,7 +309,8 @@ async function main() {
   });
 
   const runDate = new Date().toISOString();
-  const fileName = `${runDate.slice(0, 10)}.json`;
+  // YYYY-MM-DDTHHMM (UTC) so several runs on the same day never overwrite each other.
+  const fileName = `${runDate.slice(0, 10)}T${runDate.slice(11, 13)}${runDate.slice(14, 16)}.json`;
   const prev = latestPrevious(OUT_DIR, fileName);
   const prevByKey = new Map(
     (prev?.data.results || []).map((r) => [`${r.path}|${r.strategy}`, r]),

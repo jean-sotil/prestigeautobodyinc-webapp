@@ -1,0 +1,655 @@
+{
+  "runDate": "2026-11-28T17:25:47.787Z",
+  "site": "https://www.prestigeautobodyinc.com",
+  "strategies": ["mobile", "desktop"],
+  "results": [
+    {
+      "name": "Home (EN)",
+      "path": "/en",
+      "url": "https://www.prestigeautobodyinc.com/en",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:23:42.339Z",
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 1083,
+        "lcpMs": 2851,
+        "tbtMs": 3,
+        "cls": 0,
+        "speedIndexMs": 2069
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Home (EN)",
+      "path": "/en",
+      "url": "https://www.prestigeautobodyinc.com/en",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:23:42.225Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 306,
+        "lcpMs": 701,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 824
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Home (ES)",
+      "path": "/es",
+      "url": "https://www.prestigeautobodyinc.com/es",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/es",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:23:42.649Z",
+      "scores": {
+        "performance": 86,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 1089,
+        "lcpMs": 3799,
+        "tbtMs": 18,
+        "cls": 0,
+        "speedIndexMs": 4235
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Home (ES)",
+      "path": "/es",
+      "url": "https://www.prestigeautobodyinc.com/es",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/es",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:23:56.536Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 308,
+        "lcpMs": 601,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 630
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Collision Repair (EN)",
+      "path": "/en/collision-repair",
+      "url": "https://www.prestigeautobodyinc.com/en/collision-repair",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/collision-repair",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:23:59.439Z",
+      "scores": {
+        "performance": 91,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 958,
+        "lcpMs": 3001,
+        "tbtMs": 22,
+        "cls": 0,
+        "speedIndexMs": 4843
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Collision Repair (EN)",
+      "path": "/en/collision-repair",
+      "url": "https://www.prestigeautobodyinc.com/en/collision-repair",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/collision-repair",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:01.355Z",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 300,
+        "lcpMs": 685,
+        "tbtMs": 34,
+        "cls": 0,
+        "speedIndexMs": 1077
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Reparación de Colisiones (ES)",
+      "path": "/es/reparacion-de-colisiones",
+      "url": "https://www.prestigeautobodyinc.com/es/reparacion-de-colisiones",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/es/reparacion-de-colisiones",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:11.874Z",
+      "scores": {
+        "performance": 92,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 1075,
+        "lcpMs": 3376,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 1847
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Reparación de Colisiones (ES)",
+      "path": "/es/reparacion-de-colisiones",
+      "url": "https://www.prestigeautobodyinc.com/es/reparacion-de-colisiones",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/es/reparacion-de-colisiones",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:19.761Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 295,
+        "lcpMs": 701,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 533
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Auto Body Services (EN)",
+      "path": "/en/auto-body-services",
+      "url": "https://www.prestigeautobodyinc.com/en/auto-body-services",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/auto-body-services",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:21.202Z",
+      "scores": {
+        "performance": 92,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 933,
+        "lcpMs": 3311,
+        "tbtMs": 7,
+        "cls": 0,
+        "speedIndexMs": 2945
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Auto Body Services (EN)",
+      "path": "/en/auto-body-services",
+      "url": "https://www.prestigeautobodyinc.com/en/auto-body-services",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/auto-body-services",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:24.169Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 270,
+        "lcpMs": 701,
+        "tbtMs": 8,
+        "cls": 0.001,
+        "speedIndexMs": 655
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Insurance Claims (EN)",
+      "path": "/en/insurance-claims",
+      "url": "https://www.prestigeautobodyinc.com/en/insurance-claims",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/insurance-claims",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:32.061Z",
+      "scores": {
+        "performance": 92,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 917,
+        "lcpMs": 3309,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 3030
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Insurance Claims (EN)",
+      "path": "/en/insurance-claims",
+      "url": "https://www.prestigeautobodyinc.com/en/insurance-claims",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/insurance-claims",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:34.823Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 271,
+        "lcpMs": 657,
+        "tbtMs": 18,
+        "cls": 0,
+        "speedIndexMs": 660
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Get a Quote (EN)",
+      "path": "/en/get-a-quote",
+      "url": "https://www.prestigeautobodyinc.com/en/get-a-quote",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/get-a-quote",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:39.461Z",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 928,
+        "lcpMs": 2551,
+        "tbtMs": 13,
+        "cls": 0,
+        "speedIndexMs": 1193
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Get a Quote (EN)",
+      "path": "/en/get-a-quote",
+      "url": "https://www.prestigeautobodyinc.com/en/get-a-quote",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/get-a-quote",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:44.508Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 261,
+        "lcpMs": 534,
+        "tbtMs": 5,
+        "cls": 0.001,
+        "speedIndexMs": 444
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Obtener Cotización (ES)",
+      "path": "/es/obtener-cotizacion",
+      "url": "https://www.prestigeautobodyinc.com/es/obtener-cotizacion",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/es/obtener-cotizacion",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:51.387Z",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 922,
+        "lcpMs": 2176,
+        "tbtMs": 22,
+        "cls": 0,
+        "speedIndexMs": 1199
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Obtener Cotización (ES)",
+      "path": "/es/obtener-cotizacion",
+      "url": "https://www.prestigeautobodyinc.com/es/obtener-cotizacion",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/es/obtener-cotizacion",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:50.854Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 262,
+        "lcpMs": 601,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 529
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Contact (EN)",
+      "path": "/en/contact",
+      "url": "https://www.prestigeautobodyinc.com/en/contact",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/contact",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:24:58.249Z",
+      "scores": {
+        "performance": 94,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 1527,
+        "lcpMs": 2926,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 2784
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Contact (EN)",
+      "path": "/en/contact",
+      "url": "https://www.prestigeautobodyinc.com/en/contact",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/contact",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:25:04.593Z",
+      "scores": {
+        "performance": 99,
+        "accessibility": 97,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 280,
+        "lcpMs": 601,
+        "tbtMs": 95,
+        "cls": 0,
+        "speedIndexMs": 949
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Blog index (EN)",
+      "path": "/en/blog",
+      "url": "https://www.prestigeautobodyinc.com/en/blog",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/blog",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:25:05.575Z",
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 1072,
+        "lcpMs": 2927,
+        "tbtMs": 13,
+        "cls": 0,
+        "speedIndexMs": 2016
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Blog index (EN)",
+      "path": "/en/blog",
+      "url": "https://www.prestigeautobodyinc.com/en/blog",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/blog",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:25:10.159Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 97,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 299,
+        "lcpMs": 561,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 856
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Blog: Body Shop vs. Mechanic (EN)",
+      "path": "/en/blog/body-shop-vs-mechanic-signs",
+      "url": "https://www.prestigeautobodyinc.com/en/blog/body-shop-vs-mechanic-signs",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/blog/body-shop-vs-mechanic-signs",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:25:21.322Z",
+      "scores": {
+        "performance": 95,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 1093,
+        "lcpMs": 2926,
+        "tbtMs": 5,
+        "cls": 0.001,
+        "speedIndexMs": 2176
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Blog: Body Shop vs. Mechanic (EN)",
+      "path": "/en/blog/body-shop-vs-mechanic-signs",
+      "url": "https://www.prestigeautobodyinc.com/en/blog/body-shop-vs-mechanic-signs",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/en/blog/body-shop-vs-mechanic-signs",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:25:24.795Z",
+      "scores": {
+        "performance": 99,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 344,
+        "lcpMs": 615,
+        "tbtMs": 39,
+        "cls": 0,
+        "speedIndexMs": 1236
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Blog: Deducible (ES)",
+      "path": "/es/blog/what-is-car-insurance-deductible",
+      "url": "https://www.prestigeautobodyinc.com/es/blog/what-is-car-insurance-deductible",
+      "strategy": "mobile",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/es/blog/what-is-car-insurance-deductible",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:25:26.426Z",
+      "scores": {
+        "performance": 94,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 1074,
+        "lcpMs": 3001,
+        "tbtMs": 1,
+        "cls": 0,
+        "speedIndexMs": 2306
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    },
+    {
+      "name": "Blog: Deducible (ES)",
+      "path": "/es/blog/what-is-car-insurance-deductible",
+      "url": "https://www.prestigeautobodyinc.com/es/blog/what-is-car-insurance-deductible",
+      "strategy": "desktop",
+      "ok": true,
+      "finalUrl": "https://www.prestigeautobodyinc.com/es/blog/what-is-car-insurance-deductible",
+      "lighthouseVersion": "13.6.0",
+      "fetchTime": "2026-11-28T17:25:35.675Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "fcpMs": 301,
+        "lcpMs": 581,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 999
+      },
+      "fieldUrl": null,
+      "fieldOrigin": null,
+      "runtimeError": null,
+      "performanceError": null
+    }
+  ]
+}
