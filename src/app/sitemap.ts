@@ -95,9 +95,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (!slugs || typeof slugs !== 'object') continue;
 
       const enSlug = (slugs as Record<string, unknown>)['en'];
-      const esSlug = (slugs as Record<string, unknown>)['es'];
+      const rawEsSlug = (slugs as Record<string, unknown>)['es'];
 
-      if (typeof enSlug !== 'string' || typeof esSlug !== 'string') continue;
+      if (typeof enSlug !== 'string' || !enSlug) continue;
+
+      // `locale: 'all'` skips Payload's locale fallback. The blog pages do fall
+      // back to the English slug when no Spanish one is stored, so mirror that
+      // here; otherwise such posts are live on the site but missing from the
+      // sitemap.
+      const esSlug =
+        typeof rawEsSlug === 'string' && rawEsSlug ? rawEsSlug : enSlug;
 
       // Use updatedAt from the post, fallback to new Date if not available
       const lastModified = post.updatedAt
