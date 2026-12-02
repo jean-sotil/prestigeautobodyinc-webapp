@@ -3,10 +3,11 @@ import { BASE_URL } from '@/lib/seo';
 import { getPayload } from 'payload';
 import config from '@/payload/payload.config';
 
-// Safety net: regenerate at most hourly. The blog hook's
-// revalidatePath('/sitemap.xml') did not refresh it in production
-// (2026-12-02: 5 posts published, sitemap still served the build-time copy).
-export const revalidate = 3600;
+// Render on request. On Vercel the prerendered sitemap was served as a fully
+// static file: neither revalidatePath('/sitemap.xml') from the blog hook nor
+// `revalidate = 3600` refreshed it (2026-12-02: posts published, sitemap kept
+// the build-time copy for hours). Edge caching is set in next.config headers.
+export const dynamic = 'force-dynamic';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = BASE_URL.replace(/\/$/, '');
@@ -68,35 +69,26 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   try {
     const payload = await getPayload({ config });
 
-    // Fetch English blog posts with all locales
-    const enPosts = await payload.find({
+    // One query: published posts with every locale's slug ({ en, es }).
+    // `locale: 'all'` returns the stored per-locale values (no fallback).
+    const posts = await payload.find({
       collection: 'blog-posts',
       depth: 0,
       limit: 1000,
       pagination: false,
-      locale: 'en',
+      locale: 'all',
+      select: { slug: true, updatedAt: true },
       where: {
         publishStatus: { equals: 'published' },
       },
     });
 
-    // For each English post, get its slug in all locales
-    for (const post of enPosts.docs as Array<{
+    for (const post of posts.docs as Array<{
       id: string;
-      slug?: string;
+      slug?: unknown;
       updatedAt?: string;
     }>) {
-      if (!post.slug) continue;
-
-      // Fetch all locales for this post to get the Spanish slug
-      const allLocales = await payload.findByID({
-        collection: 'blog-posts',
-        id: post.id,
-        depth: 0,
-        locale: 'all',
-      });
-
-      const slugs = (allLocales as { slug?: unknown }).slug;
+      const slugs = post.slug;
       if (!slugs || typeof slugs !== 'object') continue;
 
       const enSlug = (slugs as Record<string, unknown>)['en'];

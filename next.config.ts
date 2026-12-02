@@ -127,6 +127,19 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // sitemap.ts renders on request (force-dynamic). Let Vercel's edge keep
+        // it for up to an hour so crawlers don't hit the database on every
+        // fetch. Next.js overwrites Cache-Control on dynamic routes, so use the
+        // Vercel-specific header, which the CDN honours and browsers never see.
+        source: '/sitemap.xml',
+        headers: [
+          {
+            key: 'Vercel-CDN-Cache-Control',
+            value: 'max-age=3600, stale-while-revalidate=600',
+          },
+        ],
+      },
+      {
         // Prevent search engines from indexing static assets
         source: '/_next/static/:path*',
         headers: [
