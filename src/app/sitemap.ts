@@ -3,6 +3,11 @@ import { BASE_URL } from '@/lib/seo';
 import { getPayload } from 'payload';
 import config from '@/payload/payload.config';
 
+// Safety net: regenerate at most hourly. The blog hook's
+// revalidatePath('/sitemap.xml') did not refresh it in production
+// (2026-12-02: 5 posts published, sitemap still served the build-time copy).
+export const revalidate = 3600;
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = BASE_URL.replace(/\/$/, '');
   const entries: MetadataRoute.Sitemap = [];
