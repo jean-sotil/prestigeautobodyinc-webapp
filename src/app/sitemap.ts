@@ -111,16 +111,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         ? new Date(post.updatedAt)
         : new Date();
 
-      // A Spanish slug identical to the English one is untranslated data.
-      // TODO: once the 15 untranslated ES slugs are translated in the CMS and
-      // ENABLE_ES_BLOG_SLUG_REDIRECTS=true is deployed (see next.config.ts),
-      // those /es/<english-slug> URLs 301 to the Spanish slug and are skipped
-      // here. Until then they are still listed so currently indexed URLs are
-      // not orphaned. Translated slugs never match, so no new incoherent URL
-      // is introduced. Remove the flag once the CMS data is fixed.
-      const skipUntranslatedEs =
-        esSlug === enSlug &&
-        process.env.ENABLE_ES_BLOG_SLUG_REDIRECTS === 'true';
+      // A Spanish slug identical to the English one is untranslated data:
+      // never list /es/blog/<english-slug> (the n8n generator now rejects it,
+      // and the old ones 301 to their Spanish slug via next.config.ts).
+      const skipUntranslatedEs = esSlug === enSlug;
 
       // Add English URL with hreflang
       entries.push({

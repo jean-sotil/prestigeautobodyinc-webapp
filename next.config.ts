@@ -9,9 +9,10 @@ type NextRedirect = Awaited<
   ReturnType<NonNullable<NextConfig['redirects']>>
 >[number];
 
-// English slug → proposed Spanish slug for the 15 ES posts that still store the
-// English string as their Spanish slug. Keep in sync with
-// .agents/tasks/es-slug-mapping.md (owner-approved before the CMS change).
+// English slug → Spanish slug for published ES posts that used to store the
+// English string as their Spanish slug. The CMS slugs were translated on
+// 2026-12-02 (see .agents/tasks/es-slug-mapping.md); these 301s keep the
+// old, Google-indexed /es/blog/<english-slug> URLs working in a single hop.
 const ES_UNTRANSLATED_SLUG_MAP: Record<string, string> = {
   'protect-car-paint-from-sun-damage': 'proteger-pintura-auto-dano-solar',
   'document-car-accident-insurance-claim':
@@ -35,6 +36,15 @@ const ES_UNTRANSLATED_SLUG_MAP: Record<string, string> = {
   'what-is-car-insurance-deductible': 'que-es-deducible-seguro-auto',
   'what-to-do-after-car-accident': 'que-hacer-despues-de-accidente-auto',
   'right-to-choose-auto-body-shop': 'derecho-a-elegir-taller-carroceria',
+  // Published 2026-12-01 by the n8n blog generator with the English slug.
+  'dangers-diy-collision-repair-risks': 'peligros-reparacion-colisiones-casera',
+  'auto-painting-costs-vary-quality-vs-cheap':
+    'costos-pintura-automotriz-calidad-vs-barato',
+  'plastic-bumper-repair-vs-replacement':
+    'reparar-o-reemplazar-defensa-plastico',
+  'what-to-do-after-hitting-deer': 'que-hacer-despues-de-chocar-con-ciervo',
+  'autumn-car-body-care-guide': 'guia-cuidado-carroceria-otono',
+  'protect-new-car-paint-90-day-guide': 'proteger-pintura-nueva-auto-90-dias',
 };
 
 const ES_UNTRANSLATED_SLUG_REDIRECTS: NextRedirect[] = Object.entries(
@@ -356,7 +366,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/es/blog/right-to-choose-repair-shop',
-        destination: '/es/blog/right-to-choose-auto-body-shop',
+        destination: '/es/blog/derecho-a-elegir-taller-carroceria',
         permanent: true,
       },
       // ── Blog cross-locale slug fixes ─────────────────────────────────
@@ -409,13 +419,9 @@ const nextConfig: NextConfig = {
         destination: '/es/blog/taller-carroceria-vs-mecanico-senales',
         permanent: true,
       },
-      // Posts whose Spanish slug is still the English string in the CMS.
-      // Proposed slugs: .agents/tasks/es-slug-mapping.md. These are 301s, so
-      // they MUST NOT be live until the CMS slugs are translated, otherwise
-      // the 200 pages currently indexed would turn into 404s. Opt-in only.
-      ...(process.env.ENABLE_ES_BLOG_SLUG_REDIRECTS === 'true'
-        ? ES_UNTRANSLATED_SLUG_REDIRECTS
-        : []),
+      // ES posts whose Spanish slug was the English string until the CMS
+      // slugs were translated (2026-12-02). Single-hop 301 to the new slug.
+      ...ES_UNTRANSLATED_SLUG_REDIRECTS,
       // Malformed URL
       {
         source: '/$',

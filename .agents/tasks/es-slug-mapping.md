@@ -21,9 +21,19 @@ Spanish titles are the live `<title>` of `/es/blog/<english-slug>`.
 | what-to-do-after-car-accident              | Después de un Accidente de Auto: Lista de Pasos para las 24 Horas                 | que-hacer-despues-de-accidente-auto                     |
 | right-to-choose-auto-body-shop             | Su Derecho a Elegir Taller de Reparación                                          | derecho-a-elegir-taller-carroceria                      |
 
-## Deploy ordering (important)
+## Status: done (2026-12-02)
 
-The 15 redirects in `next.config.ts` are gated behind `ENABLE_ES_BLOG_SLUG_REDIRECTS=true`. Enabling them before the CMS slugs exist would 301 live 200 pages to 404s.
-Order: 1) approve this table, 2) update the ES slugs in the CMS, 3) set the env var and deploy. The same flag makes the sitemap skip the old `/es/<english-slug>` entries.
+The ES slugs were translated in the CMS on 2026-12-02, together with 6 posts published on 2026-12-01 and 7 drafts that had the same problem. The `ENABLE_ES_BLOG_SLUG_REDIRECTS` flag was removed: the 301s in `next.config.ts` (`ES_UNTRANSLATED_SLUG_MAP`, now 21 published posts) are always on, and the sitemap never lists an ES URL whose slug equals the English one.
 
-Note: the existing `/es/blog/right-to-choose-repair-shop` rule points at `/es/blog/right-to-choose-auto-body-shop`; once the flag is on it becomes a two-hop chain. Repoint it to `derecho-a-elegir-taller-carroceria` at that time.
+| English slug (published 2026-12-01)       | Spanish slug                                |
+| ----------------------------------------- | ------------------------------------------- |
+| dangers-diy-collision-repair-risks        | peligros-reparacion-colisiones-casera       |
+| auto-painting-costs-vary-quality-vs-cheap | costos-pintura-automotriz-calidad-vs-barato |
+| plastic-bumper-repair-vs-replacement      | reparar-o-reemplazar-defensa-plastico       |
+| what-to-do-after-hitting-deer             | que-hacer-despues-de-chocar-con-ciervo      |
+| autumn-car-body-care-guide                | guia-cuidado-carroceria-otono               |
+| protect-new-car-paint-90-day-guide        | proteger-pintura-nueva-auto-90-dias         |
+
+`/es/blog/right-to-choose-repair-shop` now points straight at `derecho-a-elegir-taller-carroceria` (one hop).
+
+Root cause of the English ES slugs: the n8n blog generator prompt said "Same slug for both locales". Fixed in the workflow, which now rejects a Spanish slug equal to the English one before writing to the CMS.
