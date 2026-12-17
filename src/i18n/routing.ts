@@ -12,6 +12,11 @@ export const routing = defineRouting({
   // including the default locale
   localePrefix: 'always',
 
+  // Pages declare hreflang (en-US / es-US / x-default) in generateMetadata.
+  // The middleware's own Link header used bare en/es and an x-default that
+  // redirects, which contradicted the HTML, so it is switched off.
+  alternateLinks: false,
+
   // Pathnames configuration for localized slugs
   pathnames: {
     '/': '/',
