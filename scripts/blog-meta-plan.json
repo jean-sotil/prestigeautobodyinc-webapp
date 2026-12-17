@@ -2,8 +2,8 @@
   {
     "locale": "en",
     "slug": "body-shop-vs-mechanic-signs",
-    "title": "Body Shop or Mechanic? 7 Signs You Need a Body Shop",
-    "description": "Short answer: mechanics fix engines and brakes, body shops fix dents, frames, paint and crash damage. Here are 7 signs your car needs a body shop."
+    "title": "Body Shop vs Mechanic: Which One Does Your Car Need?",
+    "description": "Body shops fix structure, paint and panels; mechanics fix what makes the car run. How to tell which one your damage needs, and the 7 signs to look for."
   },
   {
     "locale": "es",
@@ -14,8 +14,8 @@
   {
     "locale": "en",
     "slug": "clear-coat-repair-peeling-paint",
-    "title": "Peeling Clear Coat? It Can’t Be Polished Out. Here’s the Fix",
-    "description": "Once clear coat peels, polish and touch-up won’t fix it: the panel has to be sanded and re-cleared. What causes it, what it costs and how to stop the spread."
+    "title": "Can Peeling Clear Coat Be Repaired? What Actually Works",
+    "description": "Clear coat can't be touched up once it peels: the failed layer has to be sanded off and the panel re-cleared. Why it happens, and how to stop it spreading."
   },
   {
     "locale": "es",
@@ -26,8 +26,8 @@
   {
     "locale": "en",
     "slug": "what-to-do-insurance-estimate-too-low",
-    "title": "Insurance Estimate Too Low? Don’t Cash the Check Yet",
-    "description": "First insurance estimates are written before the car is opened up, so they miss damage. How a supplement raises the payout, and what to do before you sign."
+    "title": "Insurance Repair Estimate Too Low? Here's What to Do",
+    "description": "A low estimate isn’t final. Adjusters price only the damage they can see; the shop adds a supplement once the car is opened up. What to do next."
   },
   {
     "locale": "es",
@@ -38,8 +38,8 @@
   {
     "locale": "en",
     "slug": "what-to-do-after-hitting-deer",
-    "title": "Hit a Deer in Maryland? What to Do in the First Hour",
-    "description": "Pull over, call police if anyone is hurt, photograph the damage and file under comprehensive, not collision. Plus the hidden damage deer strikes leave behind."
+    "title": "Hit a Deer? What to Do in the First Hour",
+    "description": "Call police for a report, photograph the damage, then check for a punctured radiator and sensor damage. Deer strikes are comprehensive claims. The process."
   },
   {
     "locale": "es",
@@ -197,7 +197,8 @@
   {
     "locale": "en",
     "slug": "aluminum-vs-steel-body-repair",
-    "description": "Aluminum can’t be repaired like steel: it needs separate tools, a separate area and trained techs. The differences, and what to ask your body shop."
+    "description": "Aluminum needs its own tools, a separate bay and trained techs. Repair it like steel and you get corrosion. What to ask before you hand over the keys.",
+    "title": "Aluminum vs Steel Repair: Why the Shop Must Be Certified"
   },
   {
     "locale": "es",
@@ -300,5 +301,53 @@
     "locale": "es",
     "slug": "derecho-a-elegir-taller-carroceria",
     "title": "Su Derecho a Elegir Taller de Carrocería en Maryland"
+  },
+  {
+    "locale": "en",
+    "slug": "pre-scan-post-scan-collision-repair",
+    "title": "Pre- and Post-Repair Scans: Why Your Car Needs Both",
+    "description": "Modern cars store fault codes no visual check can find. Pre- and post-scans catch ADAS faults before you drive away, and the report backs up your claim."
+  },
+  {
+    "locale": "en",
+    "slug": "what-is-an-auto-body-supplement",
+    "title": "What Is a Repair Supplement, and Why Did Yours Take Longer?",
+    "description": "Hidden damage found after teardown goes on a supplement. It's normal, and waiting on insurer approval is the usual reason a timeline moves. How it works."
+  },
+  {
+    "locale": "en",
+    "slug": "betterment-charges-auto-body-repair",
+    "title": "Betterment Charges: Why Your Insurer Billed You Extra",
+    "description": "Betterment lets insurers charge you for parts that outlast the ones replaced — tires, batteries, suspension. When it's legitimate and when to push back."
+  },
+  {
+    "locale": "en",
+    "slug": "drp-vs-independent-body-shop",
+    "title": "DRP vs Independent Body Shop: Who Works for You?",
+    "description": "Direct repair programs are fast, but the shop answers to the insurer. Independents answer to you. The real trade-offs, and your legal right to choose."
+  },
+  {
+    "locale": "en",
+    "slug": "plastic-bumper-repair-vs-replacement",
+    "title": "Plastic Bumper: Repair or Replace? How Shops Decide",
+    "description": "Scuffs and cracks can often be repaired; broken mounting tabs and damage near ADAS sensors usually mean a new cover. How shops make the call, and why."
+  },
+  {
+    "locale": "en",
+    "slug": "parking-lot-door-ding-repair",
+    "title": "Door Dings: Paintless Dent Repair vs Bodywork",
+    "description": "If the paint isn’t cracked or chipped, paintless dent repair can work a ding out from behind the panel. When PDR is the right fix, and when it needs paint."
+  },
+  {
+    "locale": "en",
+    "slug": "signs-hidden-structural-damage-minor-collision",
+    "title": "Hidden Structural Damage After a Minor Collision",
+    "description": "Uneven panel gaps, steering that pulls, doors that stick. Even a low-speed impact can shift a unibody. The signs that mean you need a frame measurement."
+  },
+  {
+    "locale": "es",
+    "slug": "que-es-deducible-seguro-auto",
+    "title": "¿Qué es el deducible del seguro de auto?",
+    "description": "Cuánto paga usted y cuánto paga la aseguradora, cuándo se cobra el deducible y qué pasa si el accidente no fue su culpa. Qué saber antes de reclamar."
   }
 ]

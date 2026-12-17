@@ -5,13 +5,23 @@
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "prestigeautobodyinc.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "prestigeautobodyinc.com"
+        }
+      ],
       "destination": "https://www.prestigeautobodyinc.com/en",
       "permanent": true
     },
     {
-      "source": "/:path((?!_next|_vercel|api|admin|static|.*\\..*).*)",
-      "has": [{ "type": "host", "value": "prestigeautobodyinc.com" }],
+      "source": "/:path((?!api/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "prestigeautobodyinc.com"
+        }
+      ],
       "destination": "https://www.prestigeautobodyinc.com/:path",
       "permanent": true
     }
