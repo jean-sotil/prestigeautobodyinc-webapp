@@ -31,12 +31,12 @@ export async function generateMetadata({
   const { locale } = await params;
   const title =
     locale === 'es'
-      ? '24/7 Remolque Silver Spring, MD | Asistencia Vial'
-      : '24/7 Towing Silver Spring, MD | Emergency Roadside Help';
+      ? 'Grúa 24/7 y Entrega Nocturna de Llaves | Silver Spring, MD'
+      : '24/7 Towing & Overnight Drop-Off | Silver Spring, MD';
   const description =
     locale === 'es'
-      ? 'Remolque de emergencia 24/7 en Silver Spring, MD. Grúa de plataforma, saltos de batería, asistencia vial. Seguros aceptados.'
-      : '24/7 emergency towing in Silver Spring, MD. Flatbed tow trucks, jump starts, lockout help. All insurance accepted. Free roadside assistance.';
+      ? 'Grúa a cualquier hora tras un accidente, directo a nuestro taller de Silver Spring, con entrega nocturna de llaves. Una llamada cubre todo. (301) 578-8779.'
+      : 'Accident towing at any hour, straight to our Silver Spring shop, with overnight key drop-off. One call covers the tow and the repair. (301) 578-8779.';
   const ogLocale = locale === 'es' ? 'es_US' : 'en_US';
   const currentPath = getPathname({
     locale: locale as 'en' | 'es',
