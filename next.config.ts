@@ -299,7 +299,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/es/blog/right-to-choose-repair-shop',
-        destination: '/es/blog/right-to-choose-auto-body-shop',
+        destination: '/es/blog/derecho-a-elegir-taller-carroceria',
         permanent: true,
       },
       // ── Blog cross-locale slug fixes ─────────────────────────────────

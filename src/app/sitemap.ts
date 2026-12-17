@@ -39,8 +39,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: en === '/en' ? 1 : 0.8,
         alternates: {
           languages: {
-            en: `${baseUrl}${en}`,
-            es: `${baseUrl}${es}`,
+            'en-US': `${baseUrl}${en}`,
+            'es-US': `${baseUrl}${es}`,
           },
         },
       },
@@ -51,8 +51,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: es === '/es' ? 0.95 : 0.8,
         alternates: {
           languages: {
-            en: `${baseUrl}${en}`,
-            es: `${baseUrl}${es}`,
+            'en-US': `${baseUrl}${en}`,
+            'es-US': `${baseUrl}${es}`,
           },
         },
       },
@@ -119,8 +119,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: 0.7,
         alternates: {
           languages: {
-            en: `${baseUrl}/en/blog/${enSlug}`,
-            es: `${baseUrl}/es/blog/${esSlug}`,
+            'en-US': `${baseUrl}/en/blog/${enSlug}`,
+            'es-US': `${baseUrl}/es/blog/${esSlug}`,
           },
         },
       });
@@ -133,8 +133,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: 0.7,
         alternates: {
           languages: {
-            en: `${baseUrl}/en/blog/${enSlug}`,
-            es: `${baseUrl}/es/blog/${esSlug}`,
+            'en-US': `${baseUrl}/en/blog/${enSlug}`,
+            'es-US': `${baseUrl}/es/blog/${esSlug}`,
           },
         },
       });

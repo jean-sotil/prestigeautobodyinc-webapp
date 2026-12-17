@@ -22,6 +22,14 @@ export const BASE_URL =
 
 export const DEFAULT_OG_IMAGE = '/og-image.jpg';
 
+// hreflang values per locale. Region-qualified on purpose: both audiences are
+// in the US (the Spanish content is for Maryland's Spanish speakers, not for
+// Mexico or Spain), and a bare `es` lets Google rank it in any Spanish market.
+export const HREFLANG = { en: 'en-US', es: 'es-US' } as const satisfies Record<
+  (typeof routing.locales)[number],
+  string
+>;
+
 /**
  * Build a complete Metadata object with OG, Twitter, hreflang alternates, and canonical.
  */
@@ -53,8 +61,8 @@ export function buildPageMetadata({
     alternates: {
       canonical: `${BASE_URL}${currentPath}`,
       languages: {
-        en: `${BASE_URL}${enPath}`,
-        es: `${BASE_URL}${esPath}`,
+        'en-US': `${BASE_URL}${enPath}`,
+        'es-US': `${BASE_URL}${esPath}`,
         'x-default': `${BASE_URL}${enPath}`,
       },
     },

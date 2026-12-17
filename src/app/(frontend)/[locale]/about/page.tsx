@@ -33,8 +33,8 @@ export async function generateMetadata({
     alternates: {
       canonical: `${BASE_URL}/${locale}${currentPath}`,
       languages: {
-        en: `${BASE_URL}/en/about`,
-        es: `${BASE_URL}/es/nosotros`,
+        'en-US': `${BASE_URL}/en/about`,
+        'es-US': `${BASE_URL}/es/nosotros`,
         'x-default': `${BASE_URL}/en/about`,
       },
     },

@@ -39,8 +39,8 @@ export async function generateMetadata({
     alternates: {
       canonical: `${BASE_URL}/${locale}${currentPath}`,
       languages: {
-        en: `${BASE_URL}/en/collision-repair`,
-        es: `${BASE_URL}/es/reparacion-de-colisiones`,
+        'en-US': `${BASE_URL}/en/collision-repair`,
+        'es-US': `${BASE_URL}/es/reparacion-de-colisiones`,
         'x-default': `${BASE_URL}/en/collision-repair`,
       },
     },
