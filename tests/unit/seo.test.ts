@@ -137,3 +137,13 @@ describe('buildPageMetadata', () => {
     expect(meta.twitter?.card).toBe('summary_large_image');
   });
 });
+
+describe('BASE_URL in production', () => {
+  it('stays on www even when Vercel reports the apex as the production domain', async () => {
+    vi.stubEnv('VERCEL_ENV', 'production');
+    vi.stubEnv('VERCEL_PROJECT_PRODUCTION_URL', 'prestigeautobodyinc.com');
+    vi.resetModules();
+    const { BASE_URL } = await import('@/lib/seo');
+    expect(BASE_URL).toBe('https://www.prestigeautobodyinc.com');
+  });
+});
