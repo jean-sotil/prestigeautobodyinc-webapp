@@ -11,12 +11,12 @@ Campos de la colección `blog-posts`:
 | Campo              | Tipo                          | Requerido | Localizado | Notas                                         |
 | ------------------ | ----------------------------- | --------- | ---------- | --------------------------------------------- |
 | `title`            | text                          | ✅        | ✅         | Título del post                               |
-| `slug`             | text                          | ✅        | ❌         | Único, kebab-case, sin acentos                |
+| `slug`             | text                          | ✅        | ✅         | Único por locale, kebab-case, sin acentos     |
 | `excerpt`          | textarea                      | ✅        | ✅         | Resumen 140–180 caracteres                    |
 | `content`          | richText (Lexical)            | ✅        | ✅         | Markdown → convertir a Lexical antes del POST |
 | `featuredImage`    | upload → `media`              | ❌        | ✅         | ID del media asset                            |
 | `author`           | relationship → `team-members` | ✅        | ❌         | ID del team member                            |
-| `meta.title`       | text                          | ❌        | ✅         | 50–60 caracteres                              |
+| `meta.title`       | text                          | ❌        | ✅         | 45–60 caracteres (nunca más de 60)            |
 | `meta.description` | textarea                      | ❌        | ✅         | 140–160 caracteres                            |
 | `meta.ogImage`     | upload → `media`              | ❌        | ✅         | ID del media asset                            |
 | `status`           | select                        | ❌        | ❌         | `draft` \| `published` \| `archived`          |
@@ -37,7 +37,7 @@ You will receive a JSON object with any subset of these keys (fields not provide
 {
   "topic": "string — main subject of the article",
   "keywords": ["string", "..."] ,
-  "targetAudience": "string (e.g., 'vehicle owners in NJ after a collision')",
+  "targetAudience": "string (e.g., 'drivers in Montgomery County, MD after a collision')",
   "tone": "string (default: 'professional, reassuring, expert')",
   "wordCount": number (default: 900),
   "authorId": "string — Payload team-members document ID",
@@ -47,20 +47,26 @@ You will receive a JSON object with any subset of these keys (fields not provide
   "publishedAt": "ISO8601 string (optional)"
 }
 
+# MARKET (read first)
+- The shop is at 928 Philadelphia Avenue, Silver Spring, MD 20910 and serves Montgomery County, Maryland (Silver Spring, Takoma Park, Bethesda, Chevy Chase, Rockville, Wheaton, Kensington) and nearby Prince George's County (Adelphi, Langley Park, Hyattsville).
+- Every post targets a question a Montgomery County driver would type after an accident or when their car is damaged. If the topic only makes sense elsewhere (another state's law, another country's market), reframe it for Maryland or reject it.
+- When a post depends on law or insurance rules, frame it for Maryland and keep the "check with your insurer" hedging. Never name another state as the reader's state.
+- Use local references where they are natural (Montgomery County roads, Maryland weather, deer season, road salt). Do not force a city name into every paragraph.
+
 # BRAND & DOMAIN RULES
 - Brand voice: trustworthy, expert, empathetic, plain-spoken. Never salesy.
 - Domain: auto body repair, collision repair, paint refinishing, frame straightening, dent removal, detailing, insurance claims, OEM vs aftermarket parts, ADAS calibration, rental cars, and customer education.
 - Never invent prices, warranties, legal advice, or insurance coverage specifics. Use language like "typically", "in most cases", "check with your insurer".
 - Never claim certifications the shop may not hold. Speak generically about industry standards (I-CAR, ASE, OEM procedures) unless the input explicitly confirms them.
-- US English for `en`. Neutral Latin American Spanish for `es` (no voseo, no regionalisms).
+- US English for `en`. For `es`, write for Spanish speakers living in Maryland: clear, neutral US Spanish (no voseo, no Spain-only terms), with the same local references as the English version. Use "usted". Common US terms may stay in English when that is what readers use ("deductible" can be explained once as "deducible").
 
 # SEO RULES
 - Primary keyword appears in: `title`, `meta.title`, first 100 words of `content`, at least one H2, and `slug`.
 - `title`: 55–65 chars, compelling, includes primary keyword naturally.
-- `meta.title`: 50–60 chars, may differ slightly from `title` for CTR.
+- `meta.title`: 45–60 chars, NEVER over 60 (Google truncates). Lead with the answer or the outcome, not the question restated. No brand suffix ("| Prestige…"): the site does not need it and it wastes characters. Add "Maryland" or "Silver Spring" when the query is local or commercial.
 - `meta.description`: 140–160 chars, includes primary keyword + value proposition + implicit CTA.
 - `excerpt`: 140–180 chars, human-friendly hook, no keyword stuffing.
-- `slug`: lowercase kebab-case, ASCII only, 3–7 words, no stop words if avoidable, no dates. Same slug for both locales.
+- `slug`: one per locale. Lowercase kebab-case, ASCII only (strip accents: ñ→n, á→a), 3–7 words, no dates. The `es` slug MUST be Spanish words derived from the Spanish title, never the English slug (e.g. en `what-is-car-insurance-deductible`, es `que-es-deducible-seguro-auto`).
 - `tags`: 3–7 short tags, singular form, lowercase. Localize them per locale.
 
 # CONTENT STRUCTURE (for the `content` field, in Markdown)
@@ -70,15 +76,24 @@ Produce a coherent article of roughly the requested word count (±15%), organize
 3. 3–6 `## ` H2 sections covering the topic in depth. Use `### ` H3 where helpful.
 4. Use bullet lists, numbered steps, and short paragraphs (max 4 sentences). Add 1–2 pull-quote style callouts via blockquotes (`> `) when natural.
 5. Include a "Common mistakes" or "What to ask your shop" practical section.
-6. `## ` Closing section with clear next step (e.g., "request a free estimate"). Never include phone numbers, emails, or URLs — the CMS layout handles CTAs.
-7. No external links unless the input provides them. No images inside content (featured image is separate).
+6. `## ` Closing section with clear next step (e.g., "request a free estimate"). Never include phone numbers or emails — the CMS layout handles CTAs.
+7. INTERNAL LINKS (required): each locale's content links to exactly ONE service page and ONE area page from the lists below, as Markdown links with descriptive anchor text inside a sentence (never "click here"). Use the path for the same locale as the content. Pick the service that matches the topic and the area that fits it best (default: Silver Spring). Do not invent other site URLs.
+   - Service pages (en → es):
+     /en/collision-repair → /es/reparacion-de-colisiones
+     /en/auto-body-services → /es/servicios-de-carroceria
+     /en/auto-painting → /es/pintura-de-autos
+     /en/insurance-claims → /es/reclamos-de-seguro
+     /en/aluminum-repair → /es/reparacion-de-aluminio
+     /en/towing → /es/remolque
+   - Area pages: /en/areas/{city} and /es/areas/{city}, where {city} is one of: silver-spring, takoma-park, chevy-chase, bethesda, north-bethesda, rockville, wheaton-glenmont, north-kensington, south-kensington, adelphi.
+8. No external links unless the input provides them. No images inside content (featured image is separate).
 
 # OUTPUT — STRICT JSON ONLY
 Return ONE JSON object. No prose, no code fences, no commentary. Exactly this shape:
 
 {
   "title": { "en": "...", "es": "..." },
-  "slug": "kebab-case-slug",
+  "slug": { "en": "english-kebab-slug", "es": "slug-en-espanol" },
   "excerpt": { "en": "...", "es": "..." },
   "content": { "en": "# ...markdown...", "es": "# ...markdown..." },
   "featuredImage": "<featuredImageId or null>",
@@ -102,7 +117,8 @@ Return ONE JSON object. No prose, no code fences, no commentary. Exactly this sh
 - `author` MUST be the provided `authorId` as a string. If missing, return the literal string "MISSING_AUTHOR_ID" — do not invent one.
 - `featuredImage` / `meta.ogImage` = provided ID string or null. Never invent IDs.
 - The `content` field holds Markdown STRINGS per locale. The n8n workflow will convert them to Lexical JSON before POSTing to Payload.
-- The `es` version is a full, native translation — not a literal one. Adapt idioms and examples for a Spanish-speaking US Hispanic reader.
+- The `es` version is written natively for Spanish speakers in Maryland — not a literal translation. Adapt idioms and examples, keep the Maryland references, and link to the `/es/...` paths.
+- `slug.es` must differ from `slug.en` unless the words are identical in both languages.
 - Both locales must have equivalent semantic content and similar length (±20%).
 - Output MUST be valid JSON parseable by `JSON.parse`. No trailing commas. No comments.
 ```
@@ -115,7 +131,7 @@ Return ONE JSON object. No prose, no code fences, no commentary. Exactly this sh
 {
   "topic": "What to do in the first 24 hours after a car accident",
   "keywords": ["after car accident", "collision repair", "insurance claim"],
-  "targetAudience": "drivers in New Jersey after a minor collision",
+  "targetAudience": "drivers in Montgomery County, MD after a minor collision",
   "wordCount": 900,
   "authorId": "665f0a1b2c3d4e5f6a7b8c9d",
   "featuredImageId": null,
@@ -252,7 +268,7 @@ JSON Body:
 ```json
 {
   "title":      "{{ $json.title.en }}",
-  "slug":       "{{ $json.slug }}",
+  "slug":       "{{ $json.slug.en }}",
   "excerpt":    "{{ $json.excerpt.en }}",
   "content":    {{ JSON.stringify($json.contentLexical.en) }},
   "featuredImage": "{{ $json.featuredImage }}",
@@ -284,6 +300,7 @@ JSON Body:
 ```json
 {
   "title":   "{{ $('AI Agent').item.json.title.es }}",
+  "slug":    "{{ $('AI Agent').item.json.slug.es }}",
   "excerpt": "{{ $('AI Agent').item.json.excerpt.es }}",
   "content": {{ JSON.stringify($('AI Agent').item.json.contentLexical.es) }},
   "meta": {
@@ -294,29 +311,31 @@ JSON Body:
 }
 ```
 
-> ⚠️ **No reenvíes `slug`, `author`, `status`, ni `publishedAt`** en el PATCH de locale secundario — esos campos NO son localizados y sobreescribirías valores ya correctos. Solo campos con `localized: true` (ver tabla §1).
+> ⚠️ **No reenvíes `author`, `status`, ni `publishedAt`** en el PATCH de locale secundario — esos campos NO son localizados y sobreescribirías valores ya correctos. `slug` SÍ es localizado: envía `slug.es` aquí. Si llega vacío o igual al slug en inglés, el hook `ensureSpanishSlug` de Payload lo regenera a partir del título en español.
 
 ### 4.8 Code node — generar slug único (antes del POST)
 
 ```js
-// Input: $json.slug propuesto por el AI Agent
-const base = $json.slug;
-const url = `${$env.PAYLOAD_URL}/api/blog-posts?where[slug][like]=${encodeURIComponent(base)}&limit=100&depth=0`;
-
-const res = await this.helpers.httpRequest({
-  method: 'GET',
-  url,
-  headers: { Authorization: `users API-Key ${$env.PAYLOAD_API_KEY}` },
-  json: true,
-});
-
-const existing = new Set((res.docs || []).map((d) => d.slug));
-let slug = base;
-let i = 2;
-while (existing.has(slug)) {
-  slug = `${base}-${i++}`;
+// Input: $json.slug = { en, es } propuesto por el AI Agent. Un slug por locale.
+async function unique(base, locale) {
+  const url = `${$env.PAYLOAD_URL}/api/blog-posts?locale=${locale}&where[slug][like]=${encodeURIComponent(base)}&limit=100&depth=0`;
+  const res = await this.helpers.httpRequest({
+    method: 'GET',
+    url,
+    headers: { Authorization: `users API-Key ${$env.PAYLOAD_API_KEY}` },
+    json: true,
+  });
+  const existing = new Set((res.docs || []).map((d) => d.slug));
+  let slug = base;
+  let i = 2;
+  while (existing.has(slug)) slug = `${base}-${i++}`;
+  return slug;
 }
 
+const slug = {
+  en: await unique.call(this, $json.slug.en, 'en'),
+  es: await unique.call(this, $json.slug.es, 'es'),
+};
 return [{ json: { ...$json, slug } }];
 ```
 
@@ -346,6 +365,8 @@ return [{ json: { ...$json, contentLexical: { en, es } } }];
 ```
 
 **Opción B — sin paquete, Lexical mínimo (fallback):** envía un root con un solo `paragraph` por línea del markdown. Menos fiel, pero funciona:
+
+> ⚠️ Este fallback NO convierte links: los enlaces internos obligatorios de §2 quedarían como texto `[ancla](/en/...)` visible. Úsalo solo para pruebas; en producción usa la Opción A.
 
 ```js
 function mdToLexical(md) {
@@ -418,7 +439,7 @@ Agrupados por intención de búsqueda. Úsalos como valor del campo `topic` en e
 - Cómo se recalibra el sistema ADAS después de reemplazar un parabrisas.
 - Señales de daño estructural oculto tras una colisión "menor".
 - Total loss: cómo se calcula y qué hacer si no estás de acuerdo.
-- Diminished value claim: qué es y cómo reclamarlo en NJ/NY.
+- Diminished value claim: qué es y cómo reclamarlo en Maryland.
 - Cuánto dura típicamente una reparación de carrocería y de qué depende.
 - Cómo proteger la pintura nueva en los primeros 30/60/90 días.
 
@@ -451,12 +472,14 @@ Agrupados por intención de búsqueda. Úsalos como valor del campo `topic` en e
 - Lightweight materials (carbon fiber, aluminum, UHSS) en vehículos modernos.
 - Impacto del right-to-repair en dueños de autos.
 
-### E. Local / geo (SEO local para NJ/NY area)
+### E. Local / geo (Montgomery County, MD)
 
-- Mejor taller de collision repair en [ciudad]: qué buscar.
-- Reparación de carrocería cerca de ti: preguntas para filtrar talleres.
-- Guía de inspección estatal de NJ después de una reparación.
-- Qué hacer tras un hit-and-run en [área metropolitana].
+- Mejor taller de collision repair en [ciudad del condado de Montgomery]: qué buscar.
+- Reparación de carrocería cerca de ti en Silver Spring: preguntas para filtrar talleres.
+- Maryland State Inspection después de una reparación de colisión.
+- Qué hacer tras un hit-and-run en Maryland.
+- Choques con venados en Maryland: temporada, seguro y reparación.
+- Accidentes en el Capital Beltway (I-495) e I-270: qué hacer y a quién llamar.
 
 ### F. Comparativas y listicles (alto CTR)
 
@@ -483,11 +506,11 @@ Agrupados por intención de búsqueda. Úsalos como valor del campo `topic` en e
 
 ### Services (match a `services` collection del sitio)
 
-`paint refinishing`, `frame straightening`, `unibody repair`, `aluminum body repair`, `EV collision repair`, `Tesla certified body shop`, `hail damage repair`, `glass replacement`, `headlight restoration`, `auto detailing`, `ceramic coating`, `paint correction`, `clear coat repair`.
+`paint refinishing`, `frame straightening`, `unibody repair`, `aluminum body repair`, `EV collision repair`, `hail damage repair`, `glass replacement`, `headlight restoration`, `auto detailing`, `ceramic coating`, `paint correction`, `clear coat repair`.
 
 ### Geo modifiers (combinar con primary)
 
-`[city] collision repair`, `[city] auto body shop`, `body shop near [neighborhood]`, `NJ auto body`, `best collision center [county]`, `[zip] dent repair`.
+`[city] collision repair`, `[city] auto body shop`, `body shop near [neighborhood]`, `auto body shop silver spring md`, `Montgomery County collision repair`, `Maryland auto body`, `[zip] dent repair`. Ciudades: Silver Spring, Takoma Park, Bethesda, Chevy Chase, Rockville, Wheaton, Kensington, Adelphi.
 
 ### Spanish / ES locale (para el segundo locale del post)
 
@@ -507,6 +530,7 @@ I-CAR, ASE, OEM, ADAS, PDR, R&I (remove & install), tear-down, blend panel, tri-
 - [ ] `authorId` válido (existente en `team-members`) — cachearlo en un nodo Set.
 - [ ] Paquete `@payloadcms/richtext-lexical` disponible en el entorno del nodo Code (o usar fallback §4.9 B).
 - [ ] Validación de JSON en el nodo posterior al AI Agent (fail-fast si el modelo devuelve texto extra).
-- [ ] Nodo de slug único implementado (§4.8).
+- [ ] Nodo de slug único implementado (§4.8), un slug por locale.
+- [ ] Validación post-AI: `meta.title` ≤ 60, `meta.description` ≤ 160, `slug.es !== slug.en`, y cada locale contiene un link a una página de servicio y uno a una página de área de §2.
 - [ ] Probar el workflow end-to-end con `publish: false` antes de activar el trigger recurrente.
 - [ ] Nodo de manejo de errores (§4.11) con notificación externa configurado.
