@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { BASE_URL } from '@/lib/seo';
+import { AREA_SLUGS } from '@/lib/areas';
 import { getPayload } from 'payload';
 import config from '@/payload/payload.config';
 
@@ -27,6 +28,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { en: '/en/terms-of-service', es: '/es/terminos-de-servicio' },
     { en: '/en/blog', es: '/es/blog' },
     { en: '/en/car-wash-detailing', es: '/es/lavado-y-detallado' },
+    { en: '/en/areas', es: '/es/areas' },
+    // Service-area pages (Organic Ranking Plan §5.1)
+    ...AREA_SLUGS.map((slug) => ({
+      en: `/en/areas/${slug}`,
+      es: `/es/areas/${slug}`,
+    })),
   ];
 
   // Add static pages

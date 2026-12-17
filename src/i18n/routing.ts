@@ -79,6 +79,14 @@ export const routing = defineRouting({
       en: '/blog',
       es: '/blog',
     },
+    '/areas': {
+      en: '/areas',
+      es: '/areas',
+    },
+    '/areas/[city]': {
+      en: '/areas/[city]',
+      es: '/areas/[city]',
+    },
     '/car-wash-detailing': {
       en: '/car-wash-detailing',
       es: '/lavado-y-detallado',

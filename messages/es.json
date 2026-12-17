@@ -28,7 +28,8 @@
     "blog": "Blog",
     "getAQuote": "Obtener Cotización",
     "carWashDetailing": "Lavado y Detallado",
-    "carWashDetailingDesc": "Lavado a mano, detallado completo y ceramic coating"
+    "carWashDetailingDesc": "Lavado a mano, detallado completo y ceramic coating",
+    "areas": "Zonas que Atendemos"
   },
   "blog": {
     "meta": {
@@ -1576,5 +1577,34 @@
       "subtitle": "Reserve su cita de lavado o detallado hoy. Cuidado profesional para todo tipo de vehículo.",
       "button": "Solicitar Cotización"
     }
+  },
+  "areas": {
+    "h1": "Taller de Carrocería y Reparación de Colisiones en {city}, MD",
+    "metaTitle": "Taller de Carrocería {city}, MD | Prestige Auto Body",
+    "metaDescription": "Reparación de colisiones, pintura y reclamos al seguro para conductores de {city}, MD. I-CAR Gold Class, garantía de por vida, grúa 24/7. (301) 578-8779.",
+    "overline": "Atendemos {city}, {county}",
+    "roadsHeading": "Reparación de colisiones para conductores de {city}",
+    "localHeading": "Los vecindarios de {city} que atendemos",
+    "gettingHereHeading": "Cómo traer su auto desde {city}",
+    "servicesHeading": "Nuestros servicios para {city}",
+    "faqHeading": "Preguntas frecuentes de carrocería en {city}",
+    "otherAreasHeading": "Otras zonas que atendemos",
+    "zipLabel": "Códigos postales que atendemos: {zips}",
+    "stats": {
+      "icar": "I-CAR Gold Class",
+      "icarLabel": "técnicos certificados",
+      "warranty": "De por vida",
+      "warrantyLabel": "garantía en la mano de obra",
+      "towing": "24/7",
+      "towingLabel": "grúa y asistencia vial",
+      "insurance": "Todas las aseguradoras",
+      "insuranceLabel": "reclamos resueltos por usted"
+    },
+    "ctaHeadline": "¿Tuvo un accidente en {city}?",
+    "ctaSubtitle": "Pida un estimado gratis, o llámenos 24/7 para remolcar su auto a nuestro taller en Silver Spring.",
+    "hubTitle": "Zonas que Atendemos | Prestige Auto Body",
+    "hubDescription": "Prestige Auto Body repara autos de Silver Spring, Takoma Park, Bethesda, Rockville, Wheaton y todo el condado de Montgomery, MD. Grúa 24/7.",
+    "hubH1": "Carrocería y Reparación de Colisiones en el Condado de Montgomery",
+    "hubIntro": "Nuestro taller está en el 928 de Philadelphia Avenue en Silver Spring, y reparamos autos de conductores de todo el condado de Montgomery y del cercano condado de Prince George's. Elija su zona para ver información local, cómo llegar y respuestas a preguntas comunes."
   }
 }

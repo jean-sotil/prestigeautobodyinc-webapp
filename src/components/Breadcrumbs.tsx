@@ -134,6 +134,7 @@ function getBreadcrumbLabel(
     gallery: 'gallery',
     'get-a-quote': 'getAQuote',
     'privacy-policy': 'privacyPolicy',
+    areas: 'areas',
     'terms-of-service': 'termsOfService',
   };
 

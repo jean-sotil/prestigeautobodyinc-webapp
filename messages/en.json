@@ -28,7 +28,8 @@
     "blog": "Blog",
     "getAQuote": "Get a Quote",
     "carWashDetailing": "Car Wash & Detailing",
-    "carWashDetailingDesc": "Hand wash, full detail & ceramic coating"
+    "carWashDetailingDesc": "Hand wash, full detail & ceramic coating",
+    "areas": "Areas We Serve"
   },
   "blog": {
     "meta": {
@@ -1576,5 +1577,34 @@
       "subtitle": "Book your hand wash or detailing appointment today. Professional care for every vehicle.",
       "button": "Get a Quote"
     }
+  },
+  "areas": {
+    "h1": "Auto Body Shop & Collision Repair in {city}, MD",
+    "metaTitle": "Auto Body Shop {city}, MD | Prestige Auto Body",
+    "metaDescription": "Collision repair, auto painting and insurance claims for {city}, MD drivers. I-CAR Gold Class, lifetime warranty, 24/7 towing. Call (301) 578-8779.",
+    "overline": "Serving {city}, {county}",
+    "roadsHeading": "Collision repair for {city} drivers",
+    "localHeading": "The {city} neighbourhoods we serve",
+    "gettingHereHeading": "Getting your car to us from {city}",
+    "servicesHeading": "Our services for {city}",
+    "faqHeading": "{city} auto body FAQ",
+    "otherAreasHeading": "Other areas we serve",
+    "zipLabel": "ZIP codes served: {zips}",
+    "stats": {
+      "icar": "I-CAR Gold Class",
+      "icarLabel": "certified technicians",
+      "warranty": "Lifetime",
+      "warrantyLabel": "warranty on workmanship",
+      "towing": "24/7",
+      "towingLabel": "towing & roadside help",
+      "insurance": "All insurers",
+      "insuranceLabel": "claims handled for you"
+    },
+    "ctaHeadline": "Been in an accident in {city}?",
+    "ctaSubtitle": "Get a free estimate, or call us 24/7 for a tow to our Silver Spring shop.",
+    "hubTitle": "Areas We Serve | Prestige Auto Body",
+    "hubDescription": "Prestige Auto Body repairs cars from Silver Spring, Takoma Park, Bethesda, Rockville, Wheaton and across Montgomery County, MD. 24/7 towing.",
+    "hubH1": "Auto Body & Collision Repair Across Montgomery County",
+    "hubIntro": "Our shop is at 928 Philadelphia Avenue in Silver Spring, and we repair cars for drivers throughout Montgomery County and nearby Prince George's County. Pick your area for local information, directions and answers to common questions."
   }
 }
