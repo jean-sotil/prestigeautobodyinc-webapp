@@ -91,23 +91,10 @@ export default async function AutoBodyServicesPage({
     locale,
   );
 
-  const autoBodyFaqs = [
-    {
-      question: 'What does an auto body shop repair?',
-      answer:
-        'Our auto body shop repairs dent damage, structural and frame issues, bumper replacement, alloy wheel restoration, and full collision-related bodywork, restoring your vehicle to pre-accident condition.',
-    },
-    {
-      question: 'How long does an auto body repair take?',
-      answer:
-        'Most auto body repairs take between 3 and 10 business days depending on the extent of the damage, parts availability, and whether a frame straightening or full repaint is required.',
-    },
-    {
-      question: 'Do you work directly with my insurance company?',
-      answer:
-        "Yes. We work directly with all major insurance carriers, handle the claims paperwork, and provide detailed estimates so you can choose your own repair shop regardless of your insurer's recommendation.",
-    },
-  ];
+  const autoBodyFaqs = t.raw(`pages.${SERVICE_KEY}.faqs`) as Array<{
+    question: string;
+    answer: string;
+  }>;
 
   const relatedArticles = t.raw(`pages.${SERVICE_KEY}.relatedArticles`);
 

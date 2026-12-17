@@ -86,23 +86,10 @@ export default async function AutoPaintingPage({
     locale,
   );
 
-  const autoPaintingFaqs = [
-    {
-      question: 'What type of paint do you use for auto painting?',
-      answer:
-        'We use premium automotive-grade paint with computer color-matching technology to ensure a factory-perfect finish that matches your vehicle exactly, backed by our lifetime warranty.',
-    },
-    {
-      question: 'How long does a full car repaint take?',
-      answer:
-        'A full vehicle repaint typically takes 5 to 7 business days, depending on the size of the vehicle, the number of panels involved, and whether bodywork or dent repair is needed beforehand.',
-    },
-    {
-      question: 'Can you fix scratches without repainting the whole car?',
-      answer:
-        'Yes. For localized scratches or chips we offer spot and panel repainting with precise color matching, so you only pay for the area affected instead of a full repaint.',
-    },
-  ];
+  const autoPaintingFaqs = t.raw(`pages.${SERVICE_KEY}.faqs`) as Array<{
+    question: string;
+    answer: string;
+  }>;
 
   return (
     <>

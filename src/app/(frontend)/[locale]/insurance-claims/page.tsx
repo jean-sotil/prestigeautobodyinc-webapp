@@ -86,23 +86,10 @@ export default async function InsuranceClaimsPage({
     locale,
   );
 
-  const insuranceClaimsFaqs = [
-    {
-      question: 'Can I choose my own repair shop for an insurance claim?',
-      answer:
-        'Yes. Maryland law gives you the legal right to choose your own repair shop regardless of what your insurance company recommends. We work directly with all major carriers on your behalf.',
-    },
-    {
-      question: 'Do you handle the insurance paperwork for me?',
-      answer:
-        'Yes. We manage the estimate submission, direct communication with your adjuster, and all supplemental claims paperwork so you do not have to navigate the insurance process alone.',
-    },
-    {
-      question: 'Will using insurance affect my repair quality?',
-      answer:
-        'No. We use the same OEM and high-quality aftermarket parts and I-CAR Gold Class techniques on every insurance-covered repair as we do on out-of-pocket work, backed by our lifetime warranty.',
-    },
-  ];
+  const insuranceClaimsFaqs = t.raw(`pages.${SERVICE_KEY}.faqs`) as Array<{
+    question: string;
+    answer: string;
+  }>;
 
   const relatedArticles = t.raw(`pages.${SERVICE_KEY}.relatedArticles`);
 

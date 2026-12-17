@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { ServiceHero } from './ServiceHero';
 import { WhatWeOffer } from './WhatWeOffer';
 import { ServiceAreas } from './ServiceAreas';
+import { ServiceFAQ, type ServiceFaqItem } from './ServiceFAQ';
 import { CTABanner } from './CTABanner';
 import { GoogleReviewsCarousel } from '@/components/embeds/GoogleReviewsCarousel';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -44,6 +45,9 @@ export async function ServicePageTemplate({
 
   const page = (key: string) => t(`pages.${serviceKey}.${key}`);
 
+  const faqKey = `pages.${serviceKey}.faqs`;
+  const faqs = (t.has(faqKey) ? t.raw(faqKey) : []) as ServiceFaqItem[];
+
   const offerings = OFFERING_KEYS.map((item) => ({
     title: t(`pages.${serviceKey}.offerings.${item}.title`),
     description: t(`pages.${serviceKey}.offerings.${item}.description`),
@@ -64,6 +68,12 @@ export async function ServicePageTemplate({
       />
 
       <WhatWeOffer heading={t('whatWeOffer')} items={offerings} />
+
+      <ServiceFAQ
+        heading={t('faqHeading')}
+        items={faqs}
+        id={`faq-${serviceKey}`}
+      />
 
       <ServiceAreas heading={t('serviceAreas')} />
 
