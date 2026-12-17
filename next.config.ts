@@ -380,6 +380,10 @@ const nextConfig: NextConfig = {
       },
       { source: '/es/pintura-de-autos', destination: '/es/auto-painting' },
       { source: '/es/remolque', destination: '/es/towing' },
+      {
+        source: '/es/reparacion-de-aluminio',
+        destination: '/es/aluminum-repair',
+      },
       { source: '/es/reclamos-de-seguro', destination: '/es/insurance-claims' },
       {
         source: '/es/asistencia-de-alquiler',

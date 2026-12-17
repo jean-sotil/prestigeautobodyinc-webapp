@@ -622,5 +622,17 @@
     "source": "right-to-choose-auto-body-shop",
     "anchor": "negociar con la compañía de seguros",
     "target": "/es/blog/que-hacer-estimado-seguro-muy-bajo"
+  },
+  {
+    "locale": "en",
+    "source": "aluminum-vs-steel-body-repair",
+    "anchor": "correctly repair both aluminum and advanced high-strength steel vehicles",
+    "target": "/en/aluminum-repair"
+  },
+  {
+    "locale": "es",
+    "source": "reparacion-carroceria-aluminio-vs-acero",
+    "anchor": "reparar correctamente vehículos tanto de aluminio como de acero avanzado de alta resistencia",
+    "target": "/es/reparacion-de-aluminio"
   }
 ]

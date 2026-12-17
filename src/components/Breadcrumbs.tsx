@@ -135,6 +135,8 @@ function getBreadcrumbLabel(
     'get-a-quote': 'getAQuote',
     'privacy-policy': 'privacyPolicy',
     areas: 'areas',
+    'aluminum-repair': 'aluminumRepair',
+    'reparacion-de-aluminio': 'aluminumRepair',
     'terms-of-service': 'termsOfService',
   };
 

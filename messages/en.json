@@ -29,7 +29,8 @@
     "getAQuote": "Get a Quote",
     "carWashDetailing": "Car Wash & Detailing",
     "carWashDetailingDesc": "Hand wash, full detail & ceramic coating",
-    "areas": "Areas We Serve"
+    "areas": "Areas We Serve",
+    "aluminumRepair": "Aluminum Repair"
   },
   "blog": {
     "meta": {
@@ -843,6 +844,61 @@
           "description": "Explore our blog for tips on vehicle maintenance, protecting your paint, detailing best practices, and ceramic coating benefits.",
           "linkText": "Read Our Blog"
         }
+      },
+      "aluminumRepair": {
+        "metaTitle": "Aluminum Auto Body Repair | Silver Spring, MD",
+        "metaDescription": "Aluminum auto body repair in Silver Spring, MD for aluminum trucks, EVs and luxury cars. Dedicated repair area, specialized equipment, OEM procedures.",
+        "title": "Aluminum Auto Body Repair in Silver Spring, MD",
+        "heroImageAlt": "Professional collision repair technician using computerized frame measuring equipment with laser scanners and digital displays at Prestige Auto Body",
+        "heroDescription": "More trucks, EVs and luxury cars are built from aluminum, and aluminum cannot be repaired like steel. We repair it in a dedicated area, with dedicated tools, following the manufacturer’s procedures.",
+        "offerings": {
+          "item1": {
+            "title": "Dedicated aluminum repair area",
+            "description": "Aluminum work is kept apart from steel repair so steel dust cannot contaminate the panels and cause galvanic corrosion under the new paint."
+          },
+          "item2": {
+            "title": "Aluminum-specific tools",
+            "description": "Separate hand tools, sanding equipment and dent-pulling systems used only on aluminum, so no steel particles are carried onto your vehicle."
+          },
+          "item3": {
+            "title": "Welding and bonding",
+            "description": "Aluminum structures are joined with the welding, riveting and structural adhesives the manufacturer specifies, not with steel methods."
+          },
+          "item4": {
+            "title": "OEM repair procedures",
+            "description": "Every repair follows the carmaker’s published procedures for your make and model, including which parts must be replaced rather than repaired."
+          },
+          "item5": {
+            "title": "Aluminum dent repair",
+            "description": "Aluminum work-hardens and tears where steel would stretch, so dents are worked with controlled heat and the right tools, or the panel is replaced."
+          },
+          "item6": {
+            "title": "Paint and corrosion protection",
+            "description": "Repaired panels are prepared, primed and refinished with color-matched paint to seal the aluminum and match the rest of the car."
+          }
+        },
+        "faqs": [
+          {
+            "question": "Is my car made of aluminum?",
+            "answer": "Many are, at least in part. Ford F-150 and Super Duty trucks, Tesla and other EVs, and many Audi, Jaguar, Land Rover, Mercedes-Benz and BMW models use aluminum body panels or structures. Hoods, doors and fenders on many other cars are aluminum too. A magnet will not stick to an aluminum panel."
+          },
+          {
+            "question": "Why does aluminum need a different body shop process?",
+            "answer": "Aluminum does not have the \"memory\" steel has, so it cracks or tears when pushed too far, and it becomes brittle when worked repeatedly. If steel particles touch it they cause galvanic corrosion that can bubble the paint months later. That is why aluminum is repaired with separate tools in a separate area."
+          },
+          {
+            "question": "Can an aluminum dent be repaired, or does the panel have to be replaced?",
+            "answer": "Some aluminum dents can be repaired with controlled heat and aluminum-specific tools; others cannot, and the manufacturer may require the panel to be replaced. We follow the OEM procedure for your vehicle and explain which applies before work starts."
+          },
+          {
+            "question": "Does insurance cover aluminum repair?",
+            "answer": "Yes, collision repairs on aluminum vehicles are covered like any other repair under your policy. Aluminum repairs can cost more because of the equipment and procedures involved, and we document this for your insurer and handle the supplements."
+          },
+          {
+            "question": "Do you repair aluminum electric vehicles?",
+            "answer": "Yes. EVs often combine aluminum structures with high-voltage systems and driver-assistance sensors. We follow the manufacturer’s safety and repair procedures and scan and recalibrate the vehicle’s systems after the repair."
+          }
+        ]
       }
     },
     "faqHeading": "Frequently Asked Questions"

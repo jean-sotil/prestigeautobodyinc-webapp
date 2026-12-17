@@ -79,6 +79,10 @@ export const routing = defineRouting({
       en: '/blog',
       es: '/blog',
     },
+    '/aluminum-repair': {
+      en: '/aluminum-repair',
+      es: '/reparacion-de-aluminio',
+    },
     '/areas': {
       en: '/areas',
       es: '/areas',

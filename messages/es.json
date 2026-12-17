@@ -29,7 +29,8 @@
     "getAQuote": "Obtener Cotización",
     "carWashDetailing": "Lavado y Detallado",
     "carWashDetailingDesc": "Lavado a mano, detallado completo y ceramic coating",
-    "areas": "Zonas que Atendemos"
+    "areas": "Zonas que Atendemos",
+    "aluminumRepair": "Reparación de Aluminio"
   },
   "blog": {
     "meta": {
@@ -843,6 +844,61 @@
           "description": "Explore nuestro blog para consejos sobre mantenimiento de vehículos, protección de pintura, mejores prácticas de detallado y beneficios de recubrimiento cerámico.",
           "linkText": "Leer Nuestro Blog"
         }
+      },
+      "aluminumRepair": {
+        "metaTitle": "Reparación de Carrocería de Aluminio | Silver Spring, MD",
+        "metaDescription": "Reparación de carrocería de aluminio en Silver Spring, MD para camionetas, autos eléctricos y de lujo. Área dedicada, equipo especializado, procedimientos OEM.",
+        "title": "Reparación de Carrocería de Aluminio en Silver Spring, MD",
+        "heroImageAlt": "Técnico profesional de reparación de colisiones usando equipo de medición computarizada de chasis con escáneres láser y pantallas digitales en Prestige Auto Body",
+        "heroDescription": "Cada vez más camionetas, autos eléctricos y autos de lujo se fabrican con aluminio, y el aluminio no se repara como el acero. Lo reparamos en un área dedicada, con herramientas dedicadas y siguiendo los procedimientos del fabricante.",
+        "offerings": {
+          "item1": {
+            "title": "Área dedicada para aluminio",
+            "description": "El trabajo en aluminio se hace separado de la reparación de acero para que el polvo de acero no contamine los paneles ni cause corrosión galvánica debajo de la pintura nueva."
+          },
+          "item2": {
+            "title": "Herramientas exclusivas para aluminio",
+            "description": "Herramientas de mano, equipo de lijado y sistemas para sacar abolladuras que solo se usan en aluminio, para no llevar partículas de acero a su vehículo."
+          },
+          "item3": {
+            "title": "Soldadura y adhesión",
+            "description": "Las estructuras de aluminio se unen con la soldadura, los remaches y los adhesivos estructurales que indica el fabricante, no con métodos para acero."
+          },
+          "item4": {
+            "title": "Procedimientos del fabricante (OEM)",
+            "description": "Cada reparación sigue los procedimientos publicados por el fabricante para su marca y modelo, incluidas las piezas que deben reemplazarse en lugar de repararse."
+          },
+          "item5": {
+            "title": "Reparación de abolladuras en aluminio",
+            "description": "El aluminio se endurece y se rasga donde el acero se estiraría, así que las abolladuras se trabajan con calor controlado y las herramientas adecuadas, o se reemplaza el panel."
+          },
+          "item6": {
+            "title": "Pintura y protección contra la corrosión",
+            "description": "Los paneles reparados se preparan, se les aplica primer y se repintan con el color igualado para sellar el aluminio y combinar con el resto del auto."
+          }
+        },
+        "faqs": [
+          {
+            "question": "¿Mi auto es de aluminio?",
+            "answer": "Muchos lo son, al menos en parte. Las camionetas Ford F-150 y Super Duty, Tesla y otros autos eléctricos, y muchos modelos de Audi, Jaguar, Land Rover, Mercedes-Benz y BMW usan paneles o estructuras de aluminio. El cofre, las puertas y los guardafangos de muchos otros autos también son de aluminio. Un imán no se pega a un panel de aluminio."
+          },
+          {
+            "question": "¿Por qué el aluminio necesita un proceso de taller diferente?",
+            "answer": "El aluminio no tiene la \"memoria\" del acero, así que se agrieta o se rasga si se fuerza demasiado, y se vuelve quebradizo cuando se trabaja repetidamente. Si lo tocan partículas de acero se produce corrosión galvánica que puede levantar la pintura meses después. Por eso el aluminio se repara con herramientas separadas en un área separada."
+          },
+          {
+            "question": "¿Se puede reparar una abolladura en aluminio o hay que reemplazar el panel?",
+            "answer": "Algunas abolladuras en aluminio se reparan con calor controlado y herramientas específicas para aluminio; otras no, y el fabricante puede exigir que se reemplace el panel. Seguimos el procedimiento OEM de su vehículo y le explicamos cuál aplica antes de empezar."
+          },
+          {
+            "question": "¿El seguro cubre la reparación de aluminio?",
+            "answer": "Sí, las reparaciones de colisión en vehículos de aluminio están cubiertas como cualquier otra reparación según su póliza. Pueden costar más por el equipo y los procedimientos que requieren, y lo documentamos para su aseguradora y nos encargamos de los suplementos."
+          },
+          {
+            "question": "¿Reparan autos eléctricos de aluminio?",
+            "answer": "Sí. Los autos eléctricos suelen combinar estructuras de aluminio con sistemas de alto voltaje y sensores de asistencia al conductor. Seguimos los procedimientos de seguridad y reparación del fabricante y escaneamos y recalibramos los sistemas del vehículo después de la reparación."
+          }
+        ]
       }
     },
     "faqHeading": "Preguntas Frecuentes"
