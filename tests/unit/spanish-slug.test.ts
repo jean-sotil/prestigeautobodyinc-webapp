@@ -1,5 +1,10 @@
 import { describe, it, expect } from 'vitest';
-import { slugify, resolveSpanishSlug } from '@/payload/hooks/spanishSlug';
+import {
+  slugify,
+  resolveSpanishSlug,
+  shouldCheckSlug,
+  ensureSpanishSlug,
+} from '@/payload/hooks/spanishSlug';
 
 describe('slugify', () => {
   it('strips accents and punctuation', () => {
@@ -62,5 +67,66 @@ describe('resolveSpanishSlug', () => {
         englishSlug: 'hail-damage',
       }),
     ).toBeUndefined();
+  });
+});
+
+describe('shouldCheckSlug', () => {
+  it('always checks on create', () => {
+    expect(shouldCheckSlug('create', {})).toBe(true);
+  });
+
+  it('skips partial updates that do not send a slug', () => {
+    expect(shouldCheckSlug('update', { content: {} })).toBe(false);
+    expect(shouldCheckSlug('update', { slug: 'x' })).toBe(true);
+  });
+});
+
+describe('ensureSpanishSlug hook', () => {
+  type HookArgs = Parameters<typeof ensureSpanishSlug>[0];
+
+  function makeReq() {
+    const calls: Array<Record<string, unknown>> = [];
+    const req = {
+      locale: 'es',
+      payload: {
+        logger: { warn: () => {} },
+        findByID: async (args: Record<string, unknown>) => {
+          calls.push(args);
+          // Simulate Payload's local API mutating a reused request.
+          if (args.req) (args.req as { locale: string }).locale = 'en';
+          return { slug: 'what-is-car-insurance-deductible' };
+        },
+      },
+    };
+    return { req, calls };
+  }
+
+  it('leaves a content-only Spanish save alone and never switches locale', async () => {
+    const { req, calls } = makeReq();
+    const data = { content: { root: {} } };
+    const out = await ensureSpanishSlug({
+      data,
+      req,
+      originalDoc: { id: '1', title: 'Título' },
+      operation: 'update',
+    } as unknown as HookArgs);
+    expect(out).toBe(data);
+    expect(calls).toHaveLength(0);
+    expect(req.locale).toBe('es');
+  });
+
+  it('fixes a copied English slug without passing req to findByID', async () => {
+    const { req, calls } = makeReq();
+    const out = await ensureSpanishSlug({
+      data: { slug: 'what-is-car-insurance-deductible' },
+      req,
+      originalDoc: { id: '1', title: '¿Qué es el deducible del seguro?' },
+      operation: 'update',
+    } as unknown as HookArgs);
+    expect(calls[0]).not.toHaveProperty('req');
+    expect(req.locale).toBe('es');
+    expect((out as { slug: string }).slug).toBe(
+      'que-es-el-deducible-del-seguro',
+    );
   });
 });
