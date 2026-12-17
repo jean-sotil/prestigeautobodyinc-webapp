@@ -1,0 +1,23 @@
+[
+  { "name": "Home (EN)", "path": "/en" },
+  { "name": "Home (ES)", "path": "/es" },
+  { "name": "Collision Repair (EN)", "path": "/en/collision-repair" },
+  {
+    "name": "Reparación de Colisiones (ES)",
+    "path": "/es/reparacion-de-colisiones"
+  },
+  { "name": "Auto Body Services (EN)", "path": "/en/auto-body-services" },
+  { "name": "Insurance Claims (EN)", "path": "/en/insurance-claims" },
+  { "name": "Get a Quote (EN)", "path": "/en/get-a-quote" },
+  { "name": "Obtener Cotización (ES)", "path": "/es/obtener-cotizacion" },
+  { "name": "Contact (EN)", "path": "/en/contact" },
+  { "name": "Blog index (EN)", "path": "/en/blog" },
+  {
+    "name": "Blog: Body Shop vs. Mechanic (EN)",
+    "path": "/en/blog/body-shop-vs-mechanic-signs"
+  },
+  {
+    "name": "Blog: Deducible (ES)",
+    "path": "/es/blog/what-is-car-insurance-deductible"
+  }
+]

@@ -4,6 +4,12 @@ import { AREA_SLUGS } from '@/lib/areas';
 import { getPayload } from 'payload';
 import config from '@/payload/payload.config';
 
+// Render on request. On Vercel the prerendered sitemap was served as a fully
+// static file: neither revalidatePath('/sitemap.xml') from the blog hook nor
+// `revalidate = 3600` refreshed it (2026-12-02: posts published, sitemap kept
+// the build-time copy for hours). Edge caching is set in next.config headers.
+export const dynamic = 'force-dynamic';
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = BASE_URL.replace(/\/$/, '');
   const entries: MetadataRoute.Sitemap = [];
@@ -71,35 +77,26 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   try {
     const payload = await getPayload({ config });
 
-    // Fetch English blog posts with all locales
-    const enPosts = await payload.find({
+    // One query: published posts with every locale's slug ({ en, es }).
+    // `locale: 'all'` returns the stored per-locale values (no fallback).
+    const posts = await payload.find({
       collection: 'blog-posts',
       depth: 0,
       limit: 1000,
       pagination: false,
-      locale: 'en',
+      locale: 'all',
+      select: { slug: true, updatedAt: true },
       where: {
         publishStatus: { equals: 'published' },
       },
     });
 
-    // For each English post, get its slug in all locales
-    for (const post of enPosts.docs as Array<{
+    for (const post of posts.docs as Array<{
       id: string;
-      slug?: string;
+      slug?: unknown;
       updatedAt?: string;
     }>) {
-      if (!post.slug) continue;
-
-      // Fetch all locales for this post to get the Spanish slug
-      const allLocales = await payload.findByID({
-        collection: 'blog-posts',
-        id: post.id,
-        depth: 0,
-        locale: 'all',
-      });
-
-      const slugs = (allLocales as { slug?: unknown }).slug;
+      const slugs = post.slug;
       if (!slugs || typeof slugs !== 'object') continue;
 
       const enSlug = (slugs as Record<string, unknown>)['en'];
@@ -119,19 +116,30 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         ? new Date(post.updatedAt)
         : new Date();
 
+      // A Spanish slug identical to the English one is untranslated data:
+      // never list /es/blog/<english-slug> (the n8n generator now rejects it,
+      // and the old ones 301 to their Spanish slug via next.config.ts).
+      const skipUntranslatedEs = esSlug === enSlug;
+
       // Add English URL with hreflang
       entries.push({
         url: `${baseUrl}/en/blog/${enSlug}`,
         lastModified,
         changeFrequency: 'weekly',
         priority: 0.7,
-        alternates: {
-          languages: {
-            'en-US': `${baseUrl}/en/blog/${enSlug}`,
-            'es-US': `${baseUrl}/es/blog/${esSlug}`,
-          },
-        },
+        ...(skipUntranslatedEs
+          ? {}
+          : {
+              alternates: {
+                languages: {
+                  'en-US': `${baseUrl}/en/blog/${enSlug}`,
+                  'es-US': `${baseUrl}/es/blog/${esSlug}`,
+                },
+              },
+            }),
       });
+
+      if (skipUntranslatedEs) continue;
 
       // Add Spanish URL with hreflang
       entries.push({

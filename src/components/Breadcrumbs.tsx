@@ -76,25 +76,32 @@ export default function Breadcrumbs() {
   });
 
   return (
+    // Single line on purpose: the last label is replaced client-side by the
+    // page title (BreadcrumbTitleSetter). If the list could wrap, a longer
+    // title would grow the sticky header and shift the whole page (CLS).
     <nav aria-label="Breadcrumb" className="py-4">
-      <ol className="flex flex-wrap items-center space-x-2 text-sm">
+      <ol className="flex flex-nowrap items-center space-x-2 text-sm min-w-0">
         {/* Home link */}
-        <li className="flex items-center">
+        <li className="flex items-center shrink-0">
           <HomeBreadcrumb isLast={items.length === 0} />
         </li>
 
         {/* Separator and items */}
         {items.map((item) => (
-          <li key={item.href} className="flex items-center">
+          <li
+            key={item.href}
+            className={`flex items-center ${item.isLast ? 'min-w-0' : 'shrink-0'}`}
+          >
             <ChevronRightIcon
               size={16}
-              className="mx-2 text-gray-400"
+              className="mx-2 shrink-0 text-gray-400"
               ariaLabel=""
             />
             {item.isLast ? (
               <span
-                className="text-gray-900 dark:text-white font-medium"
+                className="truncate text-gray-900 dark:text-white font-medium"
                 aria-current="page"
+                title={item.label}
               >
                 {item.label}
               </span>

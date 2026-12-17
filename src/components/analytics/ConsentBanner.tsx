@@ -71,7 +71,9 @@ export default function ConsentBanner() {
         <button
           type="button"
           onClick={() => setConsent('granted')}
-          autoFocus
+          // No autoFocus: this is a non-modal region. Programmatic focus during
+          // hydration (which can happen before first paint on slow mobile) makes
+          // Chrome stop recording LCP, so Lighthouse reports NO_LCP.
           className="inline-flex items-center justify-center min-h-[40px] px-4 rounded-md bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
         >
           {t('accept')}

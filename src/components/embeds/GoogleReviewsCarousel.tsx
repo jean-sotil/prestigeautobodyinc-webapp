@@ -95,7 +95,7 @@ function ReviewCard({
           href={review.reviewUrl}
           target="_blank"
           rel="noopener noreferrer nofollow"
-          aria-label={`${readMoreLabel} — ${review.authorName}`}
+          aria-label={`${readMoreLabel}, ${review.authorName}`}
           className="text-xs font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm self-start"
         >
           {readMoreLabel}
@@ -138,7 +138,10 @@ export async function GoogleReviewsCarousel({ locale }: { locale: string }) {
         />
         <ol
           id={SCROLL_ID}
-          className="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          // scroll-px-4 matches px-4 so the first card's snap point is
+          // scrollLeft 0. Without it the browser auto-scrolls 16px on load,
+          // which Chrome treats as a scroll and stops recording LCP (NO_LCP).
+          className="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-smooth scroll-px-4 sm:scroll-px-0 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           aria-label={t('listLabel')}
         >
           {reviews.map((review) => (

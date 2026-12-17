@@ -9,6 +9,52 @@ type NextRedirect = Awaited<
   ReturnType<NonNullable<NextConfig['redirects']>>
 >[number];
 
+// English slug → Spanish slug for published ES posts that used to store the
+// English string as their Spanish slug. The CMS slugs were translated on
+// 2026-12-02 (see .agents/tasks/es-slug-mapping.md); these 301s keep the
+// old, Google-indexed /es/blog/<english-slug> URLs working in a single hop.
+const ES_UNTRANSLATED_SLUG_MAP: Record<string, string> = {
+  'protect-car-paint-from-sun-damage': 'proteger-pintura-auto-dano-solar',
+  'document-car-accident-insurance-claim':
+    'como-documentar-accidente-auto-seguro',
+  'ev-collision-repair-specialist':
+    'reparacion-colisiones-vehiculos-electricos-especialista',
+  'rental-car-coverage-during-repairs-guide':
+    'guia-cobertura-auto-alquiler-durante-reparaciones',
+  'minor-collision-hidden-damage-inspection':
+    'choque-leve-dano-oculto-inspeccion-profesional',
+  'hail-damage-repair-guide': 'guia-reparacion-danos-por-granizo',
+  'car-paint-repair-myths': 'mitos-reparacion-pintura-auto',
+  'adas-recalibration-windshield-replacement':
+    'recalibracion-adas-reemplazo-parabrisas',
+  'collision-vs-comprehensive-insurance-guide':
+    'seguro-colision-vs-cobertura-amplia',
+  'how-to-read-auto-body-estimate': 'como-leer-estimado-carroceria',
+  'aluminum-vs-steel-body-repair': 'reparacion-carroceria-aluminio-vs-acero',
+  'adas-recalibration-after-collision':
+    'recalibracion-adas-despues-de-colision',
+  'what-is-car-insurance-deductible': 'que-es-deducible-seguro-auto',
+  'what-to-do-after-car-accident': 'que-hacer-despues-de-accidente-auto',
+  'right-to-choose-auto-body-shop': 'derecho-a-elegir-taller-carroceria',
+  // Published 2026-12-01 by the n8n blog generator with the English slug.
+  'dangers-diy-collision-repair-risks': 'peligros-reparacion-colisiones-casera',
+  'auto-painting-costs-vary-quality-vs-cheap':
+    'costos-pintura-automotriz-calidad-vs-barato',
+  'plastic-bumper-repair-vs-replacement':
+    'reparar-o-reemplazar-defensa-plastico',
+  'what-to-do-after-hitting-deer': 'que-hacer-despues-de-chocar-con-ciervo',
+  'autumn-car-body-care-guide': 'guia-cuidado-carroceria-otono',
+  'protect-new-car-paint-90-day-guide': 'proteger-pintura-nueva-auto-90-dias',
+};
+
+const ES_UNTRANSLATED_SLUG_REDIRECTS: NextRedirect[] = Object.entries(
+  ES_UNTRANSLATED_SLUG_MAP,
+).map(([english, spanish]) => ({
+  source: `/es/blog/${english}`,
+  destination: `/es/blog/${spanish}`,
+  permanent: true,
+}));
+
 const nextConfig: NextConfig = {
   // Core Web Vitals Optimizations
 
@@ -81,6 +127,19 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // sitemap.ts renders on request (force-dynamic). Let Vercel's edge keep
+        // it for up to an hour so crawlers don't hit the database on every
+        // fetch. Next.js overwrites Cache-Control on dynamic routes, so use the
+        // Vercel-specific header, which the CDN honours and browsers never see.
+        source: '/sitemap.xml',
+        headers: [
+          {
+            key: 'Vercel-CDN-Cache-Control',
+            value: 'max-age=3600, stale-while-revalidate=600',
+          },
+        ],
+      },
+      {
         // Prevent search engines from indexing static assets
         source: '/_next/static/:path*',
         headers: [
@@ -139,6 +198,17 @@ const nextConfig: NextConfig = {
         destination: '/en',
         permanent: true,
         has: [{ type: 'host', value: 'www.prestigeautobodyinc.com' }],
+      },
+      // Root fallback for all other hosts (localhost, Vercel preview URLs,
+      // the bare apex). Without this, `/` has no handler: with
+      // `localePrefix: 'always'` nothing renders the unprefixed root, so the
+      // locale layout that carries <html>/<body> is never reached and Next
+      // throws "Missing <html> and <body> tags". The host-scoped rule above
+      // only fires on the production www host, so it can't cover dev/preview.
+      {
+        source: '/',
+        destination: '/en',
+        permanent: false,
       },
       // Trailing slash consolidation: /path/ → /path
       // Merges duplicate impressions from URLs with/without trailing slash
@@ -272,6 +342,16 @@ const nextConfig: NextConfig = {
         destination: '/es/blog/que-es-un-suplemento-de-carroceria',
         permanent: true,
       },
+      {
+        source: '/blog/que-hacer-estimado-seguro-muy-bajo',
+        destination: '/es/blog/que-hacer-estimado-seguro-muy-bajo',
+        permanent: true,
+      },
+      {
+        source: '/blog/taller-carroceria-vs-mecanico-senales',
+        destination: '/es/blog/taller-carroceria-vs-mecanico-senales',
+        permanent: true,
+      },
       // Catch-all: remaining unlocalized blog paths → /en/blog/:slug
       {
         source: '/blog/:slug+',
@@ -340,6 +420,21 @@ const nextConfig: NextConfig = {
         destination: '/es/blog/que-es-un-suplemento-de-carroceria',
         permanent: true,
       },
+      // Renamed posts: the old English-slug URL under /es was indexed by
+      // Google and now 404s. Single-hop 301 to the Spanish slug.
+      {
+        source: '/es/blog/what-to-do-insurance-estimate-too-low',
+        destination: '/es/blog/que-hacer-estimado-seguro-muy-bajo',
+        permanent: true,
+      },
+      {
+        source: '/es/blog/body-shop-vs-mechanic-signs',
+        destination: '/es/blog/taller-carroceria-vs-mecanico-senales',
+        permanent: true,
+      },
+      // ES posts whose Spanish slug was the English string until the CMS
+      // slugs were translated (2026-12-02). Single-hop 301 to the new slug.
+      ...ES_UNTRANSLATED_SLUG_REDIRECTS,
       // Malformed URL
       {
         source: '/$',

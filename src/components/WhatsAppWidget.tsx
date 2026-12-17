@@ -187,14 +187,20 @@ export default function WhatsAppWidget() {
 
       {/* Button row */}
       <div
-        style={{ display: 'flex', alignItems: 'center', gap: 8 }}
+        style={{ position: 'relative', display: 'flex', alignItems: 'center' }}
         onMouseEnter={() => setHover(true)}
         onMouseLeave={() => setHover(false)}
       >
-        {/* Tooltip: hover on desktop, auto-show/hide on mobile */}
+        {/* Tooltip: hover on desktop, auto-show/hide on mobile.
+            Absolutely positioned so showing it does not resize the fixed
+            container (which Lighthouse counted as a layout shift). */}
         {tooltipVisible && (
           <div
             style={{
+              position: 'absolute',
+              right: 64,
+              top: '50%',
+              transform: 'translateY(-50%)',
               background: '#fff',
               color: '#333',
               fontSize: 14,
