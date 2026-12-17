@@ -24,7 +24,7 @@ import { getBusinessRating } from '@/lib/google-places';
 import { SHOP_PHONE_TEL } from '@/lib/business';
 import { computeReadingTime } from '@/lib/reading-time';
 import BreadcrumbTitleSetter from '@/components/BreadcrumbTitleSetter';
-import { BASE_URL } from '@/lib/seo';
+import { BASE_URL, HREFLANG } from '@/lib/seo';
 
 interface BlogPostPageProps {
   params: Promise<{ locale: string; slug: string }>;
@@ -71,7 +71,7 @@ export async function generateMetadata({
   const languages: Record<string, string> = {};
   for (const l of routing.locales) {
     const s = localizedSlugs[l];
-    if (s) languages[l] = `/${l}/blog/${s}`;
+    if (s) languages[HREFLANG[l]] = `/${l}/blog/${s}`;
   }
   const defaultSlug = localizedSlugs[routing.defaultLocale] ?? post.slug;
   languages['x-default'] = `/${routing.defaultLocale}/blog/${defaultSlug}`;

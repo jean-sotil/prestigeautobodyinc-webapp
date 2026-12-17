@@ -28,7 +28,9 @@
     "blog": "Blog",
     "getAQuote": "Obtener Cotización",
     "carWashDetailing": "Lavado y Detallado",
-    "carWashDetailingDesc": "Lavado a mano, detallado completo y ceramic coating"
+    "carWashDetailingDesc": "Lavado a mano, detallado completo y ceramic coating",
+    "areas": "Zonas que Atendemos",
+    "aluminumRepair": "Reparación de Aluminio"
   },
   "blog": {
     "meta": {
@@ -559,9 +561,9 @@
     "breadcrumbServices": "Servicios",
     "pages": {
       "collisionRepair": {
-        "metaTitle": "Reparación de Colisiones Silver Spring, MD | I-CAR Gold",
-        "metaDescription": "Reparación de colisiones en Silver Spring, MD. Medición computarizada de chasis y técnicos certificados I-CAR Gold Class. Cotizaciones gratis.",
-        "title": "Reparación de Colisiones Silver Spring, MD",
+        "metaTitle": "Reparación de Colisiones y Taller | Silver Spring, MD",
+        "metaDescription": "Reparación de colisiones cerca de usted en Silver Spring, MD. Taller I-CAR Gold Class, grúa 24/7, garantía de por vida y todos los seguros. Estimados gratis.",
+        "title": "Reparación de Colisiones en Silver Spring, MD",
         "heroImageAlt": "Técnico profesional de reparación de colisiones usando equipo de medición computarizada de chasis con escáneres láser y pantallas digitales en Prestige Auto Body",
         "heroDescription": "Reparación experta de colisiones con medición computarizada de chasis, reparación de abolladuras sin pintura y técnicos certificados I-CAR Gold Class. Restauramos su vehículo a su condición pre-accidente, rápido, económico y con garantía de por vida.",
         "offerings": {
@@ -599,12 +601,38 @@
           "heading": "Aprenda Más Sobre Reparación de Colisiones",
           "description": "Explore nuestro blog para consejos expertos, orientación e información del mundo real sobre reparación de colisiones, recuperación de vehículos y trabajo con compañías de seguros.",
           "linkText": "Lee Nuestro Blog"
-        }
+        },
+        "faqs": [
+          {
+            "question": "¿Cuál es el taller de colisiones más cercano?",
+            "answer": "Prestige Auto Body está en el 928 de Philadelphia Avenue, Silver Spring, MD 20910, y atiende a conductores de todo el condado de Montgomery, incluidos Takoma Park, Bethesda, Rockville y Wheaton. Si su auto no se puede manejar, nuestra grúa 24/7 lo trae al taller."
+          },
+          {
+            "question": "¿Qué debo hacer justo después de un accidente?",
+            "answer": "Póngase a salvo si puede, llame al 911 si hay heridos, intercambie los datos del seguro con el otro conductor y tome fotos del daño y del lugar. Luego llámenos al (301) 578-8779: podemos remolcar el auto y ayudarle a abrir el reclamo al seguro."
+          },
+          {
+            "question": "¿Qué incluye la reparación de colisiones?",
+            "answer": "La reparación de colisiones en Prestige Auto Body incluye quitar abolladuras, enderezar el chasis, reemplazar paneles, repintar y devolver el vehículo a su condición anterior al accidente. Usamos piezas OEM y piezas alternativas de alta calidad, e igualamos la pintura con tecnología computarizada."
+          },
+          {
+            "question": "¿Mi auto se verá igual después de la reparación?",
+            "answer": "Sí. Nuestros técnicos usan igualación computarizada de color y técnicas I-CAR Gold Class para devolverle la apariencia original de fábrica, y cada reparación tiene nuestra garantía de por vida."
+          },
+          {
+            "question": "¿Tengo que usar el taller que recomienda mi aseguradora?",
+            "answer": "No. La ley de Maryland le da derecho a elegir su propio taller, sin importar lo que recomiende su aseguradora. Ofrecemos estimados gratis y sin compromiso y trabajamos directamente con todas las aseguradoras."
+          },
+          {
+            "question": "¿Cuánto tarda una reparación de colisión?",
+            "answer": "Depende del daño y de la disponibilidad de piezas. Un choque leve puede repararse en pocos días; las reparaciones estructurales toman más. Le damos un tiempo estimado junto con el estimado y le mantenemos informado a usted y a su aseguradora."
+          }
+        ]
       },
       "autoBodyServices": {
         "metaTitle": "Taller de Carrocería en Silver Spring, MD",
         "metaDescription": "Taller de carrocería cerca de ti en Silver Spring, MD: abolladuras, daño estructural, parachoques y rines. Todos los seguros aceptados.",
-        "title": "Servicios de Carrocería en Silver Spring, MD",
+        "title": "Taller de Carrocería en Silver Spring, MD",
         "heroImageAlt": "Instalación completa de trabajo de carrocería mostrando reparación de abolladuras, restauración de daño estructural y servicios de reemplazo de parachoques en Prestige Auto Body",
         "heroDescription": "Servicios completos de carrocería incluyendo reparación de abolladuras, restauración de daños estructurales, reemplazo de parachoques, reparación de rines, trabajo de vidrios y modificaciones personalizadas. Más de 30 años de artesanía certificada en Silver Spring.",
         "offerings": {
@@ -642,12 +670,34 @@
           "heading": "Aprenda Más Sobre Reparación de Carrocería",
           "description": "Explore nuestro blog para consejos expertos, guías y mejores prácticas para reparación de abolladuras, restauración de carrocería, mantenimiento de su vehículo después de la reparación y más.",
           "linkText": "Leer Nuestro Blog"
-        }
+        },
+        "faqs": [
+          {
+            "question": "¿Qué repara un taller de carrocería?",
+            "answer": "Nuestro taller repara abolladuras, daños estructurales y de chasis, defensas, rines de aleación y todo el trabajo de carrocería relacionado con choques, devolviendo su vehículo a su condición anterior al accidente."
+          },
+          {
+            "question": "¿Debo llevar mi auto a un taller de carrocería o a un mecánico?",
+            "answer": "Vaya a un taller de carrocería para todo lo que tenga que ver con el exterior o la estructura del auto: abolladuras, rayones, defensas, paneles, daño de chasis o puertas desalineadas después de un golpe. Vaya a un mecánico para problemas de motor, frenos, transmisión y otras fallas mecánicas. Después de un accidente, normalmente necesita primero un taller de carrocería."
+          },
+          {
+            "question": "¿Un choque leve puede causar daño oculto?",
+            "answer": "Sí. Una defensa puede verse bien mientras los soportes, el absorbedor de impacto, los sensores o incluso el chasis detrás están dañados. Revisamos detrás de los paneles y escaneamos el vehículo para encontrar el daño oculto e incluirlo en el estimado."
+          },
+          {
+            "question": "¿Cuánto tarda una reparación de carrocería?",
+            "answer": "La mayoría de las reparaciones de carrocería toman entre 3 y 10 días hábiles, según la magnitud del daño, la disponibilidad de piezas y si se necesita enderezar el chasis o repintar todo el auto."
+          },
+          {
+            "question": "¿Trabajan directamente con mi aseguradora?",
+            "answer": "Sí. Trabajamos directamente con todas las aseguradoras principales, nos encargamos del papeleo del reclamo y entregamos estimados detallados. Usted puede elegir su propio taller sin importar lo que recomiende su aseguradora."
+          }
+        ]
       },
       "autoPainting": {
         "metaTitle": "Enderezado y Pintura en Silver Spring, MD",
         "metaDescription": "Taller de enderezado y pintura cerca de ti en Silver Spring, MD. Igualación computarizada de color, cabina downdraft y pinturas ecológicas.",
-        "title": "Pintura Profesional de Autos en Silver Spring, MD",
+        "title": "Pintura de Autos y Carrocería en Silver Spring, MD",
         "heroImageAlt": "Instalación avanzada de igualación y formulación computarizada de color de pintura con cabina de pintura downdraft y tecnología de refinishing ecológica",
         "heroDescription": "Pintura automotriz de calidad de fábrica con formulación computarizada de color, cabina de pintura downdraft de última generación y acabados ecológicos a base de agua. Desde reparaciones puntuales hasta repintados completos, resultados impecables garantizados.",
         "offerings": {
@@ -685,12 +735,34 @@
           "heading": "Aprenda Más Sobre Pintura de Autos",
           "description": "Explore nuestro blog para consejos expertos sobre protección de pintura, tecnología de igualación de color, mantenimiento de su acabado y técnicas de pintura profesional.",
           "linkText": "Leer Nuestro Blog"
-        }
+        },
+        "faqs": [
+          {
+            "question": "¿Qué tipo de pintura usan?",
+            "answer": "Usamos pintura automotriz de primera calidad con tecnología computarizada de igualación de color, para un acabado de fábrica que coincide exactamente con su vehículo, con nuestra garantía de por vida."
+          },
+          {
+            "question": "¿Pueden reparar la capa transparente que se está pelando?",
+            "answer": "Sí. Cuando la capa transparente empieza a pelarse no se arregla con pulido; hay que lijar los paneles afectados, volver a aplicar color donde haga falta y aplicar capa transparente nueva. Solo repintamos los paneles que lo necesitan y los difuminamos con el resto del auto."
+          },
+          {
+            "question": "¿Pueden arreglar rayones sin pintar todo el auto?",
+            "answer": "Sí. Para rayones o desportilladuras localizadas ofrecemos retoque y pintura por panel con igualación precisa del color, así que solo paga por el área afectada y no por una pintura completa."
+          },
+          {
+            "question": "¿Cuánto tarda pintar un auto completo?",
+            "answer": "Una pintura completa normalmente toma de 5 a 7 días hábiles, según el tamaño del vehículo, la cantidad de paneles y si primero se necesita trabajo de carrocería o reparar abolladuras."
+          },
+          {
+            "question": "¿Cuánto cuesta pintar un auto?",
+            "answer": "Depende de cuántos paneles se pinten, del estado de la pintura actual y del color. Pintar un solo panel cuesta mucho menos que una pintura completa. Damos estimados gratis por escrito después de revisar el auto."
+          }
+        ]
       },
       "insuranceClaims": {
-        "metaTitle": "Reclamos de Seguro Silver Spring, MD | Toda Aseguradora",
-        "metaDescription": "Manejamos su reclamo de seguro de principio a fin en Silver Spring, MD. Todos los seguros principales aceptados. Garantía de por vida.",
-        "title": "Asistencia con Reclamos de Seguro, Silver Spring, MD",
+        "metaTitle": "¿Estimado del Seguro Muy Bajo? Reclamos | Silver Spring",
+        "metaDescription": "¿El estimado del seguro es muy bajo o tiene dudas sobre un reclamo por culpa? Tratamos con su ajustador, presentamos suplementos y hacemos el papeleo.",
+        "title": "Ayuda con Reclamos de Seguro de Auto en Silver Spring, MD",
         "heroImageAlt": "Asesor profesional de reclamos de seguros revisando documentación con cliente satisfecho en el área de consulta de Prestige Auto Body",
         "heroDescription": "Manejamos su reclamo de seguro de auto de principio a fin. Todas las compañías de seguros principales aceptadas, trabajamos directamente con su ajustador para que usted pueda enfocarse en volver a la carretera. Garantía de por vida en cada reparación.",
         "offerings": {
@@ -728,7 +800,29 @@
           "heading": "Aprenda Más Sobre Reclamos de Seguros",
           "description": "Explore nuestro blog para orientación sobre presentación de reclamos, comprensión de su cobertura, trabajo con ajustadores y navegación del proceso de reparación.",
           "linkText": "Leer Nuestro Blog"
-        }
+        },
+        "faqs": [
+          {
+            "question": "¿Qué puedo hacer si el estimado del seguro es muy bajo?",
+            "answer": "El primer estimado del seguro suele hacerse antes de desarmar el auto, así que no incluye el daño oculto. Documentamos lo que encontramos con fotos y medidas y presentamos un suplemento a la aseguradora por las reparaciones adicionales, para que el auto quede bien reparado y no según la primera cifra."
+          },
+          {
+            "question": "¿Cómo funciona un reclamo por culpa en Maryland?",
+            "answer": "Maryland es un estado de culpa (at-fault). Si el otro conductor causó el accidente, puede hacer el reclamo con su aseguradora, o usar su propia cobertura de colisión, pagar su deducible y dejar que su aseguradora lo recupere de ellos. Si la culpa fue suya, su cobertura de colisión paga sus reparaciones, menos el deducible. En cualquier caso trabajamos con la aseguradora que pague."
+          },
+          {
+            "question": "¿Puedo elegir mi propio taller para un reclamo de seguro?",
+            "answer": "Sí. La ley de Maryland le da derecho a elegir su propio taller, sin importar lo que recomiende su aseguradora. Trabajamos directamente con todas las aseguradoras principales por usted."
+          },
+          {
+            "question": "¿Ustedes hacen el papeleo del seguro por mí?",
+            "answer": "Sí. Nos encargamos de enviar el estimado, comunicarnos con su ajustador y todo el papeleo de suplementos, para que no tenga que lidiar solo con el proceso del seguro."
+          },
+          {
+            "question": "¿Usar el seguro afecta la calidad de la reparación?",
+            "answer": "No. Usamos las mismas piezas y técnicas I-CAR Gold Class en cada reparación cubierta por el seguro que en los trabajos pagados por el cliente, con nuestra garantía de por vida."
+          }
+        ]
       },
       "towing": {
         "relatedArticles": {
@@ -750,8 +844,64 @@
           "description": "Explore nuestro blog para consejos sobre mantenimiento de vehículos, protección de pintura, mejores prácticas de detallado y beneficios de recubrimiento cerámico.",
           "linkText": "Leer Nuestro Blog"
         }
+      },
+      "aluminumRepair": {
+        "metaTitle": "Reparación de Carrocería de Aluminio | Silver Spring, MD",
+        "metaDescription": "Reparación de carrocería de aluminio en Silver Spring, MD para camionetas, autos eléctricos y de lujo. Área dedicada, equipo especializado, procedimientos OEM.",
+        "title": "Reparación de Carrocería de Aluminio en Silver Spring, MD",
+        "heroImageAlt": "Técnico profesional de reparación de colisiones usando equipo de medición computarizada de chasis con escáneres láser y pantallas digitales en Prestige Auto Body",
+        "heroDescription": "Cada vez más camionetas, autos eléctricos y autos de lujo se fabrican con aluminio, y el aluminio no se repara como el acero. Lo reparamos en un área dedicada, con herramientas dedicadas y siguiendo los procedimientos del fabricante.",
+        "offerings": {
+          "item1": {
+            "title": "Área dedicada para aluminio",
+            "description": "El trabajo en aluminio se hace separado de la reparación de acero para que el polvo de acero no contamine los paneles ni cause corrosión galvánica debajo de la pintura nueva."
+          },
+          "item2": {
+            "title": "Herramientas exclusivas para aluminio",
+            "description": "Herramientas de mano, equipo de lijado y sistemas para sacar abolladuras que solo se usan en aluminio, para no llevar partículas de acero a su vehículo."
+          },
+          "item3": {
+            "title": "Soldadura y adhesión",
+            "description": "Las estructuras de aluminio se unen con la soldadura, los remaches y los adhesivos estructurales que indica el fabricante, no con métodos para acero."
+          },
+          "item4": {
+            "title": "Procedimientos del fabricante (OEM)",
+            "description": "Cada reparación sigue los procedimientos publicados por el fabricante para su marca y modelo, incluidas las piezas que deben reemplazarse en lugar de repararse."
+          },
+          "item5": {
+            "title": "Reparación de abolladuras en aluminio",
+            "description": "El aluminio se endurece y se rasga donde el acero se estiraría, así que las abolladuras se trabajan con calor controlado y las herramientas adecuadas, o se reemplaza el panel."
+          },
+          "item6": {
+            "title": "Pintura y protección contra la corrosión",
+            "description": "Los paneles reparados se preparan, se les aplica primer y se repintan con el color igualado para sellar el aluminio y combinar con el resto del auto."
+          }
+        },
+        "faqs": [
+          {
+            "question": "¿Mi auto es de aluminio?",
+            "answer": "Muchos lo son, al menos en parte. Las camionetas Ford F-150 y Super Duty, Tesla y otros autos eléctricos, y muchos modelos de Audi, Jaguar, Land Rover, Mercedes-Benz y BMW usan paneles o estructuras de aluminio. El cofre, las puertas y los guardafangos de muchos otros autos también son de aluminio. Un imán no se pega a un panel de aluminio."
+          },
+          {
+            "question": "¿Por qué el aluminio necesita un proceso de taller diferente?",
+            "answer": "El aluminio no tiene la \"memoria\" del acero, así que se agrieta o se rasga si se fuerza demasiado, y se vuelve quebradizo cuando se trabaja repetidamente. Si lo tocan partículas de acero se produce corrosión galvánica que puede levantar la pintura meses después. Por eso el aluminio se repara con herramientas separadas en un área separada."
+          },
+          {
+            "question": "¿Se puede reparar una abolladura en aluminio o hay que reemplazar el panel?",
+            "answer": "Algunas abolladuras en aluminio se reparan con calor controlado y herramientas específicas para aluminio; otras no, y el fabricante puede exigir que se reemplace el panel. Seguimos el procedimiento OEM de su vehículo y le explicamos cuál aplica antes de empezar."
+          },
+          {
+            "question": "¿El seguro cubre la reparación de aluminio?",
+            "answer": "Sí, las reparaciones de colisión en vehículos de aluminio están cubiertas como cualquier otra reparación según su póliza. Pueden costar más por el equipo y los procedimientos que requieren, y lo documentamos para su aseguradora y nos encargamos de los suplementos."
+          },
+          {
+            "question": "¿Reparan autos eléctricos de aluminio?",
+            "answer": "Sí. Los autos eléctricos suelen combinar estructuras de aluminio con sistemas de alto voltaje y sensores de asistencia al conductor. Seguimos los procedimientos de seguridad y reparación del fabricante y escaneamos y recalibramos los sistemas del vehículo después de la reparación."
+          }
+        ]
       }
-    }
+    },
+    "faqHeading": "Preguntas Frecuentes"
   },
   "contact": {
     "metaTitle": "Contáctenos | Prestige Auto Body Inc. | Silver Spring, MD",
@@ -1576,5 +1726,34 @@
       "subtitle": "Reserve su cita de lavado o detallado hoy. Cuidado profesional para todo tipo de vehículo.",
       "button": "Solicitar Cotización"
     }
+  },
+  "areas": {
+    "h1": "Taller de Carrocería y Reparación de Colisiones en {city}, MD",
+    "metaTitle": "Taller de Carrocería {city}, MD | Prestige Auto Body",
+    "metaDescription": "Reparación de colisiones, pintura y reclamos al seguro para conductores de {city}, MD. I-CAR Gold Class, garantía de por vida, grúa 24/7. (301) 578-8779.",
+    "overline": "Atendemos {city}, {county}",
+    "roadsHeading": "Reparación de colisiones para conductores de {city}",
+    "localHeading": "Los vecindarios de {city} que atendemos",
+    "gettingHereHeading": "Cómo traer su auto desde {city}",
+    "servicesHeading": "Nuestros servicios para {city}",
+    "faqHeading": "Preguntas frecuentes de carrocería en {city}",
+    "otherAreasHeading": "Otras zonas que atendemos",
+    "zipLabel": "Códigos postales que atendemos: {zips}",
+    "stats": {
+      "icar": "I-CAR Gold Class",
+      "icarLabel": "técnicos certificados",
+      "warranty": "De por vida",
+      "warrantyLabel": "garantía en la mano de obra",
+      "towing": "24/7",
+      "towingLabel": "grúa y asistencia vial",
+      "insurance": "Todas las aseguradoras",
+      "insuranceLabel": "reclamos resueltos por usted"
+    },
+    "ctaHeadline": "¿Tuvo un accidente en {city}?",
+    "ctaSubtitle": "Pida un estimado gratis, o llámenos 24/7 para remolcar su auto a nuestro taller en Silver Spring.",
+    "hubTitle": "Zonas que Atendemos | Prestige Auto Body",
+    "hubDescription": "Prestige Auto Body repara autos de Silver Spring, Takoma Park, Bethesda, Rockville, Wheaton y todo el condado de Montgomery, MD. Grúa 24/7.",
+    "hubH1": "Carrocería y Reparación de Colisiones en el Condado de Montgomery",
+    "hubIntro": "Nuestro taller está en el 928 de Philadelphia Avenue en Silver Spring, y reparamos autos de conductores de todo el condado de Montgomery y del cercano condado de Prince George's. Elija su zona para ver información local, cómo llegar y respuestas a preguntas comunes."
   }
 }

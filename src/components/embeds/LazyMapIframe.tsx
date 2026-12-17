@@ -37,9 +37,11 @@ export function LazyMapIframe({
 
     // If IntersectionObserver is unavailable, load immediately so the map is
     // never missing for the user.
+    // (Deferred one frame: a synchronous setState in an effect body causes a
+    // cascading render, react-hooks/set-state-in-effect.)
     if (typeof IntersectionObserver === 'undefined') {
-      setVisible(true);
-      return;
+      const frame = requestAnimationFrame(() => setVisible(true));
+      return () => cancelAnimationFrame(frame);
     }
 
     const observer = new IntersectionObserver(

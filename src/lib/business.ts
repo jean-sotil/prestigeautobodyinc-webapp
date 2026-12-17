@@ -57,6 +57,7 @@ export const BUSINESS_INFO = {
     'Auto Painting',
     'Paintless Dent Repair',
     'Frame Straightening',
+    'Aluminum Body Repair',
     'Insurance Claims Assistance',
     '24/7 Towing Service',
     'Rental Car Assistance',

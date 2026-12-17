@@ -45,8 +45,8 @@ export async function generateMetadata({
     alternates: {
       canonical: `/${locale}/blog`,
       languages: {
-        en: '/en/blog',
-        es: '/es/blog',
+        'en-US': '/en/blog',
+        'es-US': '/es/blog',
         'x-default': '/en/blog',
       },
     },

@@ -13,15 +13,15 @@
   },
   {
     "locale": "es",
-    "source": "protect-car-paint-from-sun-damage",
+    "source": "proteger-pintura-auto-dano-solar",
     "anchor": "garantizar una coincidencia de color perfecta",
     "target": "/es/blog/ciencia-igualacion-pintura-auto"
   },
   {
     "locale": "es",
-    "source": "protect-car-paint-from-sun-damage",
+    "source": "proteger-pintura-auto-dano-solar",
     "anchor": "puede que no necesites un repintado completo",
-    "target": "/es/blog/car-paint-repair-myths"
+    "target": "/es/blog/mitos-reparacion-pintura-auto"
   },
   {
     "locale": "en",
@@ -37,15 +37,15 @@
   },
   {
     "locale": "es",
-    "source": "document-car-accident-insurance-claim",
+    "source": "como-documentar-accidente-auto-seguro",
     "anchor": "Los momentos posteriores a un accidente de auto",
-    "target": "/es/blog/what-to-do-after-car-accident"
+    "target": "/es/blog/que-hacer-despues-de-accidente-auto"
   },
   {
     "locale": "es",
-    "source": "document-car-accident-insurance-claim",
+    "source": "como-documentar-accidente-auto-seguro",
     "anchor": "Incluso en accidentes menores",
-    "target": "/es/blog/minor-collision-hidden-damage-inspection"
+    "target": "/es/blog/choque-leve-dano-oculto-inspeccion-profesional"
   },
   {
     "locale": "en",
@@ -67,21 +67,21 @@
   },
   {
     "locale": "es",
-    "source": "ev-collision-repair-specialist",
+    "source": "reparacion-colisiones-vehiculos-electricos-especialista",
     "anchor": "vehículos de aluminio",
-    "target": "/es/blog/aluminum-vs-steel-body-repair"
+    "target": "/es/blog/reparacion-carroceria-aluminio-vs-acero"
   },
   {
     "locale": "es",
-    "source": "ev-collision-repair-specialist",
+    "source": "reparacion-colisiones-vehiculos-electricos-especialista",
     "anchor": "estos sensores pueden desalinearse",
-    "target": "/es/blog/adas-recalibration-after-collision"
+    "target": "/es/blog/recalibracion-adas-despues-de-colision"
   },
   {
     "locale": "es",
-    "source": "ev-collision-repair-specialist",
+    "source": "reparacion-colisiones-vehiculos-electricos-especialista",
     "anchor": "Antes de elegir un taller",
-    "target": "/es/blog/right-to-choose-auto-body-shop"
+    "target": "/es/blog/derecho-a-elegir-taller-carroceria"
   },
   {
     "locale": "en",
@@ -99,13 +99,13 @@
     "locale": "es",
     "source": "prevenir-reparar-oxido-auto-invierno",
     "anchor": "una capa de cera de calidad o un sellador de pintura",
-    "target": "/es/blog/protect-car-paint-from-sun-damage"
+    "target": "/es/blog/proteger-pintura-auto-dano-solar"
   },
   {
     "locale": "es",
     "source": "prevenir-reparar-oxido-auto-invierno",
     "anchor": "pequeñas astillas de pintura",
-    "target": "/es/blog/car-paint-repair-myths"
+    "target": "/es/blog/mitos-reparacion-pintura-auto"
   },
   {
     "locale": "en",
@@ -115,9 +115,9 @@
   },
   {
     "locale": "es",
-    "source": "rental-car-coverage-during-repairs-guide",
+    "source": "guia-cobertura-auto-alquiler-durante-reparaciones",
     "anchor": "de tu bolsillo",
-    "target": "/es/blog/what-is-car-insurance-deductible"
+    "target": "/es/blog/que-es-deducible-seguro-auto"
   },
   {
     "locale": "en",
@@ -139,21 +139,21 @@
   },
   {
     "locale": "es",
-    "source": "minor-collision-hidden-damage-inspection",
+    "source": "choque-leve-dano-oculto-inspeccion-profesional",
     "anchor": "intercambiar información",
-    "target": "/es/blog/document-car-accident-insurance-claim"
+    "target": "/es/blog/como-documentar-accidente-auto-seguro"
   },
   {
     "locale": "es",
-    "source": "minor-collision-hidden-damage-inspection",
+    "source": "choque-leve-dano-oculto-inspeccion-profesional",
     "anchor": "monitoreo de punto ciego y alerta de colisión frontal (ADAS)",
-    "target": "/es/blog/adas-recalibration-after-collision"
+    "target": "/es/blog/recalibracion-adas-despues-de-colision"
   },
   {
     "locale": "es",
-    "source": "minor-collision-hidden-damage-inspection",
+    "source": "choque-leve-dano-oculto-inspeccion-profesional",
     "anchor": "barra de acero o aluminio",
-    "target": "/es/blog/aluminum-vs-steel-body-repair"
+    "target": "/es/blog/reparacion-carroceria-aluminio-vs-acero"
   },
   {
     "locale": "en",
@@ -189,7 +189,7 @@
     "locale": "es",
     "source": "que-hacer-estimado-seguro-muy-bajo",
     "anchor": "una tarifa de mano de obra más baja",
-    "target": "/es/blog/how-to-read-auto-body-estimate"
+    "target": "/es/blog/como-leer-estimado-carroceria"
   },
   {
     "locale": "en",
@@ -211,19 +211,19 @@
   },
   {
     "locale": "es",
-    "source": "hail-damage-repair-guide",
+    "source": "guia-reparacion-danos-por-granizo",
     "anchor": "porción de cobertura completa (comprehensive)",
-    "target": "/es/blog/collision-vs-comprehensive-insurance-guide"
+    "target": "/es/blog/seguro-colision-vs-cobertura-amplia"
   },
   {
     "locale": "es",
-    "source": "hail-damage-repair-guide",
+    "source": "guia-reparacion-danos-por-granizo",
     "anchor": "el monto de su deducible",
-    "target": "/es/blog/what-is-car-insurance-deductible"
+    "target": "/es/blog/que-es-deducible-seguro-auto"
   },
   {
     "locale": "es",
-    "source": "hail-damage-repair-guide",
+    "source": "guia-reparacion-danos-por-granizo",
     "anchor": "Usando tecnología avanzada como un espectrofotómetro",
     "target": "/es/blog/ciencia-igualacion-pintura-auto"
   },
@@ -253,25 +253,25 @@
   },
   {
     "locale": "es",
-    "source": "car-paint-repair-myths",
+    "source": "mitos-reparacion-pintura-auto",
     "anchor": "constantemente expuesta a los rayos UV",
-    "target": "/es/blog/protect-car-paint-from-sun-damage"
+    "target": "/es/blog/proteger-pintura-auto-dano-solar"
   },
   {
     "locale": "es",
-    "source": "car-paint-repair-myths",
+    "source": "mitos-reparacion-pintura-auto",
     "anchor": "un código de pintura específico",
     "target": "/es/blog/ciencia-igualacion-pintura-auto"
   },
   {
     "locale": "es",
-    "source": "car-paint-repair-myths",
+    "source": "mitos-reparacion-pintura-auto",
     "anchor": "los de lujo y eléctricos",
-    "target": "/es/blog/ev-collision-repair-specialist"
+    "target": "/es/blog/reparacion-colisiones-vehiculos-electricos-especialista"
   },
   {
     "locale": "es",
-    "source": "car-paint-repair-myths",
+    "source": "mitos-reparacion-pintura-auto",
     "anchor": "del óxido y la corrosión",
     "target": "/es/blog/prevenir-reparar-oxido-auto-invierno"
   },
@@ -297,13 +297,13 @@
     "locale": "es",
     "source": "taller-carroceria-vs-mecanico-senales",
     "anchor": "puede haber daños ocultos",
-    "target": "/es/blog/minor-collision-hidden-damage-inspection"
+    "target": "/es/blog/choque-leve-dano-oculto-inspeccion-profesional"
   },
   {
     "locale": "es",
     "source": "taller-carroceria-vs-mecanico-senales",
     "anchor": "recalibración ADAS necesaria vinculada a la cámara del parabrisas",
-    "target": "/es/blog/adas-recalibration-windshield-replacement"
+    "target": "/es/blog/recalibracion-adas-reemplazo-parabrisas"
   },
   {
     "locale": "es",
@@ -325,13 +325,13 @@
   },
   {
     "locale": "es",
-    "source": "adas-recalibration-windshield-replacement",
+    "source": "recalibracion-adas-reemplazo-parabrisas",
     "anchor": "Después de cualquier colisión",
-    "target": "/es/blog/adas-recalibration-after-collision"
+    "target": "/es/blog/recalibracion-adas-despues-de-colision"
   },
   {
     "locale": "es",
-    "source": "adas-recalibration-windshield-replacement",
+    "source": "recalibracion-adas-reemplazo-parabrisas",
     "anchor": "seguimos los procedimientos del fabricante (OEM)",
     "target": "/es/blog/partes-oem-vs-aftermarket-reparacion-colision"
   },
@@ -349,13 +349,13 @@
   },
   {
     "locale": "es",
-    "source": "collision-vs-comprehensive-insurance-guide",
+    "source": "seguro-colision-vs-cobertura-amplia",
     "anchor": "qué podrías tener que pagar de tu bolsillo",
-    "target": "/es/blog/what-is-car-insurance-deductible"
+    "target": "/es/blog/que-es-deducible-seguro-auto"
   },
   {
     "locale": "es",
-    "source": "collision-vs-comprehensive-insurance-guide",
+    "source": "seguro-colision-vs-cobertura-amplia",
     "anchor": "piezas OEM (Fabricante de Equipo Original)",
     "target": "/es/blog/partes-oem-vs-aftermarket-reparacion-colision"
   },
@@ -375,13 +375,13 @@
     "locale": "es",
     "source": "ciencia-igualacion-pintura-auto",
     "anchor": "La exposición al sol (rayos UV)",
-    "target": "/es/blog/protect-car-paint-from-sun-damage"
+    "target": "/es/blog/proteger-pintura-auto-dano-solar"
   },
   {
     "locale": "es",
     "source": "ciencia-igualacion-pintura-auto",
     "anchor": "código de pintura de fábrica",
-    "target": "/es/blog/car-paint-repair-myths"
+    "target": "/es/blog/mitos-reparacion-pintura-auto"
   },
   {
     "locale": "en",
@@ -403,21 +403,21 @@
   },
   {
     "locale": "es",
-    "source": "how-to-read-auto-body-estimate",
+    "source": "como-leer-estimado-carroceria",
     "anchor": "Pintar un panel adyacente no dañado",
     "target": "/es/blog/ciencia-igualacion-pintura-auto"
   },
   {
     "locale": "es",
-    "source": "how-to-read-auto-body-estimate",
+    "source": "como-leer-estimado-carroceria",
     "anchor": "(OEM, Aftermarket, Usada/LKQ)",
     "target": "/es/blog/partes-oem-vs-aftermarket-reparacion-colision"
   },
   {
     "locale": "es",
-    "source": "how-to-read-auto-body-estimate",
+    "source": "como-leer-estimado-carroceria",
     "anchor": "potencial daño oculto",
-    "target": "/es/blog/minor-collision-hidden-damage-inspection"
+    "target": "/es/blog/choque-leve-dano-oculto-inspeccion-profesional"
   },
   {
     "locale": "en",
@@ -433,13 +433,13 @@
   },
   {
     "locale": "es",
-    "source": "aluminum-vs-steel-body-repair",
+    "source": "reparacion-carroceria-aluminio-vs-acero",
     "anchor": "vehículo eléctrico",
-    "target": "/es/blog/ev-collision-repair-specialist"
+    "target": "/es/blog/reparacion-colisiones-vehiculos-electricos-especialista"
   },
   {
     "locale": "es",
-    "source": "aluminum-vs-steel-body-repair",
+    "source": "reparacion-carroceria-aluminio-vs-acero",
     "anchor": "corrosión a largo plazo",
     "target": "/es/blog/prevenir-reparar-oxido-auto-invierno"
   },
@@ -457,15 +457,15 @@
   },
   {
     "locale": "es",
-    "source": "adas-recalibration-after-collision",
+    "source": "recalibracion-adas-despues-de-colision",
     "anchor": "no para su mecánico local",
     "target": "/es/blog/taller-carroceria-vs-mecanico-senales"
   },
   {
     "locale": "es",
-    "source": "adas-recalibration-after-collision",
+    "source": "recalibracion-adas-despues-de-colision",
     "anchor": "un simple reemplazo del parabrisas",
-    "target": "/es/blog/adas-recalibration-windshield-replacement"
+    "target": "/es/blog/recalibracion-adas-reemplazo-parabrisas"
   },
   {
     "locale": "en",
@@ -487,21 +487,21 @@
   },
   {
     "locale": "es",
-    "source": "what-is-car-insurance-deductible",
+    "source": "que-es-deducible-seguro-auto",
     "anchor": "daños por granizo",
-    "target": "/es/blog/hail-damage-repair-guide"
+    "target": "/es/blog/guia-reparacion-danos-por-granizo"
   },
   {
     "locale": "es",
-    "source": "what-is-car-insurance-deductible",
+    "source": "que-es-deducible-seguro-auto",
     "anchor": "Cobertura Comprensiva",
-    "target": "/es/blog/collision-vs-comprehensive-insurance-guide"
+    "target": "/es/blog/seguro-colision-vs-cobertura-amplia"
   },
   {
     "locale": "es",
-    "source": "what-is-car-insurance-deductible",
+    "source": "que-es-deducible-seguro-auto",
     "anchor": "Después de un accidente de auto",
-    "target": "/es/blog/what-to-do-after-car-accident"
+    "target": "/es/blog/que-hacer-despues-de-accidente-auto"
   },
   {
     "locale": "en",
@@ -519,13 +519,13 @@
     "locale": "es",
     "source": "que-es-un-suplemento-de-carroceria",
     "anchor": "al estimado de reparación original",
-    "target": "/es/blog/how-to-read-auto-body-estimate"
+    "target": "/es/blog/como-leer-estimado-carroceria"
   },
   {
     "locale": "es",
     "source": "que-es-un-suplemento-de-carroceria",
     "anchor": "no puede ver todos los daños ocultos",
-    "target": "/es/blog/minor-collision-hidden-damage-inspection"
+    "target": "/es/blog/choque-leve-dano-oculto-inspeccion-profesional"
   },
   {
     "locale": "en",
@@ -547,21 +547,21 @@
   },
   {
     "locale": "es",
-    "source": "what-to-do-after-car-accident",
+    "source": "que-hacer-despues-de-accidente-auto",
     "anchor": "la cobertura de auto de alquiler",
-    "target": "/es/blog/rental-car-coverage-during-repairs-guide"
+    "target": "/es/blog/guia-cobertura-auto-alquiler-durante-reparaciones"
   },
   {
     "locale": "es",
-    "source": "what-to-do-after-car-accident",
+    "source": "que-hacer-despues-de-accidente-auto",
     "anchor": "tienes el derecho de elegir a dónde se remolca tu auto",
-    "target": "/es/blog/right-to-choose-auto-body-shop"
+    "target": "/es/blog/derecho-a-elegir-taller-carroceria"
   },
   {
     "locale": "es",
-    "source": "what-to-do-after-car-accident",
+    "source": "que-hacer-despues-de-accidente-auto",
     "anchor": "presenta un reporte policial",
-    "target": "/es/blog/document-car-accident-insurance-claim"
+    "target": "/es/blog/como-documentar-accidente-auto-seguro"
   },
   {
     "locale": "en",
@@ -579,7 +579,7 @@
     "locale": "es",
     "source": "partes-oem-vs-aftermarket-reparacion-colision",
     "anchor": "el estimado, lleno de siglas",
-    "target": "/es/blog/how-to-read-auto-body-estimate"
+    "target": "/es/blog/como-leer-estimado-carroceria"
   },
   {
     "locale": "es",
@@ -607,20 +607,32 @@
   },
   {
     "locale": "es",
-    "source": "right-to-choose-auto-body-shop",
+    "source": "derecho-a-elegir-taller-carroceria",
     "anchor": "tarifas de mano de obra con descuento",
-    "target": "/es/blog/how-to-read-auto-body-estimate"
+    "target": "/es/blog/como-leer-estimado-carroceria"
   },
   {
     "locale": "es",
-    "source": "right-to-choose-auto-body-shop",
+    "source": "derecho-a-elegir-taller-carroceria",
     "anchor": "piezas no originales (aftermarket)",
     "target": "/es/blog/partes-oem-vs-aftermarket-reparacion-colision"
   },
   {
     "locale": "es",
-    "source": "right-to-choose-auto-body-shop",
+    "source": "derecho-a-elegir-taller-carroceria",
     "anchor": "negociar con la compañía de seguros",
     "target": "/es/blog/que-hacer-estimado-seguro-muy-bajo"
+  },
+  {
+    "locale": "en",
+    "source": "aluminum-vs-steel-body-repair",
+    "anchor": "correctly repair both aluminum and advanced high-strength steel vehicles",
+    "target": "/en/aluminum-repair"
+  },
+  {
+    "locale": "es",
+    "source": "reparacion-carroceria-aluminio-vs-acero",
+    "anchor": "reparar correctamente vehículos tanto de aluminio como de acero avanzado de alta resistencia",
+    "target": "/es/reparacion-de-aluminio"
   }
 ]

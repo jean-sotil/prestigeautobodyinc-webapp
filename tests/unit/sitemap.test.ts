@@ -31,10 +31,10 @@ describe('sitemap', () => {
       | Record<string, string>
       | undefined;
 
-    expect(languages?.en).toBe(
+    expect(languages?.['en-US']).toBe(
       'https://www.prestigeautobodyinc.com/en/auto-body-services',
     );
-    expect(languages?.es).toBe(
+    expect(languages?.['es-US']).toBe(
       'https://www.prestigeautobodyinc.com/es/servicios-de-carroceria',
     );
   });

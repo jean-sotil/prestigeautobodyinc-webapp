@@ -21,6 +21,7 @@ export default async function Footer({ className = '' }: FooterProps) {
     { href: '/collision-repair', label: t('quickLinks.collisionRepair') },
     { href: '/auto-body-services', label: t('quickLinks.autoBodyServices') },
     { href: '/auto-painting', label: t('quickLinks.paintSolutions') },
+    { href: '/aluminum-repair', label: nav('aluminumRepair') },
     { href: '/towing', label: nav('towing') },
     { href: '/rental-assistance', label: nav('rentalAssistance') },
     { href: '/insurance-claims', label: t('quickLinks.insuranceClaims') },
@@ -30,6 +31,7 @@ export default async function Footer({ className = '' }: FooterProps) {
     { href: '/our-team', label: nav('ourTeam') },
     { href: '/certifications', label: nav('certifications') },
     { href: '/locations', label: nav('locations') },
+    { href: '/areas', label: nav('areas') },
     { href: '/gallery', label: nav('gallery') },
     { href: '/blog', label: nav('blog') },
   ];

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { BASE_URL } from '@/lib/seo';
+import { AREA_SLUGS } from '@/lib/areas';
 import { getPayload } from 'payload';
 import config from '@/payload/payload.config';
 
@@ -33,6 +34,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { en: '/en/terms-of-service', es: '/es/terminos-de-servicio' },
     { en: '/en/blog', es: '/es/blog' },
     { en: '/en/car-wash-detailing', es: '/es/lavado-y-detallado' },
+    { en: '/en/aluminum-repair', es: '/es/reparacion-de-aluminio' },
+    { en: '/en/areas', es: '/es/areas' },
+    // Service-area pages (Organic Ranking Plan §5.1)
+    ...AREA_SLUGS.map((slug) => ({
+      en: `/en/areas/${slug}`,
+      es: `/es/areas/${slug}`,
+    })),
   ];
 
   // Add static pages
@@ -45,8 +53,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: en === '/en' ? 1 : 0.8,
         alternates: {
           languages: {
-            en: `${baseUrl}${en}`,
-            es: `${baseUrl}${es}`,
+            'en-US': `${baseUrl}${en}`,
+            'es-US': `${baseUrl}${es}`,
           },
         },
       },
@@ -57,8 +65,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: es === '/es' ? 0.95 : 0.8,
         alternates: {
           languages: {
-            en: `${baseUrl}${en}`,
-            es: `${baseUrl}${es}`,
+            'en-US': `${baseUrl}${en}`,
+            'es-US': `${baseUrl}${es}`,
           },
         },
       },
@@ -124,8 +132,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           : {
               alternates: {
                 languages: {
-                  en: `${baseUrl}/en/blog/${enSlug}`,
-                  es: `${baseUrl}/es/blog/${esSlug}`,
+                  'en-US': `${baseUrl}/en/blog/${enSlug}`,
+                  'es-US': `${baseUrl}/es/blog/${esSlug}`,
                 },
               },
             }),
@@ -141,8 +149,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: 0.7,
         alternates: {
           languages: {
-            en: `${baseUrl}/en/blog/${enSlug}`,
-            es: `${baseUrl}/es/blog/${esSlug}`,
+            'en-US': `${baseUrl}/en/blog/${enSlug}`,
+            'es-US': `${baseUrl}/es/blog/${esSlug}`,
           },
         },
       });

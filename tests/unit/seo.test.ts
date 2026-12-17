@@ -68,8 +68,8 @@ describe('buildPageMetadata', () => {
     });
 
     const languages = meta.alternates?.languages as Record<string, string>;
-    expect(languages.en).toContain('/en/contact');
-    expect(languages.es).toContain('/es/contacto');
+    expect(languages['en-US']).toContain('/en/contact');
+    expect(languages['es-US']).toContain('/es/contacto');
     expect(languages['x-default']).toContain('/en/contact');
   });
 

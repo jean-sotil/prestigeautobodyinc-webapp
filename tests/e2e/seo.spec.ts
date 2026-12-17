@@ -67,11 +67,11 @@ test.describe('SEO — Hreflang Alternates', () => {
       await p.goto(`/en${page.path}`, { waitUntil: 'domcontentloaded' });
 
       // Should have hreflang for en
-      const enLink = p.locator('link[hreflang="en"]');
+      const enLink = p.locator('link[hreflang="en-US"]');
       await expect(enLink).toHaveAttribute('href', /\/en/);
 
       // Should have hreflang for es
-      const esLink = p.locator('link[hreflang="es"]');
+      const esLink = p.locator('link[hreflang="es-US"]');
       await expect(esLink).toHaveAttribute('href', /\/es/);
 
       // Should have x-default

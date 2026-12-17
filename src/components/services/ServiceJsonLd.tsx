@@ -22,6 +22,8 @@ interface ServiceJsonLdProps {
   schemaType?: string;
   showAggregateRating?: boolean;
   offerCatalog?: OfferItem[];
+  /** Overrides the business-wide areaServed, e.g. one city on an area page. */
+  areaServed?: unknown;
 }
 
 export async function ServiceJsonLd({
@@ -33,6 +35,7 @@ export async function ServiceJsonLd({
   schemaType = 'AutoRepair',
   showAggregateRating = false,
   offerCatalog,
+  areaServed,
 }: ServiceJsonLdProps) {
   const serviceTypes = serviceType
     ? Array.isArray(serviceType)
@@ -60,7 +63,7 @@ export async function ServiceJsonLd({
       telephone: BUSINESS_INFO.telephone,
       url: BUSINESS_INFO.url,
     },
-    areaServed: BUSINESS_INFO.areaServed,
+    areaServed: areaServed ?? BUSINESS_INFO.areaServed,
     serviceType: serviceTypes,
     priceRange: BUSINESS_INFO.priceRange,
     '@language': locale,

@@ -28,7 +28,9 @@
     "blog": "Blog",
     "getAQuote": "Get a Quote",
     "carWashDetailing": "Car Wash & Detailing",
-    "carWashDetailingDesc": "Hand wash, full detail & ceramic coating"
+    "carWashDetailingDesc": "Hand wash, full detail & ceramic coating",
+    "areas": "Areas We Serve",
+    "aluminumRepair": "Aluminum Repair"
   },
   "blog": {
     "meta": {
@@ -559,9 +561,9 @@
     "breadcrumbServices": "Services",
     "pages": {
       "collisionRepair": {
-        "metaTitle": "Collision Repair Silver Spring, MD | I-CAR Gold Class",
-        "metaDescription": "Collision repair in Silver Spring, MD. I-CAR Gold Class technicians, computerized frame measuring, lifetime warranty. All insurance accepted.",
-        "title": "Collision Repair Silver Spring, MD",
+        "metaTitle": "Auto Collision Repair & Body Shop | Silver Spring, MD",
+        "metaDescription": "Auto collision repair near you in Silver Spring, MD. I-CAR Gold Class body shop, 24/7 towing, lifetime warranty and all insurance accepted. Free estimates.",
+        "title": "Auto Collision Repair in Silver Spring, MD",
         "heroImageAlt": "Professional collision repair technician using computerized frame measuring equipment with laser scanners and digital displays at Prestige Auto Body",
         "heroDescription": "Expert collision repair with computerized frame measuring, paintless dent repair, and I-CAR Gold Class certified technicians. We restore your vehicle to pre-accident condition, fast, affordable, and backed by a lifetime warranty.",
         "offerings": {
@@ -599,12 +601,38 @@
           "heading": "Learn More About Collision Repair",
           "description": "Explore our blog for expert tips, guidance, and real-world insights about collision repair, vehicle recovery, and working with insurance companies.",
           "linkText": "Read Our Blog"
-        }
+        },
+        "faqs": [
+          {
+            "question": "Where is the nearest collision repair shop to me?",
+            "answer": "Prestige Auto Body is at 928 Philadelphia Avenue, Silver Spring, MD 20910, and serves drivers across Montgomery County, including Takoma Park, Bethesda, Rockville and Wheaton. If your car can't be driven, our 24/7 towing brings it to the shop."
+          },
+          {
+            "question": "What should I do right after a car accident?",
+            "answer": "Move to safety if you can, call 911 if anyone is hurt, exchange insurance details with the other driver and photograph the damage and the scene. Then call us at (301) 578-8779: we can tow the car and help you open the insurance claim."
+          },
+          {
+            "question": "What is included in collision repair?",
+            "answer": "Collision repair at Prestige Auto Body includes dent removal, frame straightening, panel replacement, repainting and restoring the vehicle to its pre-accident condition. We use OEM and high-quality aftermarket parts and match paint with computer color-matching technology."
+          },
+          {
+            "question": "Will my car look the same after collision repair?",
+            "answer": "Yes. Our technicians use computer color matching and I-CAR Gold Class techniques to restore your vehicle to its original factory appearance, and every repair is backed by our lifetime warranty."
+          },
+          {
+            "question": "Do I have to use the body shop my insurance company recommends?",
+            "answer": "No. Maryland law gives you the right to choose your own repair shop regardless of what your insurer recommends. We offer free, no-obligation estimates and work directly with all insurance carriers."
+          },
+          {
+            "question": "How long does collision repair take?",
+            "answer": "It depends on the damage and on parts availability. Light collision work can be done in a few days, while structural repairs take longer. We give you a timeline with the estimate and keep you and your insurer updated."
+          }
+        ]
       },
       "autoBodyServices": {
         "metaTitle": "Auto Body Shop in Silver Spring, MD",
         "metaDescription": "Looking for an auto body shop near you in Silver Spring, MD? Dent removal, frame repair, bumper & panel work. I-CAR Gold Class. Lifetime warranty.",
-        "title": "Auto Body Work Services in Silver Spring, MD",
+        "title": "Auto Body Shop in Silver Spring, MD",
         "heroImageAlt": "Complete auto body work facility showing dent repair, structural damage restoration, and bumper replacement services at Prestige Auto Body",
         "heroDescription": "Complete auto body services including dent repair, structural damage restoration, bumper replacement, alloy wheel repair, glass work, and custom body modifications. Over 30 years of certified craftsmanship in Silver Spring.",
         "offerings": {
@@ -642,12 +670,34 @@
           "heading": "Learn More About Auto Body Repair",
           "description": "Explore our blog for expert tips, guidance, and best practices for dent repair, body work restoration, maintaining your vehicle after repair, and more.",
           "linkText": "Read Our Blog"
-        }
+        },
+        "faqs": [
+          {
+            "question": "What does an auto body shop repair?",
+            "answer": "Our auto body shop repairs dents, structural and frame damage, bumpers, alloy wheels and all collision-related bodywork, restoring your vehicle to its pre-accident condition."
+          },
+          {
+            "question": "Should I take my car to a body shop or a mechanic?",
+            "answer": "Go to a body shop for anything involving the outside or the structure of the car: dents, scratches, bumpers, panels, frame damage or misaligned doors after an impact. Go to a mechanic for engine, brake, transmission and other mechanical problems. After an accident you often need a body shop first."
+          },
+          {
+            "question": "Can a minor fender bender cause hidden damage?",
+            "answer": "Yes. A bumper cover can look fine while the brackets, energy absorber, sensors or even the frame behind it are damaged. We inspect behind the panels and scan the vehicle so hidden damage is found and included in the estimate."
+          },
+          {
+            "question": "How long does an auto body repair take?",
+            "answer": "Most auto body repairs take between 3 and 10 business days depending on the extent of the damage, parts availability and whether frame straightening or a full repaint is required."
+          },
+          {
+            "question": "Do you work directly with my insurance company?",
+            "answer": "Yes. We work directly with all major insurance carriers, handle the claims paperwork and provide detailed estimates. You can choose your own repair shop regardless of your insurer's recommendation."
+          }
+        ]
       },
       "autoPainting": {
         "metaTitle": "Car Paint Shop in Silver Spring, MD",
         "metaDescription": "Car paint shop near you in Silver Spring, MD. Computerized color matching, eco-friendly paints & a downdraft booth. Full repaints & refinishing.",
-        "title": "Professional Auto Painting in Silver Spring, MD",
+        "title": "Car Painting & Auto Body Paint in Silver Spring, MD",
         "heroImageAlt": "Advanced computerized paint color matching and formulation facility with downdraft paint booth and eco-friendly refinishing technology",
         "heroDescription": "Factory-quality auto painting with computerized color formulation, a state-of-the-art downdraft paint booth, and eco-friendly waterborne finishes. From spot repairs to full vehicle repaints, flawless results guaranteed.",
         "offerings": {
@@ -685,12 +735,34 @@
           "heading": "Learn More About Auto Painting",
           "description": "Explore our blog for expert advice on paint protection, color matching technology, maintaining your finish, and professional painting techniques.",
           "linkText": "Read Our Blog"
-        }
+        },
+        "faqs": [
+          {
+            "question": "What type of paint do you use?",
+            "answer": "We use premium automotive-grade paint with computer color-matching technology for a factory-correct finish that matches your vehicle exactly, backed by our lifetime warranty."
+          },
+          {
+            "question": "Can you fix peeling or failing clear coat?",
+            "answer": "Yes. Once clear coat starts peeling it cannot be patched with polish; the affected panels need to be sanded down, re-based where needed and re-cleared. We refinish only the panels that need it and blend them into the rest of the car."
+          },
+          {
+            "question": "Can you fix scratches without repainting the whole car?",
+            "answer": "Yes. For localized scratches or chips we offer spot and panel repainting with precise color matching, so you only pay for the area affected instead of a full repaint."
+          },
+          {
+            "question": "How long does a full car repaint take?",
+            "answer": "A full vehicle repaint typically takes 5 to 7 business days, depending on the size of the vehicle, the number of panels involved and whether bodywork or dent repair is needed first."
+          },
+          {
+            "question": "How much does it cost to paint a car?",
+            "answer": "It depends on how many panels are involved, the condition of the existing paint and the color. A single panel costs far less than a full repaint. We give free, written estimates after looking at the car."
+          }
+        ]
       },
       "insuranceClaims": {
-        "metaTitle": "Insurance Claims Help Silver Spring, MD | All Carriers",
-        "metaDescription": "Auto insurance claims help in Silver Spring, MD. We handle the paperwork start to finish. All major insurers accepted. Lifetime warranty on repairs.",
-        "title": "Insurance Claims Assistance | Silver Spring, MD",
+        "metaTitle": "Insurance Estimate Too Low? Claims Help | Silver Spring MD",
+        "metaDescription": "Insurance estimate too low, or unsure how an at-fault claim works? We deal with your adjuster, file supplements and do the paperwork. Silver Spring, MD.",
+        "title": "Auto Insurance Claims Help in Silver Spring, MD",
         "heroImageAlt": "Professional insurance claims advisor reviewing documentation with satisfied customer at Prestige Auto Body consultation area",
         "heroDescription": "We handle your auto insurance claim from start to finish. All major insurance companies accepted, we work directly with your adjuster so you can focus on getting back on the road. Lifetime warranty on every repair.",
         "offerings": {
@@ -728,7 +800,29 @@
           "heading": "Learn More About Insurance Claims",
           "description": "Explore our blog for guidance on filing claims, understanding your coverage, working with adjusters, and navigating the repair process.",
           "linkText": "Read Our Blog"
-        }
+        },
+        "faqs": [
+          {
+            "question": "What can I do if the insurance repair estimate is too low?",
+            "answer": "An initial insurance estimate is often written before the car is taken apart, so it misses hidden damage. We document what we find with photos and measurements and submit a supplement to the insurer for the additional repairs, so the car is fixed properly rather than to the first number."
+          },
+          {
+            "question": "How does an at-fault insurance claim work in Maryland?",
+            "answer": "Maryland is an at-fault state. If the other driver caused the accident, you can file with their insurer, or use your own collision coverage, pay your deductible and let your insurer recover it from them. If you were at fault, your own collision coverage pays for your repairs, minus the deductible. Either way we work with whichever insurer is paying."
+          },
+          {
+            "question": "Can I choose my own repair shop for an insurance claim?",
+            "answer": "Yes. Maryland law gives you the right to choose your own repair shop regardless of what your insurance company recommends. We work directly with all major carriers on your behalf."
+          },
+          {
+            "question": "Do you handle the insurance paperwork for me?",
+            "answer": "Yes. We manage the estimate submission, communication with your adjuster and all supplement paperwork, so you do not have to navigate the insurance process alone."
+          },
+          {
+            "question": "Will using insurance affect my repair quality?",
+            "answer": "No. We use the same parts and I-CAR Gold Class techniques on every insurance-covered repair as on out-of-pocket work, backed by our lifetime warranty."
+          }
+        ]
       },
       "towing": {
         "relatedArticles": {
@@ -750,8 +844,64 @@
           "description": "Explore our blog for tips on vehicle maintenance, protecting your paint, detailing best practices, and ceramic coating benefits.",
           "linkText": "Read Our Blog"
         }
+      },
+      "aluminumRepair": {
+        "metaTitle": "Aluminum Auto Body Repair | Silver Spring, MD",
+        "metaDescription": "Aluminum auto body repair in Silver Spring, MD for aluminum trucks, EVs and luxury cars. Dedicated repair area, specialized equipment, OEM procedures.",
+        "title": "Aluminum Auto Body Repair in Silver Spring, MD",
+        "heroImageAlt": "Professional collision repair technician using computerized frame measuring equipment with laser scanners and digital displays at Prestige Auto Body",
+        "heroDescription": "More trucks, EVs and luxury cars are built from aluminum, and aluminum cannot be repaired like steel. We repair it in a dedicated area, with dedicated tools, following the manufacturer’s procedures.",
+        "offerings": {
+          "item1": {
+            "title": "Dedicated aluminum repair area",
+            "description": "Aluminum work is kept apart from steel repair so steel dust cannot contaminate the panels and cause galvanic corrosion under the new paint."
+          },
+          "item2": {
+            "title": "Aluminum-specific tools",
+            "description": "Separate hand tools, sanding equipment and dent-pulling systems used only on aluminum, so no steel particles are carried onto your vehicle."
+          },
+          "item3": {
+            "title": "Welding and bonding",
+            "description": "Aluminum structures are joined with the welding, riveting and structural adhesives the manufacturer specifies, not with steel methods."
+          },
+          "item4": {
+            "title": "OEM repair procedures",
+            "description": "Every repair follows the carmaker’s published procedures for your make and model, including which parts must be replaced rather than repaired."
+          },
+          "item5": {
+            "title": "Aluminum dent repair",
+            "description": "Aluminum work-hardens and tears where steel would stretch, so dents are worked with controlled heat and the right tools, or the panel is replaced."
+          },
+          "item6": {
+            "title": "Paint and corrosion protection",
+            "description": "Repaired panels are prepared, primed and refinished with color-matched paint to seal the aluminum and match the rest of the car."
+          }
+        },
+        "faqs": [
+          {
+            "question": "Is my car made of aluminum?",
+            "answer": "Many are, at least in part. Ford F-150 and Super Duty trucks, Tesla and other EVs, and many Audi, Jaguar, Land Rover, Mercedes-Benz and BMW models use aluminum body panels or structures. Hoods, doors and fenders on many other cars are aluminum too. A magnet will not stick to an aluminum panel."
+          },
+          {
+            "question": "Why does aluminum need a different body shop process?",
+            "answer": "Aluminum does not have the \"memory\" steel has, so it cracks or tears when pushed too far, and it becomes brittle when worked repeatedly. If steel particles touch it they cause galvanic corrosion that can bubble the paint months later. That is why aluminum is repaired with separate tools in a separate area."
+          },
+          {
+            "question": "Can an aluminum dent be repaired, or does the panel have to be replaced?",
+            "answer": "Some aluminum dents can be repaired with controlled heat and aluminum-specific tools; others cannot, and the manufacturer may require the panel to be replaced. We follow the OEM procedure for your vehicle and explain which applies before work starts."
+          },
+          {
+            "question": "Does insurance cover aluminum repair?",
+            "answer": "Yes, collision repairs on aluminum vehicles are covered like any other repair under your policy. Aluminum repairs can cost more because of the equipment and procedures involved, and we document this for your insurer and handle the supplements."
+          },
+          {
+            "question": "Do you repair aluminum electric vehicles?",
+            "answer": "Yes. EVs often combine aluminum structures with high-voltage systems and driver-assistance sensors. We follow the manufacturer’s safety and repair procedures and scan and recalibrate the vehicle’s systems after the repair."
+          }
+        ]
       }
-    }
+    },
+    "faqHeading": "Frequently Asked Questions"
   },
   "contact": {
     "metaTitle": "Contact Us | Prestige Auto Body Inc. | Silver Spring, MD",
@@ -1576,5 +1726,34 @@
       "subtitle": "Book your hand wash or detailing appointment today. Professional care for every vehicle.",
       "button": "Get a Quote"
     }
+  },
+  "areas": {
+    "h1": "Auto Body Shop & Collision Repair in {city}, MD",
+    "metaTitle": "Auto Body Shop {city}, MD | Prestige Auto Body",
+    "metaDescription": "Collision repair, auto painting and insurance claims for {city}, MD drivers. I-CAR Gold Class, lifetime warranty, 24/7 towing. Call (301) 578-8779.",
+    "overline": "Serving {city}, {county}",
+    "roadsHeading": "Collision repair for {city} drivers",
+    "localHeading": "The {city} neighbourhoods we serve",
+    "gettingHereHeading": "Getting your car to us from {city}",
+    "servicesHeading": "Our services for {city}",
+    "faqHeading": "{city} auto body FAQ",
+    "otherAreasHeading": "Other areas we serve",
+    "zipLabel": "ZIP codes served: {zips}",
+    "stats": {
+      "icar": "I-CAR Gold Class",
+      "icarLabel": "certified technicians",
+      "warranty": "Lifetime",
+      "warrantyLabel": "warranty on workmanship",
+      "towing": "24/7",
+      "towingLabel": "towing & roadside help",
+      "insurance": "All insurers",
+      "insuranceLabel": "claims handled for you"
+    },
+    "ctaHeadline": "Been in an accident in {city}?",
+    "ctaSubtitle": "Get a free estimate, or call us 24/7 for a tow to our Silver Spring shop.",
+    "hubTitle": "Areas We Serve | Prestige Auto Body",
+    "hubDescription": "Prestige Auto Body repairs cars from Silver Spring, Takoma Park, Bethesda, Rockville, Wheaton and across Montgomery County, MD. 24/7 towing.",
+    "hubH1": "Auto Body & Collision Repair Across Montgomery County",
+    "hubIntro": "Our shop is at 928 Philadelphia Avenue in Silver Spring, and we repair cars for drivers throughout Montgomery County and nearby Prince George's County. Pick your area for local information, directions and answers to common questions."
   }
 }

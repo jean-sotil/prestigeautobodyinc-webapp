@@ -3,6 +3,7 @@ import {
   revalidateBlogAfterChange,
   revalidateBlogAfterDelete,
 } from '@/payload/hooks/revalidateBlog';
+import { ensureSpanishSlug } from '@/payload/hooks/spanishSlug';
 
 export const BlogPosts: CollectionConfig = {
   slug: 'blog-posts',
@@ -197,6 +198,7 @@ export const BlogPosts: CollectionConfig = {
     },
   ],
   hooks: {
+    beforeValidate: [ensureSpanishSlug],
     afterChange: [revalidateBlogAfterChange],
     afterDelete: [revalidateBlogAfterDelete],
   },
