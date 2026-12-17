@@ -48,6 +48,18 @@ export function resolveSpanishSlug({
 }
 
 /**
+ * Whether a save should have its Spanish slug checked. On create the slug is
+ * always checked (it may be missing). On update only when the request sends
+ * a slug: a partial save (content, meta…) must never rewrite the URL.
+ */
+export function shouldCheckSlug(
+  operation: 'create' | 'update' | string | undefined,
+  data: Record<string, unknown>,
+): boolean {
+  return operation === 'create' || Object.hasOwn(data, 'slug');
+}
+
+/**
  * Guards the n8n → Payload pipeline, which has written English slugs into
  * the Spanish locale (e.g. /es/blog/what-is-car-insurance-deductible).
  */
@@ -55,23 +67,31 @@ export const ensureSpanishSlug: CollectionBeforeValidateHook = async ({
   data,
   req,
   originalDoc,
+  operation,
 }) => {
   if (!data || req.locale !== 'es') return data;
+  if (!shouldCheckSlug(operation, data)) return data;
 
   let englishSlug: string | null = null;
   if (originalDoc?.id) {
     try {
+      // Do NOT pass `req` here. Payload's local API sets `req.locale` from
+      // the `locale` option when it reuses a request, so passing it switched
+      // the surrounding Spanish save to English and wrote the Spanish
+      // document over the English one.
       const en = await req.payload.findByID({
         collection: 'blog-posts',
         id: originalDoc.id,
         locale: 'en',
         fallbackLocale: false,
         depth: 0,
-        req,
       });
       englishSlug = typeof en?.slug === 'string' ? en.slug : null;
     } catch {
       englishSlug = null;
+    } finally {
+      // Belt and braces: whatever happened above, this save stays Spanish.
+      req.locale = 'es';
     }
   }
 
