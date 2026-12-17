@@ -1,6 +1,5 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-// @ts-expect-error — plain .mjs script without type declarations
 import {
   replaceText,
   lengthProblems,

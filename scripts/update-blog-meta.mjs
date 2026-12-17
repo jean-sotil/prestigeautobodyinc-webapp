@@ -66,7 +66,10 @@ export function replaceText(content, from, to) {
   return { status: 'replaced', content: doc };
 }
 
-/** Problems with a plan entry's lengths, as human-readable strings. */
+/**
+ * Problems with a plan entry's lengths, as human-readable strings.
+ * @param {{ title?: string, description?: string }} entry
+ */
 export function lengthProblems({ title, description }) {
   const problems = [];
   if (title !== undefined && title.length > MAX_TITLE) {
