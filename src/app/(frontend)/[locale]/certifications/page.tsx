@@ -67,7 +67,7 @@ export default async function CertificationsPage({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'nav' });
   const tc = await getTranslations({ locale, namespace: 'certificationsPage' });
-  const sections = ['icar', 'gold', 'platinum', 'why'] as const;
+  const sections = ['icar', 'gold', 'platinum'] as const;
 
   const localizedPath = getPathname({
     locale: locale as 'en' | 'es',

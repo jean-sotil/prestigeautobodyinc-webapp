@@ -154,8 +154,6 @@ export function buildLlmsFullTxt(): string {
     '',
     c.icarBody,
     '',
-    c.goldBody,
-    '',
     c.platinumBody,
     '',
   ];

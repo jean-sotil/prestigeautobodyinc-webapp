@@ -141,7 +141,7 @@ export default async function HomePage({
     {
       question: 'Are you I-CAR certified?',
       answer:
-        'Yes. Prestige Auto Body is I-CAR Gold Class certified, the highest training designation in the collision repair industry. Our technicians undergo continuous training to stay current with the latest vehicle technologies and repair procedures.',
+        'Yes. Prestige Auto Body has been an I-CAR Gold Class shop continuously since 2019, and our technicians hold several I-CAR Platinum Level certifications, renewed every year to stay current with how new vehicles are built.',
     },
     {
       question: 'Do you provide rental car assistance?',

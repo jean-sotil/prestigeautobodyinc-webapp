@@ -119,6 +119,18 @@ describe('business facts stay consistent', () => {
     },
   );
 
+  // Certification copy says only what the owner confirmed: I-CAR Gold Class
+  // since 2019 and Platinum Level technicians. ASE was never confirmed.
+  it.each(['en', 'es'])(
+    '%s messages make no unconfirmed certification claim',
+    (locale) => {
+      const text = readFileSync(`messages/${locale}.json`, 'utf8');
+      expect(text).not.toMatch(
+        /\bASE\b|highest industry certif|certificaciones más altas/,
+      );
+    },
+  );
+
   it('llms.txt states the founding year and the I-CAR levels', () => {
     const txt = buildLlmsTxt([]);
     expect(txt).toContain('Founded: 1997');

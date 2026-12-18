@@ -118,7 +118,7 @@
       },
       "slide5": {
         "title": "Técnicos Certificados",
-        "subtitle": "Expertos Certificados I-CAR y ASE en Quién Puede Confiar"
+        "subtitle": "Taller I-CAR Gold Class, Técnicos Platinum Level"
       },
       "slide6": {
         "title": "Calidad Que Se Ve",
@@ -201,8 +201,8 @@
         "description": "Reparación de carrocería de confianza en la comunidad de Silver Spring desde 1997."
       },
       "certified": {
-        "title": "Certificados I-CAR y ASE",
-        "description": "Nuestros técnicos tienen las certificaciones más altas de la industria y capacitación continua."
+        "title": "I-CAR Gold Class Desde 2019",
+        "description": "Nuestros técnicos tienen varias certificaciones I-CAR Platinum Level, renovadas cada año."
       },
       "insurance": {
         "title": "Todos los Seguros Aceptados",
@@ -531,7 +531,7 @@
       },
       "certified": {
         "title": "Certificados I-CAR Gold Class",
-        "description": "Nuestros técnicos poseen las certificaciones más altas de la industria con requisitos de capacitación continua."
+        "description": "Nuestros técnicos tienen varias certificaciones I-CAR Platinum Level, renovadas cada año."
       },
       "warranty": {
         "title": "Garantía de Por Vida",
@@ -1759,15 +1759,13 @@
   },
   "certificationsPage": {
     "metaTitle": "Taller I-CAR Gold Class Desde 2019 | Prestige Auto Body",
-    "metaDescription": "Taller I-CAR Gold Class cada año desde 2019, con técnicos con certificaciones I-CAR Platinum que se renuevan anualmente. Silver Spring, MD. (301) 578-8779.",
-    "intro": "Prestige Auto Body es un taller I-CAR Gold Class de forma continua desde 2019, y nuestros técnicos tienen varias certificaciones I-CAR Platinum.",
+    "metaDescription": "Taller I-CAR Gold Class de forma continua desde 2019. Nuestros técnicos tienen varias certificaciones I-CAR Platinum Level, renovadas cada año. (301) 578-8779.",
+    "intro": "Prestige Auto Body es un taller I-CAR Gold Class de forma continua desde 2019.",
     "icarHeading": "Qué es I-CAR",
     "icarBody": "I-CAR (Inter-Industry Conference on Auto Collision Repair) es una organización internacional dedicada a la capacitación, la certificación y los recursos técnicos para la industria de reparación de colisiones automotrices.",
-    "goldHeading": "Gold Class, desde 2019",
-    "goldBody": "Gold Class es el reconocimiento de I-CAR para los talleres cuyos técnicos mantienen su capacitación al día. Lo hemos mantenido cada año desde 2019.",
-    "platinumHeading": "Técnicos de nivel Platinum",
-    "platinumBody": "Nuestros técnicos tienen varias certificaciones de nivel Platinum de I-CAR, que deben renovarse año tras año. Así se mantienen a la vanguardia de los avances tecnológicos en la construcción de los vehículos nuevos: nuevos materiales, nuevas estructuras y nuevos sistemas de seguridad.",
-    "whyHeading": "Qué significa para su reparación",
-    "whyBody": "Su auto lo reparan técnicos capacitados siguiendo los procedimientos de reparación vigentes para su marca y modelo, y cada reparación está respaldada por nuestra garantía de por vida."
+    "goldHeading": "Gold Class desde 2019",
+    "goldBody": "Somos un taller I-CAR Gold Class de forma continua desde 2019.",
+    "platinumHeading": "Técnicos Platinum Level",
+    "platinumBody": "Nuestros técnicos tienen varias certificaciones I-CAR Platinum Level, requeridas año con año, para mantenerse a la vanguardia de los avances tecnológicos en la construcción de los vehículos nuevos."
   }
 }
