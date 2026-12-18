@@ -56,13 +56,13 @@ describe('revalidateBlogAfterChange', () => {
     expect(revalidatePath).not.toHaveBeenCalled();
   });
 
-  it('returns the doc and only warns when called outside a Next request', () => {
+  it('returns the doc and only warns when called outside a Next request', async () => {
     vi.mocked(revalidatePath).mockImplementation(() => {
       throw new Error('static generation store missing');
     });
     const doc = { ...published, id: 'x' };
 
-    expect(afterChange(doc, draft)).toBe(doc);
+    await expect(afterChange(doc, draft)).resolves.toBe(doc);
     expect(warn).toHaveBeenCalledOnce();
   });
 });

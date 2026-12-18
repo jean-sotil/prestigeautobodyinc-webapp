@@ -1,0 +1,105 @@
+import { readFileSync } from 'node:fs';
+import { describe, expect, it, vi } from 'vitest';
+
+vi.mock('payload', () => ({ getPayload: vi.fn() }));
+vi.mock('@/payload/payload.config', () => ({ default: {} }));
+
+import robots, { AI_CRAWLERS, DISALLOW } from '@/app/robots';
+import { buildLlmsFullTxt, buildLlmsTxt, SERVICES } from '@/lib/llms';
+import { AREAS } from '@/lib/areas';
+import { INDEXNOW_KEY, indexNowBody } from '@/lib/indexnow';
+import { changedUrls } from '@/payload/hooks/revalidateBlog';
+
+describe('robots.txt', () => {
+  const rules = [robots().rules].flat();
+
+  it('names every AI crawler and blocks the same private paths for them', () => {
+    const ai = rules.find((r) => Array.isArray(r.userAgent));
+    expect(ai?.userAgent).toEqual([...AI_CRAWLERS]);
+    expect(ai?.disallow).toEqual(DISALLOW);
+    for (const bot of [
+      'GPTBot',
+      'OAI-SearchBot',
+      'ClaudeBot',
+      'PerplexityBot',
+      'Google-Extended',
+    ]) {
+      expect(AI_CRAWLERS).toContain(bot);
+    }
+  });
+
+  it('keeps /api and /admin blocked for everyone', () => {
+    for (const r of rules) {
+      expect(r.disallow).toEqual(expect.arrayContaining(['/api/', '/admin/']));
+    }
+  });
+});
+
+describe('llms.txt', () => {
+  const posts = [
+    { slug: 'hit-a-deer', title: 'Hit a Deer?', excerpt: 'What to do.' },
+  ];
+  const txt = buildLlmsTxt(posts);
+
+  it('follows the llmstxt.org shape: H1, blockquote summary, H2 link lists', () => {
+    const lines = txt.split('\n');
+    expect(lines[0]).toBe('# Prestige Auto Body');
+    expect(lines[2].startsWith('> ')).toBe(true);
+    expect(txt).toMatch(/^## Services$/m);
+    expect(txt).toMatch(/^## Optional$/m);
+  });
+
+  it('carries the NAP from business.ts and links every service, area and post', () => {
+    expect(txt).toContain('928 Philadelphia Avenue, Silver Spring, MD 20910');
+    expect(txt).toContain('(301) 578-8779');
+    for (const s of SERVICES)
+      expect(txt).toContain(`https://www.prestigeautobodyinc.com${s.path}`);
+    for (const a of AREAS) expect(txt).toContain(`/en/areas/${a.slug}`);
+    expect(txt).toContain(
+      '[Hit a Deer?](https://www.prestigeautobodyinc.com/en/blog/hit-a-deer): What to do.',
+    );
+  });
+
+  it('links only to www URLs', () => {
+    const links = [...txt.matchAll(/\]\((https?:[^)]+)\)/g)].map((m) => m[1]);
+    expect(
+      links.every((l) => l.startsWith('https://www.prestigeautobodyinc.com/')),
+    ).toBe(true);
+  });
+
+  it('full text includes every service FAQ and area', () => {
+    const full = buildLlmsFullTxt();
+    for (const s of SERVICES)
+      for (const f of s.faqs) expect(full).toContain(f.question);
+    for (const a of AREAS) expect(full).toContain(a.copy.en.intro);
+  });
+});
+
+describe('IndexNow', () => {
+  it('serves the key file from /public', () => {
+    expect(readFileSync(`public/${INDEXNOW_KEY}.txt`, 'utf8').trim()).toBe(
+      INDEXNOW_KEY,
+    );
+  });
+
+  it('builds a request for the www host', () => {
+    const body = indexNowBody(['https://www.prestigeautobodyinc.com/en']);
+    expect(body.host).toBe('www.prestigeautobodyinc.com');
+    expect(body.keyLocation).toBe(
+      `https://www.prestigeautobodyinc.com/${INDEXNOW_KEY}.txt`,
+    );
+  });
+
+  it('pings the saved locale’s post URL, the blog index and the sitemap', () => {
+    const base = 'https://www.prestigeautobodyinc.com';
+    expect(changedUrls({ slug: 'que-es-deducible' }, 'es', base)).toEqual([
+      `${base}/es/blog/que-es-deducible`,
+      `${base}/es/blog`,
+      `${base}/sitemap.xml`,
+    ]);
+    expect(changedUrls({}, undefined, base)).toEqual([
+      `${base}/en/blog`,
+      `${base}/sitemap.xml`,
+    ]);
+  });
+});

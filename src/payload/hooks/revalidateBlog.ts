@@ -1,4 +1,6 @@
 import { revalidatePath } from 'next/cache';
+import { submitToIndexNow } from '@/lib/indexnow';
+import { PRODUCTION_URL } from '@/lib/seo';
 import type {
   CollectionAfterChangeHook,
   CollectionAfterDeleteHook,
@@ -45,12 +47,35 @@ function revalidateBlog(req: PayloadRequest): void {
   }
 }
 
-export const revalidateBlogAfterChange: CollectionAfterChangeHook = ({
+/**
+ * The public URLs a save changed, for IndexNow: the post itself in the locale
+ * that was saved (n8n saves EN, then ES, so each gets its own ping), plus the
+ * blog index and sitemap. Unpublishing pings too, so engines drop the URL.
+ */
+export function changedUrls(
+  doc: PublishState & { slug?: unknown },
+  locale: string | undefined,
+  baseUrl: string,
+): string[] {
+  const lang = locale === 'es' ? 'es' : 'en';
+  const urls = [`${baseUrl}/${lang}/blog`, `${baseUrl}/sitemap.xml`];
+  if (typeof doc?.slug === 'string' && doc.slug) {
+    urls.unshift(`${baseUrl}/${lang}/blog/${doc.slug}`);
+  }
+  return urls;
+}
+
+export const revalidateBlogAfterChange: CollectionAfterChangeHook = async ({
   doc,
   previousDoc,
   req,
 }) => {
-  if (affectsPublicPages(doc, previousDoc)) revalidateBlog(req);
+  if (affectsPublicPages(doc, previousDoc)) {
+    revalidateBlog(req);
+    await submitToIndexNow(
+      changedUrls(doc, req.locale ?? undefined, PRODUCTION_URL),
+    );
+  }
   return doc;
 };
 
