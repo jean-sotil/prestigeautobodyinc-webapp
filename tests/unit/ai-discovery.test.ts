@@ -103,3 +103,26 @@ describe('IndexNow', () => {
     ]);
   });
 });
+
+describe('business facts stay consistent', () => {
+  // Founded 1997 (owner, Dec 2026). The site once said 30+, 40+ and "since
+  // 2004" at the same time; chatbots repeat whichever version they read.
+  const stale =
+    /\b(30|40)\+|three decades|tres décadas|since 2004|desde 2004|over 30 years|más de 30 años/i;
+
+  it.each(['en', 'es'])(
+    '%s messages carry no stale years-in-business claim',
+    (locale) => {
+      const text = readFileSync(`messages/${locale}.json`, 'utf8');
+      expect(text.match(stale)).toBeNull();
+      expect(text).toContain('1997');
+    },
+  );
+
+  it('llms.txt states the founding year and the I-CAR levels', () => {
+    const txt = buildLlmsTxt([]);
+    expect(txt).toContain('Founded: 1997');
+    expect(txt).toContain('I-CAR Gold Class shop every year since 2019');
+    expect(buildLlmsFullTxt()).toContain('Platinum');
+  });
+});

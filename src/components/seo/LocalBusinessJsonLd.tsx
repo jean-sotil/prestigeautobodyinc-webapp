@@ -29,6 +29,8 @@ export function LocalBusinessJsonLd({
     telephone: BUSINESS_INFO.telephone,
     faxNumber: BUSINESS_INFO.faxNumber,
     email: BUSINESS_INFO.email,
+    foundingDate: BUSINESS_INFO.foundingDate,
+    award: BUSINESS_INFO.awards,
     priceRange: BUSINESS_INFO.priceRange,
     currenciesAccepted: BUSINESS_INFO.currenciesAccepted,
     paymentAccepted: BUSINESS_INFO.paymentAccepted,

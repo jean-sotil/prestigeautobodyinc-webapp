@@ -88,7 +88,8 @@ function factLines(): string[] {
     `- Phone: ${SHOP_PHONE_DISPLAY}`,
     `- Email: ${BUSINESS_INFO.email}`,
     `- Hours: Monday–Friday 8:00–18:00, Saturday 8:00–12:00, closed Sunday; towing 24/7`,
-    `- Certification: I-CAR Gold Class`,
+    `- Founded: ${BUSINESS_INFO.foundingDate}`,
+    `- Certification: I-CAR Gold Class shop every year since 2019; technicians hold several I-CAR Platinum-level certifications, renewed yearly`,
     `- Warranty: lifetime warranty on repairs`,
     `- Insurance: works with all insurers, including GEICO, State Farm, Allstate, Progressive, USAA and Nationwide`,
     `- Languages: website in English and Spanish (${url('/es')})`,
@@ -99,7 +100,7 @@ function factLines(): string[] {
 const intro = [
   `# ${BUSINESS_INFO.alternateName}`,
   '',
-  '> Auto body and collision repair shop in Silver Spring, Maryland (Montgomery County). I-CAR Gold Class, lifetime warranty on repairs, free estimates, all insurers accepted, 24/7 towing.',
+  '> Auto body and collision repair shop in Silver Spring, Maryland (Montgomery County), founded in 1997. I-CAR Gold Class since 2019, lifetime warranty on repairs, free estimates, all insurers accepted, 24/7 towing.',
   '',
 ];
 
@@ -139,7 +140,25 @@ export function buildLlmsTxt(posts: LlmsPost[]): string {
 }
 
 export function buildLlmsFullTxt(): string {
-  const out = [...intro, '## Key facts', ...factLines(), ''];
+  const c = en.certificationsPage;
+  const out = [
+    ...intro,
+    '## Key facts',
+    ...factLines(),
+    '',
+    '## Certifications',
+    '',
+    `Page: ${url('/en/certifications')}`,
+    '',
+    c.intro,
+    '',
+    c.icarBody,
+    '',
+    c.goldBody,
+    '',
+    c.platinumBody,
+    '',
+  ];
 
   for (const s of SERVICES) {
     out.push(`## ${s.name}`, '', `Page: ${url(s.path)}`, '', s.summary, '');

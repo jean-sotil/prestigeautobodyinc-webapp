@@ -80,7 +80,7 @@
     "viewAllPosts": "Ver Todos los Artículos",
     "cta": {
       "title": "¿Aún tienes preguntas? Obtén una cotización gratis.",
-      "description": "Envía una foto del daño por mensaje o llama al taller. Técnicos I-CAR Gold Class, Garantía de por Vida, más de 30 años en Silver Spring.",
+      "description": "Envía una foto del daño por mensaje o llama al taller. Técnicos I-CAR Gold Class, Garantía de por Vida, en Silver Spring desde 1997.",
       "button": "Obtener cotización gratis",
       "phone": "(301) 578-8779",
       "phoneAriaLabel": "Llamar a Prestige Auto Body al (301) 578-8779"
@@ -102,7 +102,7 @@
       "ctaSecondary": "Contáctenos",
       "slide1": {
         "title": "Prestige Auto Body Inc.",
-        "subtitle": "Su Socio de Confianza en Reparación de Carrocería Desde 2004"
+        "subtitle": "Su Socio de Confianza en Reparación de Carrocería Desde 1997"
       },
       "slide2": {
         "title": "Reparación Experta de Colisiones",
@@ -155,8 +155,8 @@
     "stats": {
       "title": "Nuestro Historial",
       "experience": {
-        "value": "40+",
-        "label": "Años de Experiencia"
+        "value": "1997",
+        "label": "Año de Fundación"
       },
       "rating": {
         "value": "4.7★",
@@ -197,8 +197,8 @@
     "whyChooseUs": {
       "title": "¿Por Qué Elegir Prestige?",
       "experience": {
-        "title": "30+ Años de Experiencia",
-        "description": "Tres décadas de excelencia confiable en reparación de carrocería en la comunidad de Silver Spring."
+        "title": "Desde 1997",
+        "description": "Reparación de carrocería de confianza en la comunidad de Silver Spring desde 1997."
       },
       "certified": {
         "title": "Certificados I-CAR y ASE",
@@ -421,7 +421,7 @@
       "alt": "Prestige Auto Body, sedán de lujo impecable en taller de carrocería de última generación con equipo moderno e iluminación profesional",
       "imgTitle": "Prestige Auto Body Inc, Taller Premium de Reparación de Carrocería en Silver Spring, MD",
       "h1": "El Mejor Taller de Carrocería y Reparación de Colisiones en Silver Spring, MD",
-      "subtitle": "Expertos en reparación de colisiones certificados I-CAR Gold Class para todas las marcas y modelos, desde vehículos de lujo hasta camiones de trabajo. Con capacitación avanzada, tecnología de vanguardia y más de 30 años de experiencia práctica, nuestros técnicos certificados entregan un trabajo confiable y meticuloso en cada reparación.",
+      "subtitle": "Expertos en reparación de colisiones certificados I-CAR Gold Class para todas las marcas y modelos, desde vehículos de lujo hasta camiones de trabajo. Con capacitación avanzada, tecnología de vanguardia y experiencia práctica desde 1997, nuestros técnicos certificados entregan un trabajo confiable y meticuloso en cada reparación.",
       "estimatePrompt": "Obtenga su cotización gratis.",
       "emailPlaceholder": "su@email.com",
       "emailLabel": "Dirección de correo electrónico",
@@ -433,7 +433,7 @@
       "galleryLink": "Mira nuestra Galería"
     },
     "whyChooseUsBullets": {
-      "experience": "Más de tres décadas de experiencia en reparación de colisiones",
+      "experience": "Experiencia en reparación de colisiones desde 1997",
       "certified": "Técnicos certificados I-CAR Gold Class",
       "warranty": "Garantía de por vida en todas las reparaciones",
       "insurance": "Aceptamos todos los seguros principales y presentamos reclamos por usted",
@@ -465,7 +465,7 @@
         "location": "Bethesda, MD"
       },
       "review3": {
-        "text": "El mejor taller de carrocería del área. 30+ años y se nota. La garantía de por vida da verdadera tranquilidad.",
+        "text": "El mejor taller de carrocería del área. La garantía de por vida da verdadera tranquilidad.",
         "name": "Carlos R.",
         "location": "Rockville, MD"
       }
@@ -515,19 +515,19 @@
   },
   "about": {
     "metaTitle": "Nosotros | Prestige Auto Body Inc. | Silver Spring, MD",
-    "metaDescription": "Más de 30 años de reparación profesional de carrocería en Silver Spring, MD. Certificados I-CAR Gold Class, garantía de por vida en todas las reparaciones.",
+    "metaDescription": "Reparación profesional de carrocería en Silver Spring, MD desde 1997. Certificados I-CAR Gold Class, garantía de por vida en todas las reparaciones.",
     "heroImageAlt": "Servicios completos de carrocería incluyendo reparación de abolladuras, trabajo estructural de chasis, reparación de parachoques, restauración de rines, reemplazo de vidrios y pintura",
     "heroTitle": "Reparación Completa de Carrocería, Abolladuras, Trabajo Estructural, Pintura y Más",
     "heading": "Nosotros",
-    "subtitle": "Más de 30 años de servicios profesionales de reparación de carrocería",
-    "intro": "Prestige Auto Body Inc. ha servido a la comunidad de Silver Spring por más de 30 años con servicios profesionales de reparación de carrocería. Nuestro compromiso con la calidad del trabajo y la satisfacción del cliente nos ha convertido en un nombre de confianza en la industria.",
+    "subtitle": "Servicios profesionales de reparación de carrocería desde 1997",
+    "intro": "Prestige Auto Body Inc. ha servido a la comunidad de Silver Spring desde 1997 con servicios profesionales de reparación de carrocería. Nuestro compromiso con la calidad del trabajo y la satisfacción del cliente nos ha convertido en un nombre de confianza en la industria.",
     "missionTitle": "Nuestra Misión",
     "mission": "Ofrecer reparación de colisiones y pintura automotriz de calidad de fábrica con integridad, transparencia y garantía de por vida, para que cada cliente se vaya confiado de que su vehículo ha sido restaurado a su condición pre-accidente.",
     "valuesTitle": "Por Qué los Clientes Confían en Nosotros",
     "values": {
       "experience": {
-        "title": "30+ Años de Experiencia",
-        "description": "Tres décadas de excelencia confiable en reparación de carrocería en Silver Spring y el Condado de Montgomery."
+        "title": "Desde 1997",
+        "description": "Reparación de carrocería de confianza en Silver Spring y el Condado de Montgomery desde 1997."
       },
       "certified": {
         "title": "Certificados I-CAR Gold Class",
@@ -635,7 +635,7 @@
         "metaDescription": "Taller de carrocería cerca de ti en Silver Spring, MD: abolladuras, daño estructural, parachoques y rines. Todos los seguros aceptados.",
         "title": "Taller de Carrocería en Silver Spring, MD",
         "heroImageAlt": "Instalación completa de trabajo de carrocería mostrando reparación de abolladuras, restauración de daño estructural y servicios de reemplazo de parachoques en Prestige Auto Body",
-        "heroDescription": "Servicios completos de carrocería incluyendo reparación de abolladuras, restauración de daños estructurales, reemplazo de parachoques, reparación de rines, trabajo de vidrios y modificaciones personalizadas. Más de 30 años de artesanía certificada en Silver Spring.",
+        "heroDescription": "Servicios completos de carrocería incluyendo reparación de abolladuras, restauración de daños estructurales, reemplazo de parachoques, reparación de rines, trabajo de vidrios y modificaciones personalizadas. Artesanía certificada en Silver Spring desde 1997.",
         "offerings": {
           "item1": {
             "title": "Reparación y Eliminación de Abolladuras",
@@ -1756,5 +1756,18 @@
     "hubDescription": "Prestige Auto Body repara autos de Silver Spring, Takoma Park, Bethesda, Rockville, Wheaton y todo el condado de Montgomery, MD. Grúa 24/7.",
     "hubH1": "Carrocería y Reparación de Colisiones en el Condado de Montgomery",
     "hubIntro": "Nuestro taller está en el 928 de Philadelphia Avenue en Silver Spring, y reparamos autos de conductores de todo el condado de Montgomery y del cercano condado de Prince George's. Elija su zona para ver información local, cómo llegar y respuestas a preguntas comunes."
+  },
+  "certificationsPage": {
+    "metaTitle": "Taller I-CAR Gold Class Desde 2019 | Prestige Auto Body",
+    "metaDescription": "Taller I-CAR Gold Class cada año desde 2019, con técnicos con certificaciones I-CAR Platinum que se renuevan anualmente. Silver Spring, MD. (301) 578-8779.",
+    "intro": "Prestige Auto Body es un taller I-CAR Gold Class de forma continua desde 2019, y nuestros técnicos tienen varias certificaciones I-CAR Platinum.",
+    "icarHeading": "Qué es I-CAR",
+    "icarBody": "I-CAR (Inter-Industry Conference on Auto Collision Repair) es una organización internacional dedicada a la capacitación, la certificación y los recursos técnicos para la industria de reparación de colisiones automotrices.",
+    "goldHeading": "Gold Class, desde 2019",
+    "goldBody": "Gold Class es el reconocimiento de I-CAR para los talleres cuyos técnicos mantienen su capacitación al día. Lo hemos mantenido cada año desde 2019.",
+    "platinumHeading": "Técnicos de nivel Platinum",
+    "platinumBody": "Nuestros técnicos tienen varias certificaciones de nivel Platinum de I-CAR, que deben renovarse año tras año. Así se mantienen a la vanguardia de los avances tecnológicos en la construcción de los vehículos nuevos: nuevos materiales, nuevas estructuras y nuevos sistemas de seguridad.",
+    "whyHeading": "Qué significa para su reparación",
+    "whyBody": "Su auto lo reparan técnicos capacitados siguiendo los procedimientos de reparación vigentes para su marca y modelo, y cada reparación está respaldada por nuestra garantía de por vida."
   }
 }

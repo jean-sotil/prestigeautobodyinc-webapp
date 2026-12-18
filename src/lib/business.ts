@@ -14,6 +14,14 @@ export const BUSINESS_INFO = {
   telephone: '+1-301-578-8779',
   faxNumber: '+1-301-578-8780',
   email: 'info@prestigeautobodyinc.com',
+  /** Founded 1997 (confirmed by the owner, Dec 2026). */
+  foundingDate: '1997',
+  /** Shop: I-CAR Gold Class continuously since 2019. Technicians: several
+   * I-CAR Platinum-level certifications, renewed yearly (owner, Dec 2026). */
+  awards: [
+    'I-CAR Gold Class (every year since 2019)',
+    'I-CAR Platinum-level technician certifications',
+  ],
   priceRange: '$$',
   currenciesAccepted: 'USD',
   paymentAccepted: ['Cash', 'Credit Card', 'Insurance', 'Check'],

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: '%s | Prestige Auto Body',
   },
   description:
-    'Trusted collision repair and auto body shop in Silver Spring, MD. 24/7 towing, insurance claims assistance, and certified professionals with 30+ years experience.',
+    'Trusted collision repair and auto body shop in Silver Spring, MD. 24/7 towing, insurance claims assistance, and certified professionals since 1997.',
   // Served from /public at fixed URLs. An app/favicon.ico would be emitted as
   // /favicon.ico?favicon.<hash>.ico, a URL that changes between builds and
   // that Search Console reports on its own.
