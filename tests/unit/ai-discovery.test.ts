@@ -7,6 +7,7 @@ vi.mock('@/payload/payload.config', () => ({ default: {} }));
 import robots, { AI_CRAWLERS, DISALLOW } from '@/app/robots';
 import { buildLlmsFullTxt, buildLlmsTxt, SERVICES } from '@/lib/llms';
 import { AREAS } from '@/lib/areas';
+import { BUSINESS_INFO } from '@/lib/business';
 import { INDEXNOW_KEY, indexNowBody } from '@/lib/indexnow';
 import { changedUrls } from '@/payload/hooks/revalidateBlog';
 
@@ -60,8 +61,11 @@ describe('llms.txt', () => {
     );
   });
 
-  it('links only to www URLs', () => {
-    const links = [...txt.matchAll(/\]\((https?:[^)]+)\)/g)].map((m) => m[1]);
+  it('links only to www URLs, apart from the shop profiles', () => {
+    const profiles: readonly string[] = BUSINESS_INFO.sameAs;
+    const links = [...txt.matchAll(/\]\((https?:[^)]+)\)/g)]
+      .map((m) => m[1])
+      .filter((l) => !profiles.includes(l));
     expect(
       links.every((l) => l.startsWith('https://www.prestigeautobodyinc.com/')),
     ).toBe(true);
