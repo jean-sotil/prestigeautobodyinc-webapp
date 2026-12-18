@@ -7,6 +7,7 @@ vi.mock('@/payload/payload.config', () => ({ default: {} }));
 import robots, { AI_CRAWLERS, DISALLOW } from '@/app/robots';
 import { buildLlmsFullTxt, buildLlmsTxt, SERVICES } from '@/lib/llms';
 import { AREAS } from '@/lib/areas';
+import { BUSINESS_INFO } from '@/lib/business';
 import { INDEXNOW_KEY, indexNowBody } from '@/lib/indexnow';
 import { changedUrls } from '@/payload/hooks/revalidateBlog';
 
@@ -60,8 +61,11 @@ describe('llms.txt', () => {
     );
   });
 
-  it('links only to www URLs', () => {
-    const links = [...txt.matchAll(/\]\((https?:[^)]+)\)/g)].map((m) => m[1]);
+  it('links only to www URLs, apart from the shop profiles', () => {
+    const profiles: readonly string[] = BUSINESS_INFO.sameAs;
+    const links = [...txt.matchAll(/\]\((https?:[^)]+)\)/g)]
+      .map((m) => m[1])
+      .filter((l) => !profiles.includes(l));
     expect(
       links.every((l) => l.startsWith('https://www.prestigeautobodyinc.com/')),
     ).toBe(true);
@@ -101,5 +105,42 @@ describe('IndexNow', () => {
       `${base}/en/blog`,
       `${base}/sitemap.xml`,
     ]);
+  });
+});
+
+describe('business facts stay consistent', () => {
+  // Founded 1997 (owner, Dec 2026). The site once said 30+, 40+ and "since
+  // 2004" at the same time; chatbots repeat whichever version they read.
+  const stale =
+    /\b(30|40)\+|three decades|tres décadas|since 2004|desde 2004|over 30 years|más de 30 años/i;
+
+  it.each(['en', 'es'])(
+    '%s messages carry no stale years-in-business claim',
+    (locale) => {
+      const text = readFileSync(`messages/${locale}.json`, 'utf8');
+      expect(text.match(stale)).toBeNull();
+      expect(text).toContain('1997');
+    },
+  );
+
+  // Certification copy says only what the owner confirmed: I-CAR Gold Class
+  // since 2019 and Platinum Level technicians. ASE was never confirmed.
+  it.each(['en', 'es'])(
+    '%s messages make no unconfirmed certification claim',
+    (locale) => {
+      const text = readFileSync(`messages/${locale}.json`, 'utf8');
+      expect(text).not.toMatch(
+        /\bASE\b|highest industry certif|certificaciones más altas/,
+      );
+    },
+  );
+
+  it('llms.txt states the founding year and the I-CAR levels', () => {
+    const txt = buildLlmsTxt([]);
+    expect(txt).toContain('Founded: 1997');
+    expect(txt).toContain('I-CAR Gold Class shop every year since 2019');
+    expect(buildLlmsFullTxt()).toContain('Platinum');
+    expect(txt).toContain('yelp.com/biz/prestige-auto-body-silver-spring');
+    expect(txt).toContain('bbb.org/us/md/silver-spring/');
   });
 });

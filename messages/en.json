@@ -80,7 +80,7 @@
     "viewAllPosts": "View All Posts",
     "cta": {
       "title": "Still have questions? Get a free quote.",
-      "description": "Text a photo of the damage or call the shop. I-CAR Gold Class techs, Lifetime Warranty, 30+ years in Silver Spring.",
+      "description": "Text a photo of the damage or call the shop. I-CAR Gold Class techs, Lifetime Warranty, in Silver Spring since 1997.",
       "button": "Get a free quote",
       "phone": "(301) 578-8779",
       "phoneAriaLabel": "Call Prestige Auto Body at (301) 578-8779"
@@ -102,7 +102,7 @@
       "ctaSecondary": "Contact Us",
       "slide1": {
         "title": "Prestige Auto Body Inc.",
-        "subtitle": "Your Trusted Partner in Auto Body Repair Since 2004"
+        "subtitle": "Your Trusted Partner in Auto Body Repair Since 1997"
       },
       "slide2": {
         "title": "Expert Collision Repair",
@@ -118,7 +118,7 @@
       },
       "slide5": {
         "title": "Certified Technicians",
-        "subtitle": "I-CAR & ASE Certified Experts You Can Trust"
+        "subtitle": "I-CAR Gold Class Shop, Platinum Level Technicians"
       },
       "slide6": {
         "title": "Quality You Can See",
@@ -155,8 +155,8 @@
     "stats": {
       "title": "Our Track Record",
       "experience": {
-        "value": "40+",
-        "label": "Years of Experience"
+        "value": "1997",
+        "label": "Year Founded"
       },
       "rating": {
         "value": "4.7★",
@@ -197,12 +197,12 @@
     "whyChooseUs": {
       "title": "Why Choose Prestige?",
       "experience": {
-        "title": "40+ Years Experience",
-        "description": "Three decades of trusted auto body repair excellence in the Silver Spring community."
+        "title": "Serving Since 1997",
+        "description": "Trusted auto body repair in the Silver Spring community since 1997."
       },
       "certified": {
-        "title": "I-CAR & ASE Certified",
-        "description": "Our technicians hold the highest industry certifications and ongoing training."
+        "title": "I-CAR Gold Class Since 2019",
+        "description": "Our technicians hold several I-CAR Platinum Level certifications, renewed every year."
       },
       "insurance": {
         "title": "All Insurance Accepted",
@@ -421,7 +421,7 @@
       "alt": "Prestige Auto Body, pristine luxury sedan in state-of-the-art auto body workshop with modern equipment and professional lighting",
       "imgTitle": "Prestige Auto Body Inc, Premium Auto Body Repair Shop in Silver Spring, MD",
       "h1": "Best Auto Body Repair Shop in Silver Spring, MD",
-      "subtitle": "I-CAR Gold Class collision repair experts serving all makes and models, from luxury vehicles to work trucks. With advanced training, cutting-edge technology, and 30+ years of hands-on experience, our certified technicians deliver reliable, detail-focused workmanship on every repair.",
+      "subtitle": "I-CAR Gold Class collision repair experts serving all makes and models, from luxury vehicles to work trucks. With advanced training, cutting-edge technology, and hands-on experience since 1997, our certified technicians deliver reliable, detail-focused workmanship on every repair.",
       "estimatePrompt": "Get your free quote.",
       "emailPlaceholder": "your@email.com",
       "emailLabel": "Email address",
@@ -433,7 +433,7 @@
       "galleryLink": "Check our Gallery"
     },
     "whyChooseUsBullets": {
-      "experience": "More than three decades of collision repair experience",
+      "experience": "Collision repair experience since 1997",
       "certified": "I-CAR Gold Class certified technicians",
       "warranty": "Lifetime warranty guarantee on all repairs",
       "insurance": "Accept all major insurance and submit claims for you",
@@ -465,7 +465,7 @@
         "location": "Bethesda, MD"
       },
       "review3": {
-        "text": "Best auto body shop in the area. 30+ years and it shows. Lifetime warranty gives real peace of mind.",
+        "text": "Best auto body shop in the area. Lifetime warranty gives real peace of mind.",
         "name": "Carlos R.",
         "location": "Rockville, MD"
       }
@@ -515,23 +515,23 @@
   },
   "about": {
     "metaTitle": "About Us | Prestige Auto Body Inc. | Silver Spring, MD",
-    "metaDescription": "Over 30 years of professional auto body repair in Silver Spring, MD. I-CAR Gold Class certified, lifetime warranty on all repairs.",
+    "metaDescription": "Professional auto body repair in Silver Spring, MD since 1997. I-CAR Gold Class certified, lifetime warranty on all repairs.",
     "heroImageAlt": "Comprehensive auto body services including dent repair, structural frame work, bumper repair, alloy wheel restoration, glass replacement and spray painting",
     "heroTitle": "Full-Service Auto Body Repair, Dent Repair, Structural Work, Paint & More",
     "heading": "About Us",
-    "subtitle": "Over 30 years of professional auto body repair services",
-    "intro": "Prestige Auto Body Inc. has been serving the Silver Spring community for over 30 years with professional auto body repair services. Our commitment to quality workmanship and customer satisfaction has made us a trusted name in the industry.",
+    "subtitle": "Professional auto body repair services since 1997",
+    "intro": "Prestige Auto Body Inc. has been serving the Silver Spring community since 1997 with professional auto body repair services. Our commitment to quality workmanship and customer satisfaction has made us a trusted name in the industry.",
     "missionTitle": "Our Mission",
     "mission": "To deliver factory-quality collision repair and auto painting with integrity, transparency, and a lifetime warranty, so every customer drives away confident their vehicle is restored to pre-accident condition.",
     "valuesTitle": "Why Customers Trust Us",
     "values": {
       "experience": {
-        "title": "30+ Years Experience",
-        "description": "Three decades of trusted auto body repair excellence in Silver Spring and Montgomery County."
+        "title": "Serving Since 1997",
+        "description": "Trusted auto body repair in Silver Spring and Montgomery County since 1997."
       },
       "certified": {
         "title": "I-CAR Gold Class Certified",
-        "description": "Our technicians hold the highest industry certifications with ongoing training requirements."
+        "description": "Our technicians hold several I-CAR Platinum Level certifications, renewed every year."
       },
       "warranty": {
         "title": "Lifetime Warranty",
@@ -635,7 +635,7 @@
         "metaDescription": "Looking for an auto body shop near you in Silver Spring, MD? Dent removal, frame repair, bumper & panel work. I-CAR Gold Class. Lifetime warranty.",
         "title": "Auto Body Shop in Silver Spring, MD",
         "heroImageAlt": "Complete auto body work facility showing dent repair, structural damage restoration, and bumper replacement services at Prestige Auto Body",
-        "heroDescription": "Complete auto body services including dent repair, structural damage restoration, bumper replacement, alloy wheel repair, glass work, and custom body modifications. Over 30 years of certified craftsmanship in Silver Spring.",
+        "heroDescription": "Complete auto body services including dent repair, structural damage restoration, bumper replacement, alloy wheel repair, glass work, and custom body modifications. Certified craftsmanship in Silver Spring since 1997.",
         "offerings": {
           "item1": {
             "title": "Dent Repair & Removal",
@@ -1756,5 +1756,16 @@
     "hubDescription": "Prestige Auto Body repairs cars from Silver Spring, Takoma Park, Bethesda, Rockville, Wheaton and across Montgomery County, MD. 24/7 towing.",
     "hubH1": "Auto Body & Collision Repair Across Montgomery County",
     "hubIntro": "Our shop is at 928 Philadelphia Avenue in Silver Spring, and we repair cars for drivers throughout Montgomery County and nearby Prince George's County. Pick your area for local information, directions and answers to common questions."
+  },
+  "certificationsPage": {
+    "metaTitle": "I-CAR Gold Class Body Shop Since 2019 | Prestige Auto Body",
+    "metaDescription": "I-CAR Gold Class shop continuously since 2019. Our technicians hold several I-CAR Platinum Level certifications, renewed every year. Call (301) 578-8779.",
+    "intro": "Prestige Auto Body has been an I-CAR Gold Class shop continuously since 2019.",
+    "icarHeading": "What I-CAR is",
+    "icarBody": "I-CAR (the Inter-Industry Conference on Auto Collision Repair) is an international organization dedicated to training, certification and technical resources for the collision repair industry.",
+    "goldHeading": "Gold Class since 2019",
+    "goldBody": "We have been an I-CAR Gold Class shop continuously since 2019.",
+    "platinumHeading": "Platinum Level technicians",
+    "platinumBody": "Our technicians hold several I-CAR Platinum Level certifications, required year after year, to stay at the forefront of technological advances in how new vehicles are built."
   }
 }

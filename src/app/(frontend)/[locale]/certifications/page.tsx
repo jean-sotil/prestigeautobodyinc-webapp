@@ -19,14 +19,9 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const title =
-    locale === 'es'
-      ? 'Certificaciones I-CAR y ASE | Prestige Auto Body Inc.'
-      : 'I-CAR & ASE Certifications | Prestige Auto Body Inc.';
-  const description =
-    locale === 'es'
-      ? 'Nuestros técnicos poseen certificaciones I-CAR y ASE, garantizando reparaciones profesionales según los estándares de la industria.'
-      : 'Our technicians hold I-CAR and ASE certifications, ensuring professional repairs that follow industry best practices and safety standards.';
+  const tc = await getTranslations({ locale, namespace: 'certificationsPage' });
+  const title = tc('metaTitle');
+  const description = tc('metaDescription');
   const ogLocale = locale === 'es' ? 'es_US' : 'en_US';
   const currentPath = getPathname({
     locale: locale as 'en' | 'es',
@@ -71,6 +66,8 @@ export default async function CertificationsPage({
 }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'nav' });
+  const tc = await getTranslations({ locale, namespace: 'certificationsPage' });
+  const sections = ['icar', 'gold', 'platinum'] as const;
 
   const localizedPath = getPathname({
     locale: locale as 'en' | 'es',
@@ -90,11 +87,19 @@ export default async function CertificationsPage({
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <h1 className="text-3xl font-bold mb-6">{t('certifications')}</h1>
-        <p className="text-lg text-muted-foreground">
-          Our technicians hold I-CAR and ASE certifications, ensuring that your
-          vehicle is repaired by qualified professionals who follow industry
-          best practices and safety standards.
+        <p className="text-lg text-muted-foreground mb-10 max-w-3xl">
+          {tc('intro')}
         </p>
+        <div className="space-y-8 max-w-3xl">
+          {sections.map((key) => (
+            <div key={key}>
+              <h2 className="text-xl font-semibold mb-2">
+                {tc(`${key}Heading`)}
+              </h2>
+              <p className="text-muted-foreground">{tc(`${key}Body`)}</p>
+            </div>
+          ))}
+        </div>
       </section>
     </div>
   );

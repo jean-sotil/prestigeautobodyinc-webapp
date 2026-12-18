@@ -14,6 +14,14 @@ export const BUSINESS_INFO = {
   telephone: '+1-301-578-8779',
   faxNumber: '+1-301-578-8780',
   email: 'info@prestigeautobodyinc.com',
+  /** Founded 1997 (confirmed by the owner, Dec 2026). */
+  foundingDate: '1997',
+  /** Shop: I-CAR Gold Class continuously since 2019. Technicians: several
+   * I-CAR Platinum-level certifications, renewed yearly (owner, Dec 2026). */
+  awards: [
+    'I-CAR Gold Class (every year since 2019)',
+    'I-CAR Platinum-level technician certifications',
+  ],
   priceRange: '$$',
   currenciesAccepted: 'USD',
   paymentAccepted: ['Cash', 'Credit Card', 'Insurance', 'Check'],
@@ -68,7 +76,9 @@ export const BUSINESS_INFO = {
   ],
   sameAs: [
     'https://www.facebook.com/prestigeautobodyinc',
-    'https://www.google.com/maps/place/Prestige+Auto+Body,+Inc.',
+    'https://www.google.com/maps/search/?api=1&query=Prestige+Auto+Body+Inc&query_place_id=ChIJi53nl_IbyIkRfnFcieqvT44',
+    'https://www.yelp.com/biz/prestige-auto-body-silver-spring',
+    'https://www.bbb.org/us/md/silver-spring/profile/auto-body-repair-and-painting/prestige-auto-body-inc-0241-15266',
   ],
 } as const;
 
