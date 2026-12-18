@@ -125,6 +125,12 @@ export function buildLlmsTxt(posts: LlmsPost[]): string {
     `- [Certifications](${url('/en/certifications')})`,
     `- [About the shop](${url('/en/about')})`,
     '',
+    '## Profiles',
+    `- [Google Business Profile](${BUSINESS_INFO.sameAs[1]})`,
+    `- [Yelp](${BUSINESS_INFO.sameAs[2]})`,
+    `- [Better Business Bureau](${BUSINESS_INFO.sameAs[3]})`,
+    `- [Facebook](${BUSINESS_INFO.sameAs[0]})`,
+    '',
     '## Guides',
     ...posts.map(
       (p) =>

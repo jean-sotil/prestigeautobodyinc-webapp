@@ -136,5 +136,7 @@ describe('business facts stay consistent', () => {
     expect(txt).toContain('Founded: 1997');
     expect(txt).toContain('I-CAR Gold Class shop every year since 2019');
     expect(buildLlmsFullTxt()).toContain('Platinum');
+    expect(txt).toContain('yelp.com/biz/prestige-auto-body-silver-spring');
+    expect(txt).toContain('bbb.org/us/md/silver-spring/');
   });
 });
