@@ -85,7 +85,8 @@
       "phone": "(301) 578-8779",
       "phoneAriaLabel": "Llamar a Prestige Auto Body al (301) 578-8779"
     },
-    "title": "Nuestro Blog"
+    "title": "Nuestro Blog",
+    "updated": "Actualizado el {date}"
   },
   "home": {
     "hero": {

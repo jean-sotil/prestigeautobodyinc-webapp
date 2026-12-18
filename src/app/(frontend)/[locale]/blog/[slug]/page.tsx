@@ -159,6 +159,16 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     },
   );
 
+  // Shown only when the post changed at least a day after publishing; AI
+  // search and Google both weigh visible freshness.
+  const updatedDate = new Date(post.updatedAt);
+  const showUpdated =
+    updatedDate.getTime() - publishDate.getTime() > 24 * 60 * 60 * 1000;
+  const formattedUpdated = updatedDate.toLocaleDateString(
+    locale === 'es' ? 'es-US' : 'en-US',
+    { year: 'numeric', month: 'long', day: 'numeric' },
+  );
+
   const shareUrl = `${BASE_URL}/${locale}/blog/${post.slug}`;
   const shareTitle = post.title;
   const encodedShareUrl = encodeURIComponent(shareUrl);
@@ -276,6 +286,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 {formattedDate}
               </time>
             </div>
+
+            {showUpdated && (
+              <div className="flex items-center gap-2">
+                <time dateTime={post.updatedAt}>
+                  {t('updated', { date: formattedUpdated })}
+                </time>
+              </div>
+            )}
 
             {/* Reading Time Estimate */}
             <div className="flex items-center gap-2">
